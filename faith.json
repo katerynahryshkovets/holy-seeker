@@ -1,0 +1,2656 @@
+{
+ "status": {
+  "last_run": "2026-12-05T17:11+02:00",
+  "slot": "evening",
+  "sources_ok": {
+   "youtube": true,
+   "calendar": true,
+   "news": true,
+   "tiktok": true,
+   "instagram": true,
+   "threads": false
+  },
+  "errors": {
+   "youtube_en-us": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
+   "youtube_pt-br": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound",
+   "youtube_es-mx": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  }
+ },
+ "digests": {
+  "2026-11-24": {
+   "date": "2026-11-24",
+   "slot": "morning",
+   "updated": "2026-11-24T18:38+02:00",
+   "headline": "Тиждень молитовних псалмів у Бразилії, The Chosen 6 на екранах і два свята поспіль: День подяки (26.11) та Перша неділя Адвенту (29.11)",
+   "body": [
+    "PT-BR (протестанти): найсильніший сигнал тижня — молитви-псалми. «Oração Cálice Transbordante • Salmo 23» набрала 2,7 млн переглядів за добу, дві молитви Салма 91 «para quebra de amarras» — разом понад 1,1 млн за тиждень. Тут же тримається формат щоденної датованої молитви «escreva seu pedido de oração». 30.11 — День євангельських християн у Бразилії, хороший привід для креативу з цим самим настроєм.",
+    "EN-US: за 2 дні День подяки. Тема подяки вже з'являється в проповідях, а ранкові молитовні відео (Morning Prayer) стабільно мають 75–110 тис. переглядів. Компіляції з «Goodness of God» та «I Speak Jesus» — найпопулярніші звуки серед поклоніння (до 686 тис.), тож це безпечний музичний фон.",
+    "Обидві конфесії, EN-US + ES-MX: триває 6 сезон The Chosen (5 серія — 29.11, 6-та — 6.12). Серед католиків іспаномовного сегменту йде дискусія «чи можна католику дивитися The Chosen» (146 тис.), відео з Джонатаном Руміє — 204 тис. Це момент для драм про Страсті та хрест.",
+    "Що робити: на цьому тижні запускаємо креативи про подяку для EN-US, псалмові молитовні гачки для PT-BR, а з 29.11 переходимо на Адвент. Для ES-MX (католики) вже варто готувати драми й інтерв'ю до Діви Гваделупської (12.12)."
+   ],
+   "new": 5,
+   "seen": 5
+  },
+  "2026-11-25": {
+   "date": "2026-11-25",
+   "slot": "evening",
+   "updated": "2026-11-25T17:11+02:00",
+   "headline": "Завтра День подяки, у неділю Адвент: увечері в Бразилії лідирують опівнічні молитви з датою (до 1,4 млн), католицькі медіа масово пишуть про Адвент, у Мексиці 100 років «¡Viva Cristo Rey!»",
+   "body": [
+    "EN-US: найшвидше росте довгий worship-плейлист «Goodness of God» (+122 тис. переглядів за добу). Поруч ідуть ранкові молитви-декларації та контент до Дня подяки. Окремо помітна хвиля блогерських відео-реакцій на «християнський інтернет»: тести дивних християнських товарів, пастор грає в GTA 6. Для наших креативів це матеріал для гачків у форматі reaction/POV.",
+    "PT-BR: у католиків лідирує щоденний «Terço de Aparecida» з датою в назві (+277 тис. за добу). У протестантів далі тримається Salmo 91 «quebra de amarras» (779 тис.). 30.11 у Бразилії Dia Nacional do Evangélico, а 13.12 Dia da Bíblia, тож уже зараз варто готувати драми й інтерв'ю під ці дати. Серед звуків росте pagode gospel.",
+    "ES-MX: ранкові та вечірні молитви з датою і псалмом (Proverbios 3:5-6, Salmo 91, Salmo 42) збирають десятки тисяч переглядів за добу. Через 17 днів, 12.12, свято Діви Гваделупської: місто вже готує операцію на ~13 млн паломників. Далі тримається розмова про The Chosen, а 5-та серія виходить 29.11.",
+    "Увечері: у Бразилії вибухнули нічні молитви з датою («Oração da meia-noite 25 de novembro» — 515 тис. за 12 год, «Oração da noite 24 de novembro» — 1,4 млн), тобто формат «молитва з датою» працює не лише вранці, а й опівночі. CNBB і Vatican News за день випустили 6+ текстів про Адвент, а Лев XIV закликав португаломовних «з Адвентом сіяти мир у родинах». У Мексиці католицькі медіа відзначають 100 років руху кристерос («¡Viva Cristo Rey!») і ювілейний рік. Що робити: додати нічну версію молитви-драми для PT-BR і готувати адвент-серію до неділі."
+   ],
+   "new": 6,
+   "seen": 11
+  },
+  "2026-11-26": {
+   "date": "2026-11-26",
+   "slot": "evening",
+   "updated": "2026-11-26T17:33+02:00",
+   "headline": "День подяки в США і старт Адвенту в неділю, а прощальне «¡Viva Cristo Rey!» Міс Всесвіт обговорюють католики всіх трьох ринків",
+   "body": [
+    "EN-US: сьогодні День подяки. Ранкові worship-міксі з «Thank You God for Another Day» у назві набирають понад 40 тис. переглядів за добу, католицькі й протестантські медіа публікують молитви за столом. Завтра Чорна п'ятниця, 1 грудня Giving Tuesday, тож контраст «справжній дар безкоштовний» можна запускати вже з вечора.",
+    "ES-MX / католики: Фатіма Бош, Міс Всесвіт 2025, віддала корону з фразою «¡Viva Cristo Rey!». Про це за добу написали щонайменше 5 видань трьома мовами, і це збігається зі 100-річчям руху кристерос. До Гваделупи (12.12) лишилося 16 днів: щоденні розарії до Діви Гваделупської вже мають понад 35 тис. переглядів за добу, паломництва йдуть з 1 грудня.",
+    "PT-BR / протестанти: щоденна молитва з датою в назві досі найсильніший формат. «Oração do dia» Бішопа Бруно Леонардо має 2,6 млн переглядів за добу. Попереду Dia do Evangélico (30.11) і Dia da Bíblia (13.12). Нове: «IA-версії» відомих louvor-співаків швидко ростуть у плейлистах.",
+    "Формати: апологетичні дебати («1 християнин проти 3 атеїстів») і огляди «дивних християнських товарів» мають по 150–220 тис. переглядів за кілька днів. Для наших інтерв'ю на вулиці це готові гачки: суперечливе питання в перші 2 секунди.",
+    "Вечір: новий крос-ринковий мотив — «Nothing missing, nothing broken» / «Nada faltando, nada quebrado» (ідея шалому). Його одночасно підхопили великі молитовні марафони англійською (654 тис. переглядів за день) і бразильські щоденні молитви (майже 50 тис. за добу). У нього є готова фраза для текстового слайдшоу чи пісні, тож варто взяти на тест в EN-US та PT-BR."
+   ],
+   "new": 3,
+   "seen": 12
+  },
+  "2026-11-27": {
+   "date": "2026-11-27",
+   "slot": "evening",
+   "updated": "2026-11-27T18:20+02:00",
+   "headline": "Вечір перед Адвентом: Папа Лев XIV у церкві Чудотворного медальйона і тема Великого посту 2027 «Прийміть крихкість», а в EN-US злітають проповіді-свідчення",
+   "body": [
+    "Католики: сьогодні Папа почав адвентові візити до римських парафій із Sant'Andrea delle Fratte, де шанують Чудотворний медальйон; Ватикан також оголосив тему Великого посту 2027 «Acolhamos/Abracemos la fragilidad». Тема крихкості добре лягає на наші драми про слабкість і надію.",
+    "Протестанти EN-US: проповідь «I'm Here To Testify» набирає ~400 тис. переглядів за добу, EWTN пише про хвилю навернень серед студентів Гарварду. Формат свідчення («як я прийшов до віри») зараз найсильніший гачок для наших інтерв'ю. PT-BR: Salmo 91 «quebra de amarras» далі росте (новий ролик ~270 тис. за добу); у понеділок Dia do Evangélico. ES-MX: до 12.12 очікують 13,5 млн паломників."
+   ],
+   "new": 4,
+   "seen": 13
+  },
+  "2026-11-28": {
+   "date": "2026-11-28",
+   "slot": "evening",
+   "updated": "2026-11-28T17:17+02:00",
+   "headline": "Завтра перша неділя Адвенту: католицький тиждень завершився Медаллю Чудотворною з Папою, а в PT-BR і ES-MX і далі лідирують щоденні молитви та worship-плейлисти",
+   "body": [
+    "Нове ввечері: візит Лева XIV до церкви Медалі Чудотворної в Римі 27.11 («прийшов як паломник у важкий момент») розійшовся у Vatican News, Aleteia, Canção Nova і EWTN трьома мовами. Це добрий католицький гачок перед Непорочним зачаттям (8.12) і Гваделупою (12.12).",
+    "Діти: Superbook / Superlibro дають 45–55 тис. переглядів на добу в EN-US і ES-MX, тож біблійна анімація перед Різдвом росте. EN-US: розмовні формати «пастор проти…» (≈86 тис./добу) підтверджують, що формат дебатів досі працює."
+   ],
+   "new": 2,
+   "seen": 11
+  },
+  "2026-11-30": {
+   "date": "2026-11-30",
+   "slot": "evening",
+   "updated": "2026-11-30T17:31+02:00",
+   "headline": "Адвент розганяється: новена до Непорочного зачаття, Giving Tuesday завтра, а в EN-US сперечаються про GTA 6",
+   "body": [
+    "Католики запустили новену до Непорочного зачаття (8.12) — Aleteia й Canção Nova закликають молитися 9 днів; це місток до Гваделупи 12.12, де TikTok-ролики з #virgendeguadalupe вже мають до 109 тис. переглядів.",
+    "EN-US: завтра Giving Tuesday (дієцезії #iGiveCatholic, пресвітеріани), а серед протестантів гаряча тема — «чи можна християнину грати в GTA 6». Формат «1 католик проти 12 протестантів» набирає ~195 тис. переглядів за добу.",
+    "PT-BR: Salmo 91 і свідчення «testemunho de libertação» далі ростуть — для наших драм це найпростіший гачок цього тижня."
+   ],
+   "new": 5,
+   "seen": 14
+  },
+  "2026-12-01": {
+   "date": "2026-12-01",
+   "slot": "evening",
+   "updated": "2026-12-01T17:17+02:00",
+   "headline": "Ввечері нове: у Бразилії 3.12 виходить «O Nascimento de Cristo: ZERO D.C.», а Ватикан остаточно визнав FSSPX схизматичною; молитви-псалми далі ростуть",
+   "body": [
+    "PT-BR: «Salmo 91 para quebra de amarras» від Bispo Bruno Leonardo набирає ≈360 тис. переглядів за добу, а ранкові молитви з датою в назві (Pastor Bruno Souza, Izabel Ferreira) мають по 145–158 тис. за добу. Перед Різдвом у четвер, 3.12, у кіно виходить «O Nascimento de Cristo: ZERO D.C.» (режисер «Som da Liberdade», Джим Кавізел у ролі Ірода). Це готовий гачок для різдвяних драм про Марію, Йосипа і втечу від Ірода.",
+    "Католики (усі ринки): у грудні Лев XIV просить молитися за сім'ї з одним із батьків, і це добра емоційна тема для драм перед Різдвом. Його слова до молоді «чат-бот не друг» підсилюють наш формат «спитали ШІ про віру». Новину про FSSPX залишаємо тільки для інформації.",
+    "ES-MX: до Гваделупи 11 днів, гваделупські розарії в YouTube мають сотні тисяч переглядів."
+   ],
+   "new": 2,
+   "seen": 13
+  },
+  "2026-12-02": {
+   "date": "2026-12-02",
+   "slot": "evening",
+   "updated": "2026-12-02T17:21+02:00",
+   "headline": "Увечері: Salmo 91 і «молитви на грудень» тримають YouTube, ES-MX розганяє розмову про нового Ісуса в «The Resurrection of the Christ», а Папа різко засудив напади на церкви на Західному березі",
+   "body": [
+    "PT-BR: свіжий ролик серії «Salmo 91 para quebra de amarras» набирає вже 162 тис. за добу, ранкові молитви з датою (Oração da manhã 02-12) мають до 700 тис. за добу. Католицькі щоденні проповіді першого тижня Адвенту теж у топі: до 149 тис. за добу.",
+    "Новий формат на всіх трьох ринках: молитва «на новий місяць» (December prayer, Oración para inicio de mes). ES-MX: відео про те, чому Джима Кавізела замінили в ролі Ісуса, зібрало 1 млн переглядів менш ніж за добу. Це гарний гачок для драм про Страсті.",
+    "Новини: Папа Лев XIV назвав напади на церкви на Західному березі «расизмом і антихристиянськими настроями» та продовжив серію катехиз про єдність християн. Тема ШІ та віри знову в кількох виданнях обох конфесій."
+   ],
+   "new": 3,
+   "seen": 14
+  },
+  "2026-12-04": {
+   "date": "2026-12-04",
+   "slot": "evening",
+   "updated": "2026-12-04T17:24+02:00",
+   "headline": "Вечір: в ES-MX відео про те, хто зіграє Ісуса в «Воскресінні Христа», зібрало 1,9 млн переглядів за кілька днів, а кліп «The Chosen» із вироком Ісусу набрав майже 0,5 млн. Тема Страстей рекордно сильна посеред Адвенту",
+   "body": [
+    "ES-MX і EN-US, обидві конфесії: найшвидше зростають відео про кіно про Ісуса. Ролик про Джима Кавізела і продовження «Страстей Христових» набирає понад 420 тис. переглядів на добу, кліп «The Chosen» з вироком Ісусу (Prime Video) майже 55 тис. на добу. Для наших драм це сигнал: сцени суду й розп'яття в драматичній подачі зараз дивляться навіть у грудні.",
+    "ES-MX, протестанти: росте подяка «до кінця 2026 року» (ролик «Antes de que termine 2026, dale gracias a Dios» має 42 тис. переглядів на добу). EN-US: формат дебатів «2 християни проти 2 мусульман» має понад 500 тис. переглядів. Католицькі гачки на тиждень: 8 грудня (Непорочне зачаття) і 12 грудня (Діва Гваделупська)."
+   ],
+   "new": 5,
+   "seen": 14
+  },
+  "2026-12-05": {
+   "date": "2026-12-05",
+   "slot": "evening",
+   "updated": "2026-12-05T17:11+02:00",
+   "headline": "Старт тижня Гваделупи і фінал новени до Непорочного зачаття: католицький TikTok живе Марією, а протестанти обговорюють стадіонний тур Forrest Frank і пародію на мегацеркву",
+   "body": [
+    "Ввечері головний ріст — музика: у PT-BR новий кліп «Abraça-me» (Canção & Louvor) набирає ~80 тис. переглядів за добу, в ES-MX довгі збірки alabanzas і пісня «Antes de que termine 2026, dale gracias a Dios» дають 58–105 тис. за добу. Це готові звукові підкладки для наших драм і слайдшоу.",
+    "Католики: завтра Друга неділя Адвенту, 8 грудня Непорочне зачаття (у Ватикані того ж дня відкривається виставка «100 Pesebres» з бразильським вертепом від святилища Христа-Спасителя), 12 грудня Гваделупа. Новинний фон дня: SSPX відкидає рішення Папи Лева XIV щодо дійсності її таїнств. Для креативів це не чіпаємо.",
+    "Протестанти (EN-US): обговорюють звернення донора K-LOVE про перевірку радіомережі та виступ президента SBC на конференції з Дагом Вілсоном. Для реклами безпечніше тримати фокус на Різдві й подяці за рік."
+   ],
+   "new": 2,
+   "seen": 12
+  }
+ },
+ "trends": {
+  "salmo-91-oracao": {
+   "title": "Молитви-псалми: Salmo 91 «quebra de amarras» і Salmo 23",
+   "summary": "Довгі молитви за Псалмом 91 «на розрив пут» від одного великого бразильського євангельського каналу виходять щодня, і кожен новий ролик збирає сотні тисяч. В ES-MX Псалом 91:4 стоїть у назві ранкової молитви.",
+   "why_now": "П'ять роликів серії за тиждень мають від 391 до 607 тис. переглядів. Найновіший набирає 162 тис. за добу, і це вдвічі більше, ніж у вранішньому оновленні.",
+   "ad_idea": "Текстове слайдшоу «Salmo 91 para a sua casa hoje»: рядки псалма поверх кадрів дому, озвучка спокійним чоловічим голосом і заклик «escreva Amém».",
+   "type": "theme",
+   "markets": [
+    "pt-br",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "rising",
+   "relevance": 88,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=tiF0H-kGudU",
+     "title": "PODEROSA ORAÇÃO DO SALMO 91 PARA QUEBRA DE AMARRAS",
+     "metric": "461 тис. за 3 дні",
+     "thumb": "https://i.ytimg.com/vi/tiF0H-kGudU/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "ПОТУЖНА МОЛИТВА З SALMO 91 ДЛЯ РОЗРИВУ КАЙДАНІВ"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=1fFTWbl5_pQ",
+     "title": "PODEROSA ORAÇÃO DO SALMO 91 PARA QUEBRA DE AMARRAS",
+     "metric": "454 тис. переглядів, 162 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/1fFTWbl5_pQ/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "ПОТУЖНА МОЛИТВА З SALMO 91 ДЛЯ РОЗРИВУ КАЙДАНІВ"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Vev0LujVBu4",
+     "title": "PODEROSA ORAÇÃO DO SALMO 91 PARA A QUEBRA DE AMARRAS",
+     "metric": "503 тис. за 5 днів",
+     "thumb": "https://i.ytimg.com/vi/Vev0LujVBu4/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "ПОТУЖНА МОЛИТВА ПСАЛМА 91 ДЛЯ ЗЛАМАННЯ КАЙДАНІВ"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=L2Uym1iQJ-I",
+     "title": "PODEROSA ORAÇÃO DO SALMO 91 PARA QUEBRA DE AMARRAS",
+     "metric": "607 тис. переглядів за 7 днів",
+     "thumb": "https://i.ytimg.com/vi/L2Uym1iQJ-I/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "ПОТУЖНА МОЛИТВА З SALMO 91 ДЛЯ РОЗРИВУ КАЙДАНІВ"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=DN2avFRVbBA",
+     "title": "Oración de la mañana del día miércoles 02 de diciembre de 2026 - salmo 91:4",
+     "metric": "515 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/DN2avFRVbBA/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Ранкова молитва у середу, 2 грудня 2026 року — псалом 91:4"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=A0DUCs9ZxKo",
+     "title": "ORAÇÃO FORTÍSSIMA BISPO BRUNO LEONARDO",
+     "metric": "2,8 млн переглядів",
+     "thumb": "https://i.ytimg.com/vi/A0DUCs9ZxKo/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "ДУЖЕ СИЛЬНА МОЛИТВА ЄПИСКОПА БРУНО ЛЕОНАРДО"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=fPy2uX4VuZY",
+     "title": "Oración de la Mañana con el SALMO 111 | RECONOCE LAS MARAVILLAS DE DIOS Y DALE GRACIAS – 4K",
+     "metric": "14 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/fPy2uX4VuZY/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "Ранкова молитва з ПСАЛМОМ 111 | ВИЗНАЙТЕ ЧУДЕСА БОЖІ ТА ПОДЯКУЙТЕ Йому – 4K"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=47aMOl48jxc",
+     "title": "Tenho um Segredo Sobre o Salmo 23 Original | Padre Chrystian Shankar",
+     "metric": "40 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/47aMOl48jxc/mqdefault.jpg",
+     "seen": "2026-11-30"
+    }
+   ],
+   "first_seen": "2026-11-24T18:38+02:00",
+   "last_seen": "2026-12-02T17:21+02:00",
+   "days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ]
+  },
+  "oracao-da-manha-datada": {
+   "title": "Ранкова молитва з датою в назві",
+   "summary": "Щоденні ранкові молитви з датою («Oração da manhã 01-12», «Oración de la mañana 1 Diciembre»), часто із закликом написати прохання в коментарях.",
+   "why_now": "Bispo Bruno Leonardo має 2,86 млн переглядів, Pastor Antônio Júnior 184 тис., Henry Pabón (ES) 94 тис. за кілька днів.",
+   "ad_idea": "Креатив «молитва на сьогодні» з датою на першому кадрі й закликом «напиши своє прохання».",
+   "type": "format",
+   "markets": [
+    "pt-br",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "steady",
+   "relevance": 84,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Fkb7rU5s0e8",
+     "title": "Oración de la mañana - 1 Diciembre 2026 - Henry Pabón",
+     "metric": "94 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/Fkb7rU5s0e8/mqdefault.jpg",
+     "seen": "2026-12-04",
+     "title_uk": "Ранкова молитва — 1 грудня 2026 — Henry Pabón"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=q1Uilj6pplo",
+     "title": "ORAÇÃO DO DIA MUITO ABENÇOADA BISPO BRUNO LEONARDO",
+     "metric": "2,86 млн переглядів",
+     "thumb": "https://i.ytimg.com/vi/q1Uilj6pplo/mqdefault.jpg",
+     "seen": "2026-12-04",
+     "title_uk": "ДУЖЕ БЛАГОСЛОВЕННА МОЛИТВА ДНЯ ЄПИСКОП BRUNO LEONARDO"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=2qTxIBuu_vs",
+     "title": "ORAÇÃO DA MANHÃ DE HOJE 01-12 - Escreva seu Pedido de Oração",
+     "metric": "159 тис., 92 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/2qTxIBuu_vs/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "РАНКОВА МОЛИТВА НА СЬОГОДНІ 01-12 - Напишіть своє Молитовне Прохання"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=YvOAzjSvt-w",
+     "title": "Oración de la mañana de hoy martes 01 diciembre del año 2026",
+     "metric": "171 тис., 84 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/YvOAzjSvt-w/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Ранкова молитва на сьогодні, вівторок, 1 грудня 2026 року"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=sse9m_NPQG8",
+     "title": "ORAÇÃO DA MANHÃ DE HOJE 02-12 - Escreva seu Pedido de Oração",
+     "metric": "702 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/sse9m_NPQG8/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "РАНКОВА МОЛИТВА СЬОГОДНІ 02-12 - Напишіть своє молитовне прохання"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=wLsOBoNxPVk",
+     "title": "ORAÇÃO DA MANHÃ 02 DE DEZEMBRO 2026",
+     "metric": "190 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/wLsOBoNxPVk/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "РАНКОВА МОЛИТВА 2 ГРУДНЯ 2026"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=eX8M4_lRY8c",
+     "title": "ORAÇÃO DA MANHÃ  01 DE DEZEMBRO 2026 | Pastor Bruno Souza | MANHÃ DE HOJE",
+     "metric": "≈158 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/eX8M4_lRY8c/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "РАНКОВА МОЛИТВА 01 ГРУДНЯ 2026 РОКУ | Пастор Бруно Соуза | СЬОГОДНІ ВРАНЦІ"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=UKKP4vYYkRY",
+     "title": "01/12/2026 - ORAÇÃO DA MADRUGADA PREPARA O MEU MILAGRE NESTE NOVO DIA  @IzabelFerreira",
+     "metric": "≈146 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/UKKP4vYYkRY/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "01/12/2026 - МОЛИТВА НА СВІТАНКУ ПРИГОТУЙ МОЄ ДИВО ЦЬОГО НОВОГО ДНЯ @IzabelFerreira"
+    }
+   ],
+   "first_seen": "2026-11-24T18:38+02:00",
+   "last_seen": "2026-12-04T17:24+02:00",
+   "days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04"
+   ]
+  },
+  "the-chosen-s6": {
+   "title": "The Chosen: фінал 6 сезону і різдвяний спецвипуск «The Three Kings»",
+   "summary": "Останній щотижневий епізод 6 сезону виходить 6 грудня на Prime Video. Далі різдвяний спецвипуск «The Three Kings» на Fox.",
+   "why_now": "За одним із джерел, «The Three Kings» вийде 14 грудня на Fox, а наступного дня на Hulu. Дату ще треба підтвердити. Глядачі в EN-US обговорюють обидві прем'єри.",
+   "ad_idea": "POV-драма «родина вперше дивиться різдвяну історію разом» з гачком про трьох мудреців, які йшли за зіркою роками.",
+   "type": "theme",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "rising",
+   "relevance": 64,
+   "evidence": [
+    {
+     "source": "web",
+     "url": "https://www.christianity.com/wiki/current-events/the-chosen-is-bringing-a-new-christmas-episode-to-fox-in-december.html",
+     "title": "‘The Chosen’ Is Bringing a New Christmas Episode to Fox in December",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "web",
+     "url": "https://whatsondisneyplus.com/the-chosen-the-three-kings-trailer-released/",
+     "title": "The Chosen: The Three Kings trailer released",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "web",
+     "url": "https://relevantmagazine.com/culture/movies/the-first-trailer-for-the-chosen-crucifixion-is-here/",
+     "title": "The First Trailer for ‘The Chosen: Crucifixion’ Is Here",
+     "metric": "понад 900 тис. переглядів трейлера",
+     "thumb": null,
+     "seen": "2026-12-04"
+    },
+    {
+     "source": "news",
+     "url": "https://desdelafe.mx/noticias/cultura/no-tengo-fuerzas-la-crucifixion-de-jesus-que-llevo-al-limite-al-creador-de-the-chosen/",
+     "title": "“No tengo fuerzas”: la crucifixión de Jesús que llevó al límite al creador de The Chosen",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-04",
+     "title_uk": "«У мене немає сил»: розп'яття Ісуса, яке довело до межі творця The Chosen"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=zHvJcbens6w",
+     "title": "Jesus Is Sentenced to Crucifixion | The Chosen Season 6 | Clip | Prime Video",
+     "metric": "487 тис. переглядів, ~55 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/zHvJcbens6w/mqdefault.jpg",
+     "seen": "2026-12-04"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ClWDMIyX5c8",
+     "title": "Jim Caviezel Revela Por Qué Mel Gibson Lo Reemplazó como JESÚS…",
+     "metric": "1 млн переглядів, 846 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/ClWDMIyX5c8/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Джим Кевізел розкриває, чому Мел Гібсон замінив його як ІСУС…"
+    },
+    {
+     "source": "web",
+     "url": "https://cbn.com/news/entertainment/actor-jim-caviezel-will-not-return-role-jesus-resurrection-christ",
+     "title": "Actor Jim Caviezel will not return to role of Jesus in Resurrection of the Christ",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "web",
+     "url": "https://churchleaders.com/news/2215951-the-chosen-season-6-release-date-theatrical-finale.html",
+     "title": "‘The Chosen’ Season 6 Sets Release Date, but Fans Will Wait Months for Theatrical Finale",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-01"
+    }
+   ],
+   "first_seen": "2026-11-24T18:38+02:00",
+   "last_seen": "2026-12-05T17:11+02:00",
+   "days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  "advento-natal-inicio": {
+   "title": "Адвент: «підготуй серце» і справжній сенс Різдва",
+   "summary": "Щоденні гомілії Адвенту, адвентові пісні («Prepare o coração») і короткі едити «Christmas is about the birth of Jesus».",
+   "why_now": "Завтра Друга неділя Адвенту. Гомілія 1-го тижня Адвенту набирає ~29 тис. переглядів за добу, а EN-едит про сенс Різдва — 312 тис. переглядів у TikTok.",
+   "ad_idea": "Текстовий слайдшоу «Ти знаєш Jingle Bells напам'ять, а Луки 2?» — квіз із віршами різдвяної історії.",
+   "type": "theme",
+   "markets": [
+    "pt-br",
+    "en-us",
+    "es-mx"
+   ],
+   "denoms": [
+    "catholic",
+    "protestant"
+   ],
+   "status": "rising",
+   "relevance": 78,
+   "evidence": [
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@kahale60/video/7713652316582333727",
+     "title": "#catholic #advent #christiantiktok",
+     "metric": "212 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-segundo-domingo-advento.html",
+     "title": "Reflexão para o Segundo Domingo do Advento",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "Роздуми на Другу неділю Адвенту"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZsPou0j22fA",
+     "title": "Prepare o Coração para a Chegada de Jesus",
+     "metric": "81 тис. переглядів, ~21 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/ZsPou0j22fA/mqdefault.jpg",
+     "seen": "2026-12-05",
+     "title_uk": "Приготуйте серце до приходу Ісуса"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ez2M3seMj10",
+     "title": "HOMILIA DIÁRIA | 1ª Semana do Advento",
+     "metric": "54 тис. переглядів, ~29 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/ez2M3seMj10/mqdefault.jpg",
+     "seen": "2026-12-05",
+     "title_uk": "ЩОДЕННА ГОМІЛІЯ | 1-й тиждень Адвенту"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@alexvexx444/video/7715178798114770198",
+     "title": "Christmas is about the birth of Jesus Christ, the Son of God",
+     "metric": "312 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "news",
+     "url": "https://www.christianpost.com/voices/why-do-we-know-jingle-bells-better-than-the-christmas-story.html",
+     "title": "Why do we know 'Jingle Bells' better than the Christmas story?",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "news",
+     "url": "https://www.christianpost.com/news/chris-pratt-urges-fans-to-turn-to-jesus-this-christmas.html",
+     "title": "Chris Pratt urges fans to turn to Jesus this Christmas: ‘He’s here right now’",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-04"
+    },
+    {
+     "source": "news",
+     "url": "https://religionnews.com/2026/12/03/the-great-advent-cash-grab-unto-us-a-snack-is-given/",
+     "title": "The Great Advent Cash Grab: Unto Us a Snack Is Given",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-11-24T18:38+02:00",
+   "last_seen": "2026-12-05T17:11+02:00",
+   "days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  "goodness-of-god-worship-playlists": {
+   "title": "Довгі worship-плейлисти («Goodness of God», «Músicas Gospel Mais Tocadas»)",
+   "summary": "Багатогодинні добірки хвалебних пісень лишаються найпереглядуванішим музичним форматом на всіх трьох ринках.",
+   "why_now": "PT-BR: «Top 99 Músicas Gospel Mais Tocadas» має ~104 тис. переглядів на добу. ES-MX: «Música cristiana para sentir la presencia de Dios» ~87 тис. на добу. EN-US: «Powerful Worship Songs 2026» ~19 тис. на добу.",
+   "ad_idea": "Пісня-історія або слайдшоу під знайому worship-мелодію, гачок «пісня, яку слухає вся церква цього грудня».",
+   "type": "sound",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "steady",
+   "relevance": 70,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=1ufUfahtYy8",
+     "title": "Powerful Worship Songs, Best Praise And Worship Songs 2026 Playlist",
+     "metric": "290 тис. переглядів, ~19 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/1ufUfahtYy8/mqdefault.jpg",
+     "seen": "2026-12-04"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=twlC5vjXbrw",
+     "title": "Top 99 Músicas Gospel Mais Tocadas, Louvores de Adoração 2026",
+     "metric": "360 тис. переглядів, ~104 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/twlC5vjXbrw/mqdefault.jpg",
+     "seen": "2026-12-04",
+     "title_uk": "Топ 99 найпопулярніших госпел-пісень, хвала і поклоніння 2026"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=cyHmDya2-f4",
+     "title": "MUSICA CRISTIANA PARA SENTIR LA PRESENCIA DE DIOS",
+     "metric": "176 тис. переглядів, ~87 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/cyHmDya2-f4/mqdefault.jpg",
+     "seen": "2026-12-04",
+     "title_uk": "ХРИСТИЯНСЬКА МУЗИКА, ЩОБ ВІДЧУТИ ПРИСУТНІСТЬ БОГА"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ww0izVA3sog",
+     "title": "Músicas Gospel Mais Tocadas, Top Gospel, Louvores de Adoração 2026",
+     "metric": "442 тис. переглядів, 67 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/ww0izVA3sog/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "Найпопулярніші євангельські пісні, Топ євангельських, Хвалебні пісні поклоніння 2026"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ePwanSS0Zvw",
+     "title": "MÚSICA CRISTIANA 2026 PODEROSAS ALABANZAS CRISTIANAS ADORACION",
+     "metric": "525 тис. переглядів, 93 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/ePwanSS0Zvw/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "ХРИСТИЯНСЬКА МУЗИКА 2026 ПОТУЖНІ ХРИСТИЯНСЬКІ ПІСНІ ПРОСЛАВЛЕННЯ ПОКЛОНІННЯ"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Cb-RoGgmmKM",
+     "title": "Best Worship Songs 2026 - Goodness Of God",
+     "metric": "90 тис. переглядів, 35 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/Cb-RoGgmmKM/mqdefault.jpg",
+     "seen": "2026-12-01"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ri-W4KDsoeM",
+     "title": "LEVANTO MIS MANOS - PODEROSAS ALABANZAS CRISTIANAS",
+     "metric": "186 тис. переглядів, ~83 тис./добу",
+     "thumb": "https://i.ytimg.com/vi/ri-W4KDsoeM/mqdefault.jpg",
+     "seen": "2026-11-30"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=dIugBZCXfXw",
+     "title": "Goodness Of God - Best Worship Songs 2026",
+     "metric": "~30 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/dIugBZCXfXw/mqdefault.jpg",
+     "seen": "2026-11-30"
+    }
+   ],
+   "first_seen": "2026-11-25T10:21+02:00",
+   "last_seen": "2026-12-04T17:24+02:00",
+   "days": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-04"
+   ]
+  },
+  "guadalupe-2026-peregrinacion": {
+   "title": "Тиждень Діви Гваделупської: новена і паломництво",
+   "summary": "Новена до Гваделупи почалася 4 грудня. В TikTok дівчата знімають «я так чекаю 12 грудня», а мексиканські медіа пишуть про приблизно 13 млн паломників.",
+   "why_now": "До 12 грудня 7 днів. За даними алькальдії Густаво А. Мадеро, Базиліка чекає 13,5 млн людей між 5 і 14 грудня. Католицьке відео з TikTok про новену набрало 151 тис. переглядів.",
+   "ad_idea": "Драма-POV «бабуся вперше бере онуку в паломництво до Базиліки» з гачком «Prometí que si sanaba, caminaría hasta Ella».",
+   "type": "theme",
+   "markets": [
+    "es-mx",
+    "en-us"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "status": "rising",
+   "relevance": 90,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://www.publimetro.com.mx/noticias/2026/11/03/virgen-de-guadalupe-2026-preparan-megaoperativo-de-seguridad-para-13-millones-de-peregrinos-en-cdmx/",
+     "title": "Virgen de Guadalupe 2026: megaoperativo para 13 millones de peregrinos",
+     "metric": "~13 млн паломників очікують",
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "Діва Гваделупська 2026: мегаоперація для 13 мільйонів паломників"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@aubreycorrigan/video/7715262995068112141",
+     "title": "the novena starts on december 4th!! #guadalupe #novena",
+     "metric": "151 тис. переглядів, 37 тис. лайків",
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "news",
+     "url": "https://desdelafe.mx/virgen-de-guadalupe/como-vivir-el-adviento-a-ejemplo-de-la-virgen-de-guadalupe/",
+     "title": "Desde la fe: Adviento a ejemplo de la Virgen de Guadalupe: ¿cómo vivirlo?",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "З віри: Адвент за прикладом Діви Гваделупської: як його прожити?"
+    },
+    {
+     "source": "news",
+     "url": "https://desdelafe.mx/noticias/iglesia-en-el-mundo/relacion-virgen-de-guadalupe-santisimo/",
+     "title": "¿Qué relación tiene la Virgen de Guadalupe con el Santísimo?",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-04",
+     "title_uk": "Який зв'язок має Діва Гваделупська з Найсвятішими Тайнами?"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=g9x8yY-twOQ",
+     "title": "Santo Rosario MARTES 1 de DICIEMBRE, Rosario a Virgen de Guadalupe",
+     "metric": "61 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/g9x8yY-twOQ/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Святий Розарій, ВІВТОРОК, 1 ГРУДНЯ, Розарій до Діви Марії Гваделупської"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=g8PUMjo1Kho",
+     "title": "Así fue la vida de san Juan Diego: esquivó a la Virgen",
+     "metric": "217 тис. переглядів за 5 днів",
+     "thumb": "https://i.ytimg.com/vi/g8PUMjo1Kho/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Таким було життя святого Хуана Дієго: він уникав Діви Марії"
+    },
+    {
+     "source": "news",
+     "url": "https://es.aleteia.org/2026/12/01/leon-xiv-celebrara-la-fiesta-de-guadalupe-en-la-parroquia-mas-mexicana-de-roma/",
+     "title": "León XIV celebrará la fiesta de Guadalupe en la parroquia más mexicana de Roma",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02",
+     "title_uk": "Лев XIV відсвяткує свято Гваделупської Божої Матері у наймексиканськішій парафії Рима"
+    },
+    {
+     "source": "web",
+     "url": "https://www.ejecentral.com.mx/12-de-diciembre-cuando-empiezan-las-peregrinaciones-a-la-basilica-de-guadalupe-fechas-y-calles-afectadas",
+     "title": "12 de diciembre: ¿Cuándo empiezan las peregrinaciones a la Basílica de Guadalupe?",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02",
+     "title_uk": "12 грудня: Коли починаються паломництва до Базиліки Гваделупи?"
+    }
+   ],
+   "first_seen": "2026-11-25T10:21+02:00",
+   "last_seen": "2026-12-05T17:11+02:00",
+   "days": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  "reacao-internet-cristao": {
+   "title": "Реакції та «тести» на християнський інтернет",
+   "summary": "Ютубери тестують «найдивніші християнські товари» і реагують на християнський TikTok; глядачі сперечаються в коментарях.",
+   "why_now": "«I Tested The Weirdest Christian Products» має 181 тис. переглядів за 4 дні (40 тис. за добу), «Christian Tiktok is Disgusting» 153 тис. за 3 дні.",
+   "ad_idea": "POV-реакція: молодь дивиться наш креатив і реагує щиро. Гачок: «Я думав, буде крінж, а в кінці заплакав».",
+   "type": "format",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "steady",
+   "relevance": 65,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=XO0xq97uW2s",
+     "title": "I Tested The Weirdest Christian Products",
+     "metric": "181 тис. переглядів за 4 дні",
+     "thumb": "https://i.ytimg.com/vi/XO0xq97uW2s/mqdefault.jpg",
+     "seen": "2026-11-26"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=DKRXu_KfKPo",
+     "title": "Christian Tiktok is Disgusting",
+     "metric": "153 тис. переглядів за 3 дні",
+     "thumb": "https://i.ytimg.com/vi/DKRXu_KfKPo/mqdefault.jpg",
+     "seen": "2026-11-26"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=JktMHOiLrkY",
+     "title": "I Can't Believe This Pastor Played GTA 6",
+     "metric": "+26 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/JktMHOiLrkY/mqdefault.jpg",
+     "seen": "2026-11-25"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=L5v-mqQdevw",
+     "title": "Eu enganei a IA Emma para ela considerar genuinamente Jesus",
+     "metric": "198 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/L5v-mqQdevw/mqdefault.jpg",
+     "seen": "2026-11-25",
+     "title_uk": "Я перехитрив ШІ Emma, щоб вона щиро задумалася про Ісуса"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=kdfiH9FOxj8",
+     "title": "Should Christians play VIDEO GAMES? (You Might Not Like This Answer) | Live Free",
+     "metric": "184 тис. переглядів, +6 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/kdfiH9FOxj8/mqdefault.jpg",
+     "seen": "2026-11-25"
+    },
+    {
+     "source": "news",
+     "url": "https://www.christianpost.com/news/peter-hitchens-says-gta-needs-church-undermines-christianity.html",
+     "title": "Peter Hitchens says 'GTA 6' needs a church, 'undermines 2,000 years of Christian civilization'",
+     "metric": null,
+     "thumb": "https://cdn.christianpost.com/files/cache/thumbnail/27/28/272860_w_550_367_683_464.jpg?v=20261124132037",
+     "seen": "2026-11-25"
+    },
+    {
+     "source": "web",
+     "url": "https://churchleaders.com/news/2225825-grand-theft-auto-prompts-debate.html",
+     "title": "GTA6 Prompts Debate About What Content Christians Should Consume",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-25"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=gTPPz6qHjJg",
+     "title": "A Look At \"Pastor\" Kim: You Just Can't Make This Stuff Up",
+     "metric": "253 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/gTPPz6qHjJg/mqdefault.jpg",
+     "seen": "2026-11-25"
+    }
+   ],
+   "first_seen": "2026-11-25T10:21+02:00",
+   "last_seen": "2026-11-26T10:25+02:00",
+   "days": [
+    "2026-11-25",
+    "2026-11-26"
+   ]
+  },
+  "dia-do-evangelico-dia-da-biblia": {
+   "title": "Dia Nacional do Evangélico (30.11) і Dia da Bíblia (13.12) у Бразилії",
+   "summary": "Сьогодні День євангельських християн (вихідний у федеральному окрузі та частині міст), далі — День Біблії.",
+   "why_now": "30.11 — сьогодні; Dia da Bíblia через 13 днів; ЗМІ знову пояснюють, де це вихідний.",
+   "ad_idea": "Вуличне інтерв'ю «Você lê a Bíblia todo dia?» як міст від Dia do Evangélico до Dia da Bíblia.",
+   "type": "theme",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "steady",
+   "relevance": 78,
+   "evidence": [
+    {
+     "source": "web",
+     "url": "https://www.proximoferiado.net/dias/dia-do-evangelico",
+     "title": "Dia do Evangélico 2026",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-30",
+     "title_uk": "День євангельських християн 2026"
+    },
+    {
+     "source": "web",
+     "url": "https://www.calendarr.com/brasil/dia-do-evangelico/",
+     "title": "Dia do Evangélico — Calendarr",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-30",
+     "title_uk": "День євангельських християн — Calendarr"
+    },
+    {
+     "source": "news",
+     "url": "https://goodprime.co/biblia-365-cronologica-facilita-leitura-escrituras-139980/",
+     "title": "Nova “Bíblia 365 cronológica” facilita a leitura das Escrituras em um ano",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-28",
+     "title_uk": "Нова «Хронологічна Біблія 365» полегшує читання Писання за один рік"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=spdvSn05sOk",
+     "title": "Louvores de Adoração,Nova Hinos Evangélicos,Top100 Músicas Gospel Mais Tocadas 2026, Louvores#GOSPEL",
+     "metric": "177 тис. переглядів за 1 день",
+     "thumb": "https://i.ytimg.com/vi/spdvSn05sOk/mqdefault.jpg",
+     "seen": "2026-11-27",
+     "title_uk": "Хвала та Поклоніння, Нові Євангельські Гімни, Топ-100 Найпопулярніших Госпел Пісень 2026, Хвала#GOSPEL"
+    },
+    {
+     "source": "news",
+     "url": "http://guiame.com.br/gospel/missoes-acao-social/igreja-batiza-dezenas-de-pessoas-na-avenida-paulista-foram-alcancados-pela-graca.html",
+     "title": "Igreja batiza dezenas de pessoas na Avenida Paulista",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-26",
+     "title_uk": "Церква хрестить десятки людей на Авеніда Пауліста"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=RBH7yYiFcJU",
+     "title": "Top 99 Músicas Gospel Mais Tocadas 2026 | Louvores de Adoração",
+     "metric": "+12 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/RBH7yYiFcJU/mqdefault.jpg",
+     "seen": "2026-11-25",
+     "title_uk": "Топ-99 найпопулярніших госпел-пісень 2026 | Хвала і поклоніння"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=0uCyqs4VWB0",
+     "title": "A Verdadeira HISTÓRIA De JÓ | Pr Claudio Duarte",
+     "metric": "+16 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/0uCyqs4VWB0/mqdefault.jpg",
+     "seen": "2026-11-25",
+     "title_uk": "Справжня ІСТОРІЯ ЙОВА | Pr Claudio Duarte"
+    }
+   ],
+   "first_seen": "2026-11-25T10:21+02:00",
+   "last_seen": "2026-11-30T10:49+02:00",
+   "days": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30"
+   ]
+  },
+  "pagode-gospel": {
+   "title": "Pagode gospel",
+   "summary": "Gospel у стилі бразильського пагоде: легкий, танцювальний, для молоді та сімейних застіль.",
+   "why_now": "Плейлист «PAGODE GOSPEL 2026 – ATUALIZADA – AS MAIS TOCADAS» найшвидше набирає підписників серед louvor-плейлистів Spotify. Новий кліп Marcados Pagode Gospel «Santo Pra Sempre» додає +8 тис. переглядів за добу.",
+   "ad_idea": "Тло для легкого креативу «родина за столом на Різдво» (PT-BR): пагоде-приспів у перші 3 секунди замість повільного worship.",
+   "type": "sound",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "new",
+   "relevance": 58,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=p5g2D3raGLI",
+     "title": "Marcados Pagode Gospel | Santo Pra Sempre [Clipe Oficial]",
+     "metric": "25 тис. переглядів, +8 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/p5g2D3raGLI/mqdefault.jpg",
+     "seen": "2026-11-25"
+    },
+    {
+     "source": "spotify",
+     "url": "https://www.artist.tools/pt-br/melhores-playlists/louvor",
+     "title": "Melhores playlists de Louvor em 2026 (PAGODE GOSPEL 2026 на 1-му місці)",
+     "metric": "#1 за ростом підписників серед louvor-плейлистів",
+     "thumb": null,
+     "seen": "2026-11-25",
+     "title_uk": "Найкращі плейлісти прославлення 2026 (PAGODE GOSPEL 2026 на 1-му місці)"
+    }
+   ],
+   "first_seen": "2026-11-25T10:21+02:00",
+   "last_seen": "2026-11-25T10:21+02:00",
+   "days": [
+    "2026-11-25"
+   ]
+  },
+  "centenario-cristero-viva-cristo-rey": {
+   "title": "100 років руху кристерос: «¡Viva Cristo Rey!»",
+   "summary": "Вигук «¡Viva Cristo Rey!» вийшов за межі церкви: так попрощалася з титулом «Міс Всесвіт» мексиканка Фатіма Bosch, і це обговорюють католицькі та євангельські медіа.",
+   "why_now": "Прощальну промову Fátima Bosch підхопили The Christian Post і «Desde la fe» (розбір жесту); тиждень тому було свято Христа Царя, і триває 100-річчя кристерос.",
+   "ad_idea": "Вуличне інтерв'ю в Мехіко «¿Te atreverías a decir ¡Viva Cristo Rey! en público?» з відповідями перехожих.",
+   "type": "theme",
+   "markets": [
+    "es-mx",
+    "en-us"
+   ],
+   "denoms": [
+    "catholic",
+    "protestant"
+   ],
+   "status": "rising",
+   "relevance": 75,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://desdelafe.mx/opinion-y-blogs/columna-invitada/que-significa-proclamar-a-cristo-rey-ante-los-ojos-del-mundo-un-analisis-del-gesto-de-fatima-bosch/",
+     "title": "¿Qué significa proclamar a Cristo Rey ante los ojos del mundo?",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-27",
+     "title_uk": "Що означає проголошувати Христа Царем перед очима світу?"
+    },
+    {
+     "source": "news",
+     "url": "https://www.christianpost.com/news/ftima-bosch-says-goodbye-to-miss-universe-long-live-christ.html",
+     "title": "Fátima Bosch says goodbye to Miss Universe: 'Long live Christ the King'",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-27"
+    },
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/es/iglesia/news/2026-11/luego-de-cien-anos-aun-resuena-el-grito-viva-cristo-rey.html",
+     "title": "México. Luego de cien años aún resuena el grito: «¡Viva Cristo Rey!»",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-26",
+     "title_uk": "Мексика. Через сто років усе ще лунає вигук: «Хай живе Христос Цар!»"
+    },
+    {
+     "source": "news",
+     "url": "https://www.ewtnnews.com/world/americas/long-live-christ-the-king-the-parting-gesture-of-catholic-miss-universe",
+     "title": "‘Long live Christ the King’: The parting testimony of Miss Universe 2025 Fátima Bosch",
+     "metric": "5+ видань за добу",
+     "thumb": null,
+     "seen": "2026-11-26"
+    },
+    {
+     "source": "news",
+     "url": "https://es.aleteia.org/2026/11/25/fatima-bosch-una-miss-universo-que-comparte-su-fe-sin-miedo/",
+     "title": "Fátima Bosch: una Miss Universo que comparte su fe sin miedo",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-26",
+     "title_uk": "Fátima Bosch: Міс Всесвіт, яка безстрашно ділиться своєю вірою"
+    },
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/pt/igreja/news/2026-11/mexico-abertura-ano-jubilar-centenario-resistencia-cristera.html",
+     "title": "México. Cem anos depois, ainda ecoa o grito: «Viva Cristo Rei!»",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-26",
+     "title_uk": "Мексика. Сто років потому досі лунає заклик: «Хай живе Христос Цар!»"
+    },
+    {
+     "source": "news",
+     "url": "https://desdelafe.mx/opinion-y-blogs/in-principio-erat-verbum/la-cristiada-fe-y-testimonio/",
+     "title": "La Cristiada: fe y testimonio",
+     "metric": null,
+     "thumb": "https://desdelafe.mx/wp-content/uploads/2026/11/cristeros.webp",
+     "seen": "2026-11-25",
+     "title_uk": "Крістіада: віра і свідчення"
+    },
+    {
+     "source": "news",
+     "url": "https://www.ewtnnews.com/es/mundo/america/cristiada-catolicos-mexico-cristo-rey",
+     "title": "Cristiada: católicos de México y Cristo Rey",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-25",
+     "title_uk": "Крістіада: католики Мексики та Христос Цар"
+    }
+   ],
+   "first_seen": "2026-11-25T17:11+02:00",
+   "last_seen": "2026-11-27T10:24+02:00",
+   "days": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27"
+   ]
+  },
+  "apologetica-debates": {
+   "title": "Дебати й діалоги про віру",
+   "summary": "Відео-дебати християн із представниками інших релігій і дружні розмови пастора та священника збирають великі перегляди і коментарі.",
+   "why_now": "«HEATED DEBATE: 2 Christians vs 2 Muslims» має 513 тис. переглядів за тиждень (~64 тис. на добу). У PT-BR інтерв'ю пастора з католицьким священником має ~3,7 тис. на добу.",
+   "ad_idea": "Вуличне інтерв'ю «Одне питання, яке ви поставили б Ісусу?» з двома співрозмовниками за одним столом, без конфлікту, з теплим фіналом.",
+   "type": "format",
+   "markets": [
+    "en-us",
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "rising",
+   "relevance": 66,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=T8-U3CznyrM",
+     "title": "HEATED DEBATE: 2 Christians vs 2 Muslims",
+     "metric": "513 тис. переглядів, ~64 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/T8-U3CznyrM/mqdefault.jpg",
+     "seen": "2026-12-04"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=TD84g297hJY",
+     "title": "O PASTOR ficou espantado novamente em ENTREVISTA com Sacerdote CATÓLICO",
+     "metric": "48 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/TD84g297hJY/mqdefault.jpg",
+     "seen": "2026-12-04",
+     "title_uk": "ПАСТОР знову був вражений в ІНТЕРВ'Ю з КАТОЛИЦЬКИМ священником"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=3xlfAmLrcNM",
+     "title": "1 Catholic Vs 12 Protestants: Salvation, Heresy and The Bible",
+     "metric": "1,1 млн переглядів, 188 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/3xlfAmLrcNM/mqdefault.jpg",
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=xlc_JspN_0E",
+     "title": "Experto en Jesús Explica Por Qué Sabemos que Existió",
+     "metric": "317 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/xlc_JspN_0E/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Експерт пояснює, чому ми знаємо, що Ісус існував"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=EzUIeBL3ad8",
+     "title": "Atheists Accidentally Made a Christian Game",
+     "metric": "376 тис. переглядів, ~42 тис./добу",
+     "thumb": "https://i.ytimg.com/vi/EzUIeBL3ad8/mqdefault.jpg",
+     "seen": "2026-11-30"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Bh9Qs9qeb9Q",
+     "title": "The Catholic Answer to the Trolley Problem",
+     "metric": "54 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/Bh9Qs9qeb9Q/mqdefault.jpg",
+     "seen": "2026-11-30"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=YQgcKmLWnmY",
+     "title": "1 Christian Vs 3 Atheists: Morality, Jesus and The Bible",
+     "metric": "244 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/YQgcKmLWnmY/mqdefault.jpg",
+     "seen": "2026-11-28"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=pOndWEohmkg",
+     "title": "The ULTIMATE BIBLE STUDY To Prove That JESUS IS GOD!",
+     "metric": "189 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/pOndWEohmkg/mqdefault.jpg",
+     "seen": "2026-11-28"
+    }
+   ],
+   "first_seen": "2026-11-26T10:25+02:00",
+   "last_seen": "2026-12-04T17:24+02:00",
+   "days": [
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04"
+   ]
+  },
+  "louvores-ia-covers": {
+   "title": "«IA»-версії louvor: ШІ-кавери у стилі відомих співаків",
+   "summary": "Канали викладають годинні підбірки louvor, згенеровані ШІ «у стилі» відомих співаків, і пишуть «IA» прямо в назві.",
+   "why_now": "«FERNANDINHO IA — Os Melhores Louvores» має 38 тис. переглядів за добу на другий день. Паралельно Tidal видаляє 29 млн згенерованих ШІ пісень, і християнські медіа обговорюють ШІ-музику.",
+   "ad_idea": "Для пісенних креативів: оригінальний ШІ-трек у стилі louvor з чесною міткою «IA» в описі. Чужих співаків не імітувати.",
+   "type": "sound",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "new",
+   "relevance": 60,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=cHPmV74zJEA",
+     "title": "FERNANDINHO IA - Os Melhores Louvores de Adoração - Lançamento Gospel 2026",
+     "metric": "38 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/cHPmV74zJEA/mqdefault.jpg",
+     "seen": "2026-11-26",
+     "title_uk": "FERNANDINHO IA - Найкращі пісні поклоніння - Госпел-реліз 2026"
+    }
+   ],
+   "first_seen": "2026-11-26T10:25+02:00",
+   "last_seen": "2026-11-26T10:25+02:00",
+   "days": [
+    "2026-11-26"
+   ]
+  },
+  "nada-faltando-nada-quebrado": {
+   "title": "«Nothing missing, nothing broken» / «Nada faltando, nada quebrado, nada fora do lugar»",
+   "summary": "Молитовна формула, яку подають як значення слова «шалом»: щоб у житті нічого не бракувало, нічого не було зламаним і все було на своєму місці. Так називають молитовні марафони й щоденні молитви.",
+   "why_now": "Цього тижня йде англомовний молитовний марафон «NOTHING MISSING, NOTHING BROKEN» (вже 4-й день, 654 тис. переглядів за один випуск). У Бразилії паралельно з'являються «Oração do dia nada faltando, nada quebrado» (200 тис., ~50 тис. за добу), а у блогах пишуть, що фраза завірусилась у TikTok.",
+   "ad_idea": "Текстовий слайдшоу або пісня з трьома рядками «нічого не бракує / нічого не зламано / усе на своєму місці» і гачком «Ось що насправді означає шалом».",
+   "type": "verse",
+   "markets": [
+    "en-us",
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "new",
+   "relevance": 82,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=zsdAUDUr2k0",
+     "title": "NOTHING MISSING, NOTHING BROKEN [DAY 4] || NSPPD",
+     "metric": "654 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/zsdAUDUr2k0/mqdefault.jpg",
+     "seen": "2026-11-26"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=tknwJKdTEEk",
+     "title": "ORAÇÃO DO DIA NADA FALTANDO, NADA QUEBRADO NADA FORA DO LUGAR",
+     "metric": "200 тис. переглядів, ~50 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/tknwJKdTEEk/mqdefault.jpg",
+     "seen": "2026-11-26",
+     "title_uk": "МОЛИТВА ДНЯ НІЧОГО НЕ БРАКУЄ, НІЧОГО НЕ ЗЛАМАНО, НІЧОГО НЕ НА СВОЄМУ МІСЦІ"
+    },
+    {
+     "source": "web",
+     "url": "https://jessicapetit.substack.com/p/nada-faltando-nada-quebrando-nada",
+     "title": "Nada faltando, nada quebrando, nada fora do lugar",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-26",
+     "title_uk": "Нічого не бракує, нічого не зламано, нічого не на своєму місці"
+    }
+   ],
+   "first_seen": "2026-11-26T17:33+02:00",
+   "last_seen": "2026-11-26T17:33+02:00",
+   "days": [
+    "2026-11-26"
+   ]
+  },
+  "kids-bible-animation-natal": {
+   "title": "Дитячі біблійні мультфільми перед Різдвом",
+   "summary": "Повні епізоди біблійної анімації для дітей набирають десятки тисяч переглядів на добу.",
+   "why_now": "Superbook «Jesus Heals the Blind» ≈55 тис./добу (EN), Superlibro «Jesús y la Prueba en el desierto» 414 тис. (≈46 тис./добу, ES).",
+   "ad_idea": "3D-мультик під пісню про народження Ісуса з дитиною-оповідачем; гачок «Що ти розкажеш дітям про Різдво?».",
+   "type": "format",
+   "markets": [
+    "en-us",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "rising",
+   "relevance": 70,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=YaZ2tNrwlOo",
+     "title": "Superbook - Jesus Heals the Blind - Season 4 Episode 6",
+     "metric": "230 тис. переглядів, ≈55 тис./добу",
+     "thumb": "https://i.ytimg.com/vi/YaZ2tNrwlOo/mqdefault.jpg",
+     "seen": "2026-11-28"
+    },
+    {
+     "source": "instagram",
+     "url": "https://www.instagram.com/p/DgBSqtdRfMX/",
+     "title": "Deus Cuida de Mim! #GospelInfantil",
+     "metric": "20 тис. лайків",
+     "thumb": null,
+     "seen": "2026-11-28",
+     "title_uk": "Бог дбає про мене! #GospelInfantil"
+    },
+    {
+     "source": "news",
+     "url": "https://aleteia.org/2026/11/27/introducing-the-tiny-saints-show/",
+     "title": "Introducing … “The Tiny Saints Show!”",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-28"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=cb4b29dDq6s",
+     "title": "Jesús y la Prueba en el desierto │ Temporada 4 Episodio 11 Superlibro",
+     "metric": "414 тис. переглядів, ≈46 тис./добу",
+     "thumb": "https://i.ytimg.com/vi/cb4b29dDq6s/mqdefault.jpg",
+     "seen": "2026-11-28",
+     "title_uk": "Ісус і випробування в пустелі │ Сезон 4 Епізод 11 Суперкнига"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=uIXiIjXibEE",
+     "title": "Why Do We Celebrate Christmas? (The Full Story of Jesus' Birth for Kids)",
+     "metric": "96 тис. переглядів за 6 днів",
+     "thumb": "https://i.ytimg.com/vi/uIXiIjXibEE/mqdefault.jpg",
+     "seen": "2026-11-27"
+    }
+   ],
+   "first_seen": "2026-11-27T10:24+02:00",
+   "last_seen": "2026-11-28T17:17+02:00",
+   "days": [
+    "2026-11-27",
+    "2026-11-28"
+   ]
+  },
+  "testemunho-conversao-testify": {
+   "title": "Відео-свідчення «як я прийшов до Ісуса»",
+   "summary": "Довгі й короткі свідчення від першої особи: колишній бандит, боксерка, людина з хронічною хворобою. Церкви викладають свідчення членів громади.",
+   "why_now": "У EN-US цього тижня faith-YouTube майже повністю складається зі свідчень. «Testimony of a thug who called out to Jesus» набрало 22,6 тис., свідчення в Cornerstone Chapel — ~390 за добу.",
+   "ad_idea": "Інтерв'ю-свідчення «Я був тим, кого всі списали» з різким першим кадром «до» і тихим «після».",
+   "type": "format",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "steady",
+   "relevance": 66,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=cYbnWjtlAUk",
+     "title": "Testimony of a thug who called out to Jesus",
+     "metric": "22,6 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/cYbnWjtlAUk/mqdefault.jpg",
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=1YPh-kpQq_4",
+     "title": "Paul Kordon's Testimony | Cornerstone Chapel",
+     "metric": "4,3 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/1YPh-kpQq_4/mqdefault.jpg",
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=_7q2_5bNoFM",
+     "title": "JOJO TODYNHO CONTA TESTEMUNHO DE LIBERTAÇÃO",
+     "metric": "214 тис., 72 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/_7q2_5bNoFM/mqdefault.jpg",
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=mWYG5MbttZs",
+     "title": "If You Think God Has Forgotten You, Watch This Testimony!",
+     "metric": "89 тис. за тиждень",
+     "thumb": "https://i.ytimg.com/vi/mWYG5MbttZs/mqdefault.jpg",
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=glohykedG2M",
+     "title": "Ex-Christian & Ex-New Ager Discussion",
+     "metric": "383 тис., 37 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/glohykedG2M/mqdefault.jpg",
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@josephr13.0/video/7714068719361592606",
+     "title": "There is a newness in Christ that is waiting for you…",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-01"
+    },
+    {
+     "source": "news",
+     "url": "https://aleteia.org/2026/11/30/data-shows-increased-number-dedicate-their-lives-to-jesus/",
+     "title": "Data shows increased number dedicate their lives to Jesus",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-30"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=QHpiJRgBtJ4",
+     "title": "I’m Here To Testify! | Pastor Steven Furtick",
+     "metric": "690 тис. переглядів, ≈33 тис./добу",
+     "thumb": "https://i.ytimg.com/vi/QHpiJRgBtJ4/mqdefault.jpg",
+     "seen": "2026-11-28"
+    }
+   ],
+   "first_seen": "2026-11-27T18:20+02:00",
+   "last_seen": "2026-12-05T17:11+02:00",
+   "days": [
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-05"
+   ]
+  },
+  "historia-biblica-como-realmente": {
+   "title": "Біблійні історії «як це було насправді»: дитинство Ісуса, доля ворогів Ісуса, 2000 років за 50 хвилин",
+   "summary": "Наративні ролики-реконструкції з ШІ-візуалом або архівом: «Así fue la infancia de Jesús en una aldea pobre de Galilea», «Cómo murió realmente cada enemigo de Jesús».",
+   "why_now": "В ES-MX три такі ролики за тиждень набрали 107–220 тис. кожен (до ≈42 тис./добу); в EN-US «The ENTIRE 2,000 Years of Christianity in 50 minutes» — 112 тис.",
+   "ad_idea": "ШІ-драма «Ніч у Назареті: як насправді жила родина Ісуса» на 30 сек перед Різдвом, гачок «Ви ніколи не чули цієї частини історії».",
+   "type": "format",
+   "markets": [
+    "es-mx",
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "new",
+   "relevance": 82,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Q9RFbuXeZRg",
+     "title": "Así Fue la Infancia de Jesús en una Aldea Pobre de Galilea",
+     "metric": "220 тис. переглядів, ≈42 тис./добу",
+     "thumb": "https://i.ytimg.com/vi/Q9RFbuXeZRg/mqdefault.jpg",
+     "seen": "2026-11-28",
+     "title_uk": "Таким було дитинство Ісуса в бідному селищі Галілеї"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=987anUfbNwU",
+     "title": "Cómo Murió Realmente Cada Enemigo de Jesús",
+     "metric": "120 тис. переглядів, ≈35 тис./добу",
+     "thumb": "https://i.ytimg.com/vi/987anUfbNwU/mqdefault.jpg",
+     "seen": "2026-11-28",
+     "title_uk": "Як насправді помер кожен ворог Ісуса"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=jIak19R3hOU",
+     "title": "The ENTIRE 2,000 Years of Christianity in 50 minutes",
+     "metric": "112 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/jIak19R3hOU/mqdefault.jpg",
+     "seen": "2026-11-28"
+    }
+   ],
+   "first_seen": "2026-11-28T10:16+02:00",
+   "last_seen": "2026-11-28T10:16+02:00",
+   "days": [
+    "2026-11-28"
+   ]
+  },
+  "medalha-milagrosa-leao": {
+   "title": "Медаль Чудотворна: Папа Лев XIV у Sant'Andrea delle Fratte",
+   "summary": "Католицькі медіа масово пишуть про Медаль Чудотворну: історія девоції, символіка, візит Папи до римської церкви, пов'язаної з медаллю.",
+   "why_now": "27.11 (свято Медалі Чудотворної) Лев XIV відкрив адвентові візити саме там; за 48 год. понад 8 матеріалів у Vatican News, Aleteia (EN/PT/ES), Canção Nova і EWTN.",
+   "ad_idea": "Коротка ШІ-драма «бабусина медалька»: онука знаходить медаль і дізнається її історію; гачок «Ти знаєш, що означає цей знак?».",
+   "type": "theme",
+   "markets": [
+    "pt-br",
+    "es-mx",
+    "en-us"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "status": "new",
+   "relevance": 70,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://pt.aleteia.org/2026/11/28/leao-xiv-diante-da-virgem-da-medalha-milagrosa-venho-como-peregrino-em-um-momento-dificil/",
+     "title": "Leão XIV, diante da Virgem da Medalha Milagrosa: “Venho como peregrino em um momento difícil”",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-28",
+     "title_uk": "Лев XIV перед Дівою Милосердної Медалі: «Приходжу як паломник у важкий час»"
+    },
+    {
+     "source": "news",
+     "url": "https://noticias.cancaonova.com/igreja/medalha-milagrosa-e-uma-devocao-mariana-de-quase-dois-seculos/",
+     "title": "Medalha Milagrosa é uma devoção mariana de quase dois séculos",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-28",
+     "title_uk": "Чудотворний медальйон — це марійне вшанування з майже двовіковою історією"
+    },
+    {
+     "source": "news",
+     "url": "https://es.aleteia.org/2026/11/27/simbolismo-de-las-joyas-de-la-mano-mano-de-maria-en-la-medalla-milagrosa/",
+     "title": "Simbolismo de las joyas de la mano de María en la Medalla Milagrosa",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-28",
+     "title_uk": "Символізм прикрас на руці Марії на Медалі Милосердя"
+    },
+    {
+     "source": "news",
+     "url": "https://www.ewtnnews.com/vatican/the-story-behind-the-miraculous-medal-church-pope-leo-xiv-will-visit-friday-before-advent",
+     "title": "The story behind the Miraculous Medal church Pope Leo XIV will visit",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-28"
+    }
+   ],
+   "first_seen": "2026-11-28T17:17+02:00",
+   "last_seen": "2026-11-28T17:17+02:00",
+   "days": [
+    "2026-11-28"
+   ]
+  },
+  "ia-pergunta-jesus": {
+   "title": "ШІ і віра: від «спитали ШІ про Ісуса» до заклику Папи",
+   "summary": "Розмова про штучний інтелект у християнському середовищі: ролики з питаннями до нейромереж і цього тижня — саміт у Римі за мотивами енцикліки Лева XIV.",
+   "why_now": "Нобелівські лауреати приєдналися до заклику Папи зробити ШІ інструментом миру; CNA і RNS висвітлюють римські конференції про ШІ.",
+   "ad_idea": "Формат «Я спитав ШІ, чи любить мене Бог» → відповідь Біблії на екрані.",
+   "type": "theme",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "other"
+   ],
+   "denoms": [
+    "catholic",
+    "protestant"
+   ],
+   "status": "steady",
+   "relevance": 60,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
+     "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-summit-nobel-peace-prize-laureates.html",
+     "title": "Pope to Nobel Peace Laureates: AI must serve peace, not domination",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "news",
+     "url": "https://www.thegospelcoalition.org/article/ai-spiritual-formation/",
+     "title": "AI Shouldn't Be Your Congregation's Go-To for Spiritual Formation",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "news",
+     "url": "https://religionnews.com/2026/12/01/advent-challenges-ai-technology/",
+     "title": "Advent challenges AI",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/pt/papa/news/2026-12/quando-o-melhor-amigo-e-um-chatbot-leao-xiv-pede-aos-jovens-rel.html",
+     "title": "Chatbot não é amigo: o alerta de Leão XIV aos jovens",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-01",
+     "title_uk": "Чат-бот — не друг: застереження Лева XIV для молоді"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=rKlmgNnhZ-8",
+     "title": "Le Preguntamos a la IA Dónde Está Jesús AHORA… y Su Respuesta Me Hizo LLORAR",
+     "metric": "254 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/rKlmgNnhZ-8/mqdefault.jpg",
+     "seen": "2026-11-30",
+     "title_uk": "Ми запитали в ШІ, де Ісус ЗАРАЗ… і Його відповідь змусила мене ПЛАКАТИ"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=3fpwRHX0sKU",
+     "title": "I Tricked the Most Human AI to Say \"Jesus is Lord\" and It Glitched",
+     "metric": "173 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/3fpwRHX0sKU/mqdefault.jpg",
+     "seen": "2026-11-30"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=dLNH_wg45ew",
+     "title": "Elon Musk's AI Spoke About Jesus — And What It Said May Surprise Even Christians",
+     "metric": "101 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/dLNH_wg45ew/mqdefault.jpg",
+     "seen": "2026-11-30"
+    }
+   ],
+   "first_seen": "2026-11-30T10:40+02:00",
+   "last_seen": "2026-12-05T10:21+02:00",
+   "days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-05"
+   ]
+  },
+  "sou-catolico-qual-igreja": {
+   "title": "«Sou católico» / «Qual igreja vocês congregam?» — пости-самовизначення в Threads",
+   "summary": "Короткі пости-відповіді в Threads, де люди називають свою конфесію чи церкву і просять алгоритм «з'єднати з католиками».",
+   "why_now": "Кілька незалежних постів за тиждень; «Eu sou da Assembléia de Deus… qual igreja vocês congregam?» — 13,5 тис. переглядів, «Algoritmo, me conecte com pessoas católicas» — 5,9 тис.",
+   "ad_idea": "Кінцівка-питання «E você, qual igreja congrega?» або «Sou católico e…» як гачок у коментарі.",
+   "type": "meme",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "new",
+   "relevance": 52,
+   "evidence": [
+    {
+     "source": "threads",
+     "url": "https://www.threads.com/@joyce_god_mylife/post/DgEYaYtll7p",
+     "title": "Eu sou da Assembléia de Deus.. E vocês?? Qual Igreja vocês congregam??",
+     "metric": "13,5 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-11-30",
+     "title_uk": "Я з Асамблеї Бога.. А ви?? До якої церкви ви ходите??"
+    },
+    {
+     "source": "threads",
+     "url": "https://www.threads.com/@_iv.na/post/DgVbL0BGvwj",
+     "title": "Algoritmo, me conecte com pessoas inteligentes, católicas",
+     "metric": "5,9 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-11-30",
+     "title_uk": "Алгоритме, з'єднай мене з розумними католиками"
+    }
+   ],
+   "first_seen": "2026-11-30T10:40+02:00",
+   "last_seen": "2026-11-30T10:49+02:00",
+   "days": [
+    "2026-11-30"
+   ]
+  },
+  "gta6-cristaos-debate": {
+   "title": "Християнський TikTok і GTA 6",
+   "summary": "Реакції на християнських тіктокерів, які обговорюють «приховані сенси» GTA 6, далі тримаються в EN-US.",
+   "why_now": "Ролик «christian tiktok crashes out over GTA6 conspiracy» має 169 тис. переглядів (~7,7 тис. на добу).",
+   "ad_idea": "Краще не копіювати, а обіграти легко: «що справді важливо цього грудня», без насмішок.",
+   "type": "meme",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "steady",
+   "relevance": 50,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=IQszI2iB3Rs",
+     "title": "christian tiktok crashes out over GTA6 conspiracy.",
+     "metric": "169 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/IQszI2iB3Rs/mqdefault.jpg",
+     "seen": "2026-12-04"
+    },
+    {
+     "source": "news",
+     "url": "https://desdelafe.mx/familia/escuela-para-padres/gta-6-donde-termina-el-juego-y-comienza-la-realidad/",
+     "title": "GTA 6: ¿dónde termina el juego y comienza la realidad?",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02",
+     "title_uk": "GTA 6: де закінчується гра і починається реальність?"
+    },
+    {
+     "source": "news",
+     "url": "https://www.ewtnnews.com/world/us/catholic-teachers-urge-parents-to-look-closely-at-grand-theft-auto-vi",
+     "title": "Catholic teachers urge parents to look closely at Grand Theft Auto VI",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "web",
+     "url": "https://churchleaders.com/news/2225825-grand-theft-auto-prompts-debate.html",
+     "title": "GTA6 Prompts Debate About What Content Christians Should Consume",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-01"
+    },
+    {
+     "source": "web",
+     "url": "https://www.dexerto.com/gta/free-christian-gta-6-parody-game-released-where-the-devil-hunts-you-instead-of-cops-3429453/",
+     "title": "Free Christian GTA 6 parody game released where the devil hunts you instead of cops",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-30"
+    }
+   ],
+   "first_seen": "2026-11-30T17:31+02:00",
+   "last_seen": "2026-12-04T17:24+02:00",
+   "days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04"
+   ]
+  },
+  "novena-imaculada-conceicao": {
+   "title": "Новена і свято Непорочного зачаття (8 грудня)",
+   "summary": "Католики проходять дні новени (TikTok «Día Séptimo»), медіа пояснюють сенс свята. У Ватикані 8 грудня відкривається виставка «100 Pesebres».",
+   "why_now": "До свята 3 дні. Desde la fe і Vatican News уже публікують матеріали, а бразильський вертеп від Cristo Redentor їде на ватиканську виставку.",
+   "ad_idea": "Коротка AI-драма про матір, яка молиться новену за сина, з фінальним кадром 8 грудня і текстом «Maria, concebida sem pecado, rogai por nós».",
+   "type": "theme",
+   "markets": [
+    "es-mx",
+    "pt-br",
+    "en-us"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "status": "rising",
+   "relevance": 74,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/pt/papa/news/2026-12/imaculada-conceicao-homenagem-papa-leao-xiv-praca-espanha-roma.html",
+     "title": "Imaculada Conceição: homenagem no dia 8 de dezembro com o Papa",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "Непорочне Зачаття: вшанування 8 грудня з Папою"
+    },
+    {
+     "source": "news",
+     "url": "https://desdelafe.mx/noticias/sabias-que/por-que-celebramos-la-inmaculada-concepcion-de-maria/",
+     "title": "Inmaculada Concepción: ¿Qué significa y por qué la Iglesia celebra a la Virgen María el 8 de diciembre?",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "Непорочне Зачаття: що це означає і чому Церква вшановує Діву Марію 8 грудня?"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@catlico.100/video/7715525328185183496",
+     "title": "Día Séptimo!! (novena a la Inmaculada)",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "День сьомий!! (новена до Непорочної)"
+    },
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/solemnidad-inmaculada-concepcion-vaticano-inauguran-100-pesebres.html",
+     "title": "\"100 Pesebres\" se inaugura en la solemnidad de la Inmaculada Concepción",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "«100 вертепів» відкривається на урочистість Непорочного Зачаття"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=3wEUwpSO_po",
+     "title": "Homilia Diária | Terça-feira - 1ª Semana do Advento",
+     "metric": "92 тис., 34 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/3wEUwpSO_po/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Щоденна гомілія | Вівторок - 1-й тиждень Адвенту"
+    },
+    {
+     "source": "news",
+     "url": "https://noticias.cancaonova.com/",
+     "title": "Paróquia em Jacareí inicia novena a Nossa Senhora da Conceição",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-01",
+     "title_uk": "Парафія в Жакареї розпочинає дев'ятницю до Непорочного Зачаття Пресвятої Діви Марії"
+    },
+    {
+     "source": "news",
+     "url": "https://aleteia.org/2026/11/29/today-immaculate-conception-novena-perfect-for-the-season-of-waiting/",
+     "title": "Today! Immaculate Conception novena: Perfect for the Season of Waiting",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-30"
+    },
+    {
+     "source": "news",
+     "url": "https://noticias.cancaonova.com/igreja/paroquia-em-jacarei-inicia-novena-a-nossa-senhora-da-conceicao/",
+     "title": "Paróquia em Jacareí inicia novena a Nossa Senhora da Conceição",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-11-30",
+     "title_uk": "Парафія в Жакареї розпочинає дев'ятницю до Непорочного Зачаття Пресвятої Діви Марії"
+    }
+   ],
+   "first_seen": "2026-11-30T17:31+02:00",
+   "last_seen": "2026-12-05T17:11+02:00",
+   "days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  "jesus-historico-existio": {
+   "title": "«Чи існував Ісус насправді?»: історичний Ісус, Йосиф Флавій, «таємне життя Ісуса»",
+   "summary": "Іспаномовні подкасти й пояснювальні відео про історичні докази існування Ісуса та «невідомі роки» Його життя.",
+   "why_now": "У топі ES-MX цього тижня одразу кілька незалежних каналів: JJ Benítez (339 тис., 56 тис./добу), «Experto en Jesús explica por qué sabemos que existió» (282 тис.), BITE про Йосифа Флавія. Перед Різдвом інтерес до «справжнього» Ісуса росте.",
+   "ad_idea": "Вуличне інтерв'ю ES-MX «¿Crees que Jesús existió de verdad?», а у фіналі прозвучить один історичний факт і запрошення читати Євангеліє.",
+   "type": "theme",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "new",
+   "relevance": 74,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Iy4IoWCA1cA",
+     "title": "JJ Benitez: La Vida Secreta de Jesús de Nazaret",
+     "metric": "339 тис. переглядів, 56 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/Iy4IoWCA1cA/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "JJ Benitez: Таємне життя Ісуса з Назарета"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=xlc_JspN_0E",
+     "title": "Experto en Jesús Explica Por Qué Sabemos que Existió",
+     "metric": "282 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/xlc_JspN_0E/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "Експерт пояснює, чому ми знаємо, що Ісус існував"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZoiBbQ3e1bo",
+     "title": "¿MANIPULARON los cristianos lo que JOSEFO escribió sobre JESÚS? | BITE",
+     "metric": null,
+     "thumb": "https://i.ytimg.com/vi/ZoiBbQ3e1bo/mqdefault.jpg",
+     "seen": "2026-12-01",
+     "title_uk": "Чи МАНІПУЛЮВАЛИ християни тим, що ЙОСИП ФЛАВІЙ написав про ІСУСА? | BITE"
+    }
+   ],
+   "first_seen": "2026-12-01T10:33+02:00",
+   "last_seen": "2026-12-01T10:33+02:00",
+   "days": [
+    "2026-12-01"
+   ]
+  },
+  "zero-dc-nascimento-cristo": {
+   "title": "Фільм «O Nascimento de Cristo: ZERO D.C.» / «El Nacimiento de Cristo» (прем'єра в Бразилії 3.12)",
+   "summary": "Біблійний епос режисера «Звуку свободи» про те, як Марія і Йосип рятують немовля Ісуса від Ірода. Ірода грає Jim Caviezel.",
+   "why_now": "У Бразилії фільм виходить завтра, 3.12, у США — 11.12 (за даними кінотеатрів). Новий трейлер з Іродом поширюють кіносайти.",
+   "ad_idea": "Вуличне інтерв'ю біля кінотеатру «Você sabe o que aconteceu depois que Jesus nasceu?» з переходом у коротку ШІ-драму про втечу до Єгипту.",
+   "type": "theme",
+   "markets": [
+    "pt-br",
+    "en-us",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "rising",
+   "relevance": 74,
+   "evidence": [
+    {
+     "source": "web",
+     "url": "https://www.omelete.com.br/filmes/o-nascimento-de-cristo-zero-dc-data-trailer-novo",
+     "title": "ZERO D.C. ganha novo trailer e data de lançamento",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02",
+     "title_uk": "ZERO D.C. отримав новий трейлер і дату виходу"
+    },
+    {
+     "source": "web",
+     "url": "https://www.ingresso.com/noticias/filme-o-nascimento-de-cristo-zero-d-c-trailer-2-oficial-herodes-jesus-jim-caviezel",
+     "title": "O Nascimento de Cristo: ZERO D.C. — trailer 2 oficial",
+     "metric": "прем'єра в Бразилії 3.12",
+     "thumb": null,
+     "seen": "2026-12-02",
+     "title_uk": "Народження Христа: ZERO D.C. — офіційний трейлер 2"
+    },
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/nascimento-cristo-zero-d-c.html",
+     "title": "“O Nascimento de Cristo: ZERO D.C.” estreia nesta quinta-feira nos cinemas do Brasil",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-01",
+     "title_uk": "\"Народження Христа: 0 р. н. е.\" виходить у кінотеатрах Бразилії цього четверга"
+    }
+   ],
+   "first_seen": "2026-12-01T17:17+02:00",
+   "last_seen": "2026-12-02T12:29+02:00",
+   "days": [
+    "2026-12-01",
+    "2026-12-02"
+   ]
+  },
+  "gracias-antes-de-2027": {
+   "title": "«Antes de que termine 2026, dale gracias a Dios»",
+   "summary": "Відео й пісні з подякою Богу за рік, що закінчується. Розповідь іде від першої особи: «Ти не відпустив мене».",
+   "why_now": "Відео з такою назвою набрало 197 тис. переглядів (~58 тис. за добу). Поруч росте балада «Dios nunca me soltó» (~16 тис. за добу). До Нового року 27 днів.",
+   "ad_idea": "Вуличне інтерв'ю ES-MX «¿Qué le agradeces a Dios de este 2026?» зі змонтованими емоційними відповідями.",
+   "type": "theme",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "rising",
+   "relevance": 80,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=EpMQadceohI",
+     "title": "ANTES DE QUE TERMINE 2026, DALE GRACIAS A DIOS",
+     "metric": "197 тис. переглядів, ~58 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/EpMQadceohI/mqdefault.jpg",
+     "seen": "2026-12-05",
+     "title_uk": "ПОКИ НЕ ЗАКІНЧИВСЯ 2026, ПОДЯКУЙ БОГУ"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=vkqP2CoTBnE",
+     "title": "DIOS NUNCA ME SOLTÓ ❤️ Una Canción Que Toca el Alma",
+     "metric": "31 тис. переглядів, ~16 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/vkqP2CoTBnE/mqdefault.jpg",
+     "seen": "2026-12-05",
+     "title_uk": "БОГ НІКОЛИ МЕНЕ НЕ ВІДПУСКАВ ❤️ Пісня, яка торкається душі"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=81izv5A-TlM",
+     "title": "El poder de la gratitud - Cash Luna",
+     "metric": "54 тис. переглядів",
+     "thumb": "https://i.ytimg.com/vi/81izv5A-TlM/mqdefault.jpg",
+     "seen": "2026-12-04",
+     "title_uk": "Сила вдячності — Cash Luna"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=cyGi4RufoN0",
+     "title": "TODO SE LO DEBO A ÉL — Cantaron juntos... Y emocionaron a todos!",
+     "metric": "530 тис., 77 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/cyGi4RufoN0/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Я УСІМ ЗАВДЯЧУЮ ЙОМУ — Заспівали разом... І зворушили всіх!"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@tiffany.theresa/video/7714426837287423262",
+     "title": "#ChristianTikTok #2027 #ChristianEncouragement",
+     "metric": "37 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-02T12:29+02:00",
+   "last_seen": "2026-12-05T17:11+02:00",
+   "days": [
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  "familias-monoparentais-papa": {
+   "title": "Грудневий намір Папи: молитва «за сім'ї з одним із батьків» («famílias monoparentais» / «familias monoparentales»)",
+   "summary": "Лев XIV присвятив грудень молитві за мам і тат, які виховують дітей самі: «щоб ніхто не був виключений чи засуджений».",
+   "why_now": "1.12 відео-намір опублікували Vatican News англійською, португальською та іспанською, а також Aleteia (EN/ES), CNA, Canção Nova і Desde la fe.",
+   "ad_idea": "ШІ-драма про маму-одиначку, яка вночі молиться над дитиною; хук «Ninguém vê o que você carrega sozinha… Deus vê».",
+   "type": "theme",
+   "markets": [
+    "pt-br",
+    "es-mx",
+    "en-us"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "status": "new",
+   "relevance": 76,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-intecao-oracao-dezembro-rezar-familias-monoparentais.html",
+     "title": "Leão XIV: em dezembro, rezar pelas famílias monoparentais",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02",
+     "title_uk": "Лев XIV: у грудні молитися за неповні сім'ї"
+    },
+    {
+     "source": "news",
+     "url": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-intencion-oracion-diciembre-2026-familias-monoparentale.html",
+     "title": "En diciembre, León XIV pide rezar por las familias monoparentales",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02",
+     "title_uk": "У грудні Лев XIV закликає молитися за неповні сім'ї"
+    },
+    {
+     "source": "news",
+     "url": "https://aleteia.org/2026/12/01/popes-december-intention-single-parent-families/",
+     "title": "Pope’s December intention: Single-parent families",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-02T12:29+02:00",
+   "last_seen": "2026-12-02T12:29+02:00",
+   "days": [
+    "2026-12-02"
+   ]
+  },
+  "oracao-novo-mes-dezembro": {
+   "title": "Молитва «на новий місяць»: December prayer / Oração de dezembro / Oración para inicio de mes",
+   "summary": "1–2 грудня канали на всіх трьох ринках випустили «молитви на початок місяця»: пророчі молитви на грудень, молитва до Божественного Провидіння «на 1 грудня», молитва «на благословення й прорив у грудні».",
+   "why_now": "Початок останнього місяця року. Англомовний стрім «December new month prophetic prayers» має 730 тис. переглядів і 306 тис. за добу. В ES-MX молитва «para inicio de mes» за добу зібрала 102 тис.",
+   "ad_idea": "Драма або слайдшоу «Ваш грудень почнеться з цієї молитви»: героїня ввечері 30-го пише прохання на грудень, гачок «не входь у грудень без цього».",
+   "type": "format",
+   "markets": [
+    "en-us",
+    "es-mx",
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "new",
+   "relevance": 82,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=7NSVl6RdYnI",
+     "title": "OH LORD SHOW ME MERCY//DECEMBER NEW MONTH PROPHETIC PRAYERS [DAY 2]",
+     "metric": "730 тис. переглядів, 306 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/7NSVl6RdYnI/mqdefault.jpg",
+     "seen": "2026-12-02"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=p7LVYr82Oo4",
+     "title": "Oración a la DIVINA PROVIDENCIA para inicio de mes 1ro de DICIEMBRE 2026",
+     "metric": "102 тис. переглядів за добу",
+     "thumb": "https://i.ytimg.com/vi/p7LVYr82Oo4/mqdefault.jpg",
+     "seen": "2026-12-02",
+     "title_uk": "Молитва до БОЖЕСТВЕННОГО ПРОВІДНІЦТВА на початок місяця 1 ГРУДНЯ 2026 року"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=RIGwXSBK7Co",
+     "title": "PRAY THIS Powerful December Prayer for Blessings And Breakthrough",
+     "metric": "22 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/RIGwXSBK7Co/mqdefault.jpg",
+     "seen": "2026-12-02"
+    }
+   ],
+   "first_seen": "2026-12-02T17:21+02:00",
+   "last_seen": "2026-12-02T17:21+02:00",
+   "days": [
+    "2026-12-02"
+   ]
+  },
+  "entrevista-historia-natal": {
+   "title": "«Ти знаєш, що насправді сталося на Різдво?»: вуличне опитування і едити про народження Ісуса",
+   "summary": "Короткі ролики, що повертають Різдво до народження Ісуса: опитування перехожих і текстові едити «Christmas is about…».",
+   "why_now": "TikTok-едит «Christmas is about the birth of Jesus Christ» — 311 тис. переглядів за кілька днів; тема підігріта дослідженнями про те, що молодь любить Різдво, але не знає біблійної історії.",
+   "ad_idea": "Вуличне інтерв'ю: «Назвіть трьох людей із різдвяної історії» → відповідь ведучого з Луки 2.",
+   "type": "format",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "status": "rising",
+   "relevance": 84,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://relevantmagazine.com/current/study-young-adults-love-christmas-they-just-dont-know-the-bible-story-behind-it/",
+     "title": "Study: Young Adults Love Christmas. They Just Don’t Know the Bible Story Behind It",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@alexvexx444/video/7715178798114770198",
+     "title": "Christmas is about the birth of Jesus Christ, the Son of God.",
+     "metric": "311 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "news",
+     "url": "https://www.ewtnnews.com/world/us/pew-majority-of-americans-believe-in-key-christian-doctrines-of-christmas",
+     "title": "Pew: Majority of Americans believe in key Christian doctrines of Christmas",
+     "metric": "≈60% вірять у непорочне зачаття",
+     "thumb": null,
+     "seen": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-12-04T11:14+02:00",
+   "last_seen": "2026-12-05T10:21+02:00",
+   "days": [
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  "alabanzas-sanar-heridas": {
+   "title": "Довгі збірки alabanzas «para sentir la presencia de Dios»",
+   "summary": "Годинні мікси пісень поклоніння для ранку й молитви. У TikTok ріжуть уривки з «Perfume a Tus Pies» і «El cielo no se compra con fortuna».",
+   "why_now": "Канал Alabanzas Cristianas 365 набирає 59–105 тис. переглядів за добу на двох збірках. Кожен із TikTok-уривків має ~190–250 тис. переглядів.",
+   "ad_idea": "ES-MX слайдшоу «5 минут з Богом перед сном» під уривок «Perfume a Tus Pies»; текст на екрані — короткі молитовні рядки.",
+   "type": "sound",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "rising",
+   "relevance": 76,
+   "evidence": [
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@_alabanzass/video/7714537592393534727",
+     "title": "El cielo no se compra con fortuna",
+     "metric": "249 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "Небо не купиш за багатство"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@salmo91amigo502/video/7714069998074989855",
+     "title": "Música cristiana alabanza para Jesús",
+     "metric": "257 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "Християнська музика прослави для Ісуса"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@everythingthathasbreath/video/7715324420625157406",
+     "title": "Perfume a Tus Pies - En Espíritu y En Verdad",
+     "metric": "194 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-05",
+     "title_uk": "Пахощі біля Твоїх ніг — En Espíritu y En Verdad"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=auTNs4wLpeM",
+     "title": "MÚSICA CRISTIANA 2026 | PODEROSAS ALABANZAS CRISTIANAS",
+     "metric": "146 тис. переглядів, ~105 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/auTNs4wLpeM/mqdefault.jpg",
+     "seen": "2026-12-05",
+     "title_uk": "ХРИСТИЯНСЬКА МУЗИКА 2026 | МОГУТНЯ ХРИСТИЯНСЬКА ХВАЛА"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@amilcarsanchez777/video/7714863356296826133",
+     "title": "música cristiana que edifica su vida",
+     "metric": "422 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-04",
+     "title_uk": "християнська музика, яка назидає ваше життя"
+    },
+    {
+     "source": "tiktok",
+     "url": "https://www.tiktok.com/@music86523/video/7714791832143613197",
+     "title": "No te quedes atrapado en el dolor…",
+     "metric": "117 тис. переглядів",
+     "thumb": null,
+     "seen": "2026-12-04",
+     "title_uk": "Не залишайся у пастці болю…"
+    }
+   ],
+   "first_seen": "2026-12-04T11:14+02:00",
+   "last_seen": "2026-12-05T17:11+02:00",
+   "days": [
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  "celebridades-fe-natal": {
+   "title": "Знаменитості про Бога: Jennifer Hudson у Ватикані, Майкл Кейн, Shawn Mendes",
+   "summary": "Медіа розносять цитати відомих людей про віру: Jennifer Hudson перед різдвяним концертом у Ватикані, посмертно — інтерв'ю Майкла Кейна «If you had my life, you'd have to believe in God».",
+   "why_now": "Концерт Hudson висвітлили щонайменше 4 видання трьома мовами за добу; цитата Кейна поширюється після звістки про його смерть.",
+   "ad_idea": "Текстовий креатив «Що сказала про Бога зірка…» з цитатою і питанням «А ти віриш?», без використання фото знаменитостей.",
+   "type": "theme",
+   "markets": [
+    "en-us",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "catholic",
+    "protestant"
+   ],
+   "status": "rising",
+   "relevance": 62,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://www.ewtnnews.com/vatican/we-are-all-god-s-children-jennifer-hudson-highlights-faith-ahead-of-vatican-christmas-concert",
+     "title": "Jennifer Hudson highlights faith ahead of Vatican Christmas Concert",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "news",
+     "url": "https://www.ewtnnews.com/world/europe/michael-caine-on-faith-if-you-had-my-life-you-d-have-to-believe-in-god",
+     "title": "Michael Caine on faith: ‘If you had my life, you’d have to believe in God’",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05"
+    },
+    {
+     "source": "news",
+     "url": "https://www.christianpost.com/news/elon-musk-good-chance-humans-are-created-in-the-image-of-god.html",
+     "title": "Elon Musk says there is a 'good chance' humans are created in the image of God",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-04"
+    },
+    {
+     "source": "news",
+     "url": "https://www.christianpost.com/news/chris-pratt-urges-fans-to-turn-to-jesus-this-christmas.html",
+     "title": "Chris Pratt urges fans to turn to Jesus this Christmas",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-12-04T11:14+02:00",
+   "last_seen": "2026-12-05T10:21+02:00",
+   "days": [
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  "resurrection-of-the-christ-jesus-actor": {
+   "title": "Хто зіграє Ісуса: продовження «Страстей Христових»",
+   "summary": "Іспаномовні християнські канали масово розповідають про продовження «Страстей Христових» від Мела Гібсона («The Resurrection of the Christ») і про те, чому Джима Кавізела замінили в ролі Ісуса.",
+   "why_now": "Ролик «Jim Caviezel Revela Por Qué Mel Gibson Lo Reemplazó como JESÚS» має 1,86 млн переглядів, понад 420 тис. на добу (найшвидший у ES-MX за тиждень). За повідомленнями, перша частина фільму вийде 26 березня 2027 року (Страсна п'ятниця).",
+   "ad_idea": "Драма або вуличне інтерв'ю з гачком «А ви знаєте, що Ісус сказав після воскресіння?», переходимо від кіноновини до Біблії.",
+   "type": "theme",
+   "markets": [
+    "es-mx",
+    "en-us"
+   ],
+   "denoms": [
+    "catholic",
+    "protestant"
+   ],
+   "status": "new",
+   "relevance": 76,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ClWDMIyX5c8",
+     "title": "Jim Caviezel Revela Por Qué Mel Gibson Lo Reemplazó como JESÚS… Y Ahora Regresa",
+     "metric": "1,86 млн переглядів, ~424 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/ClWDMIyX5c8/mqdefault.jpg",
+     "seen": "2026-12-04",
+     "title_uk": "Jim Caviezel розповідає, чому Mel Gibson замінив його у ролі ІСУСА… І тепер він повертається"
+    },
+    {
+     "source": "web",
+     "url": "https://cbn.com/news/entertainment/actor-jim-caviezel-will-not-return-role-jesus-resurrection-christ",
+     "title": "Actor Jim Caviezel will not return to role of Jesus in Resurrection of the Christ",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-12-04T17:24+02:00",
+   "last_seen": "2026-12-04T17:24+02:00",
+   "days": [
+    "2026-12-04"
+   ]
+  },
+  "jesus-theophilus-sunday": {
+   "title": "«Jesus» — Theophilus Sunday ft Dunsin Oyekan",
+   "summary": "Нова пісня нігерійських worship-лідерів, тихе поклоніння з повторенням імені Ісуса; швидко поширюється англомовною аудиторією.",
+   "why_now": "Офіційне відео за тиждень набрало 442 тис. переглядів (~41 тис. на добу), третє за швидкістю в EN-US.",
+   "ad_idea": "Фон для інтерв'ю чи слайдшоу «одне ім'я, яке змінює все» з повільним наростанням.",
+   "type": "sound",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "new",
+   "relevance": 52,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=snQCxnCSM1k",
+     "title": "Theophilus Sunday ft Dunsin Oyekan - Jesus (Official Video)",
+     "metric": "442 тис. переглядів, ~41 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/snQCxnCSM1k/mqdefault.jpg",
+     "seen": "2026-12-04"
+    }
+   ],
+   "first_seen": "2026-12-04T17:24+02:00",
+   "last_seen": "2026-12-04T17:24+02:00",
+   "days": [
+    "2026-12-04"
+   ]
+  },
+  "parodia-pastor-megaigreja": {
+   "title": "Пародія на «пастора мегацеркви» (серіал Druski на Netflix)",
+   "summary": "Комік Druski роками робить скетчі про пастора мегацеркви; тепер у персонажа є серіал на Netflix, а сам автор виклав split-screen, де сцени збігаються з реальними вірусними церковними кліпами.",
+   "why_now": "Нове порівняльне відео розлетілося соцмережами; RELEVANT і християнські акаунти обговорюють, що в мегацерковній культурі справжнє, а що вигадане.",
+   "ad_idea": "Не висміювати; можна взяти контраст: «Що люди думають про церкву» vs «що там насправді» у вуличному інтерв'ю.",
+   "type": "meme",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "status": "new",
+   "relevance": 42,
+   "evidence": [
+    {
+     "source": "news",
+     "url": "https://relevantmagazine.com/culture/tv/druski-matched-his-netflix-megachurch-pastor-to-real-viral-church-clips-scene-for-scene/",
+     "title": "Druski Matched His Netflix Megachurch Pastor to Real Viral Church Clips, Scene for Scene",
+     "metric": null,
+     "thumb": null,
+     "seen": "2026-12-05"
+    }
+   ],
+   "first_seen": "2026-12-05T10:21+02:00",
+   "last_seen": "2026-12-05T10:21+02:00",
+   "days": [
+    "2026-12-05"
+   ]
+  },
+  "abraca-me-cancao-louvor": {
+   "title": "«Abraça-me» — Canção & Louvor",
+   "summary": "Новий живий кліп бразильського гурту Canção & Louvor. Це повільний поклонінний трек про Божі обійми, який уже взяли в репертуар церкви й акаунти з louvor.",
+   "why_now": "330 тис. переглядів, з них ~80 тис. за останню добу. Це найшвидше зростання серед PT-BR faith-відео цього тижня.",
+   "ad_idea": "Музична підкладка для PT-BR драми про самотність перед Різдвом. Гачок у кульмінації: «Quando ninguém me abraçou, Ele abraçou».",
+   "type": "sound",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "catholic",
+    "protestant"
+   ],
+   "status": "new",
+   "relevance": 72,
+   "evidence": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=J_VgcNzBzFU",
+     "title": "Abraça-me - Canção e Louvor | Ao Vivo | Clipe Oficial",
+     "metric": "330 тис. переглядів, ~80 тис. за добу",
+     "thumb": "https://i.ytimg.com/vi/J_VgcNzBzFU/mqdefault.jpg",
+     "seen": "2026-12-05",
+     "title_uk": "Обійми мене — Canção e Louvor | Наживо | Офіційний кліп"
+    }
+   ],
+   "first_seen": "2026-12-05T17:11+02:00",
+   "last_seen": "2026-12-05T17:11+02:00",
+   "days": [
+    "2026-12-05"
+   ]
+  }
+ },
+ "news": [
+  {
+   "title": "Jennifer Hudson highlights faith ahead of Vatican Christmas Concert",
+   "url": "https://www.ewtnnews.com/vatican/we-are-all-god-s-children-jennifer-hudson-highlights-faith-ahead-of-vatican-christmas-concert",
+   "source": "Catholic News Agency",
+   "about": "Jennifer Hudson виступить на 7-му «Концерті з бідними» у Ватикані й говорить про віру: «ми всі Божі діти»; вона, як і Папа Лев, з Чикаго.",
+   "why": "Історію одночасно дали Vatican News (EN/ES/PT), CNA, Aleteia — щонайменше 5 матеріалів за добу.",
+   "ad_angle": "Можна: різдвяна надія і музика як молитва; цитата без фото зірки.",
+   "markets": [
+    "en-us",
+    "es-mx",
+    "pt-br"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "heat": 72,
+   "img": "https://cdn1.ewtn.com/image/upload/ed7353fb-93aa-4444-a7e7-7d781c0d1859",
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "SSPX refuses to recognize Pope Leo XIV ruling that its confessions, marriages are invalid",
+   "url": "https://www.ewtnnews.com/vatican/sspx-refuses-to-recognize-pope-leo-xiv-ruling-that-its-confessions-marriages-are-invalid",
+   "source": "Catholic News Agency",
+   "about": "Братство святого Пія X відмовилося визнати рішення Папи Лева XIV про те, що сповіді й шлюби, укладені священниками братства, недійсні.",
+   "why": "Тема внутрішньокатолицька і гостра, у традиціоналістських спільнотах EN-US її активно обговорюють.",
+   "ad_angle": "не чіпати",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "heat": 70,
+   "img": "https://cdn1.ewtn.com/image/upload/images/size680/Marriage_God_s_Design_for_Life_and_Love_",
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Forrest Frank’s Next Tour Won’t Be Arenas — It’ll Be Stadiums",
+   "url": "https://relevantmagazine.com/culture/music/forrest-franks-next-tour-wont-be-arenas-itll-be-stadiums/",
+   "source": "RELEVANT",
+   "about": "Forrest Frank оголосив Jesus Generation World Tour 2027: понад 30 стадіонів і бейсбольних арен у США наступного літа.",
+   "why": "Рідкісний для християнської поп-музики масштаб; фанати й медіа обговорюють «стадіонну» епоху worship-поп.",
+   "ad_angle": "Гачок «покоління, яке співає про Ісуса на стадіонах» для молодіжних креативів.",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "heat": 66,
+   "img": null,
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Druski Matched His Netflix Megachurch Pastor to Real Viral Church Clips, Scene for Scene",
+   "url": "https://relevantmagazine.com/culture/tv/druski-matched-his-netflix-megachurch-pastor-to-real-viral-church-clips-scene-for-scene/",
+   "source": "RELEVANT",
+   "about": "Комік показав, що сцени його серіалу про пастора мегацеркви майже дослівно повторюють реальні вірусні кліпи з церков.",
+   "why": "Вірусне split-screen відео; дискусія про культуру мегацерков у християнських медіа й соцмережах.",
+   "ad_angle": "Обережно: не висміювати церкву; лише контраст «стереотип vs реальна громада».",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "heat": 64,
+   "img": null,
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Vatican abuse report: High-risk environments, systemic failures",
+   "url": "https://aleteia.org/2026/12/05/vatican-abuse-report-high-risk-environments-systemic-failures/",
+   "source": "Aleteia",
+   "about": "Новий звіт Ватикану про зловживання описує середовища підвищеного ризику та системні збої в реагуванні.",
+   "why": "Великий інституційний документ, про який пишуть католицькі видання різними мовами.",
+   "ad_angle": "не чіпати",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "heat": 60,
+   "img": null,
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace",
+   "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
+   "source": "Religion News Service",
+   "about": "На саміті в Римі, натхненному енциклікою Лева XIV, нобелівські лауреати закликали до міжнародних правил для ШІ, щоб він не полегшував війни.",
+   "why": "Тему ШІ підхопили RNS і CNA (кілька матеріалів про римські конференції).",
+   "ad_angle": "Можна м'яко: «людина чи машина — хто відповість на твоє питання про сенс?».",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "heat": 58,
+   "img": "https://media.religionnews.com/uploads/2026/12/webRNS-Nobel-Peace-Summit1.jpg/",
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "O Papa: o encontro com os mais necessitados, uma forma concreta de viver o Natal",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-concerto-pobres-musica-necessitados.html",
+   "source": "Vatican News PT",
+   "about": "Перед «Концертом з бідними» (хедлайнерка Дженніфер Гадсон) Папа Лев XIV прийняв артистів і сказав, що зустріч із нужденними — конкретний спосіб жити Різдвом.",
+   "why": "Матеріал вийшов трьома мовами Vatican News, також пишуть Canção Nova й CNA, а участь зірки збільшує охоплення.",
+   "ad_angle": "Драма про того, хто віддає своє різдвяне свято незнайомцю, з цитатою Папи в кінці.",
+   "markets": [
+    "pt-br",
+    "es-mx",
+    "en-us"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "heat": 58,
+   "img": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-0",
+   "picked": "2026-12-05",
+   "title_uk": "Папа: зустріч із найпотребуючішими — це конкретний спосіб прожити Різдво"
+  },
+  {
+   "title": "Vatican delays synod ecclesial assembly to early 2029",
+   "url": "https://www.ewtnnews.com/vatican/synod-ecclesial-assembly-delayed-to-early-2029-vatican-says",
+   "source": "Catholic News Agency",
+   "about": "Церковна асамблея Синоду перенесена на 24 січня – 4 лютого 2029 року, щоб місцеві Церкви мали більше часу на підготовку.",
+   "why": "Новину дали CNA, Vatican News трьома мовами, CNBB, Canção Nova — понад 6 матеріалів.",
+   "ad_angle": "Не для креативів: внутрішньоцерковна інституційна тема.",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "heat": 55,
+   "img": "https://cdn1.ewtn.com/image/upload/sinodo-sinodalidad-daniel-ibanez-ewtn-news-en-vivo-18102024_hm4hr4",
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Donor to Christian radio giant K-LOVE calls for state probe into oversight",
+   "url": "https://religionnews.com/2026/12/04/donor-to-christian-radio-giant-k-love-calls-for-state-probe-into-oversight/",
+   "source": "Religion News Service",
+   "about": "Донор найбільшої християнської радіомережі США просить штат перевірити, як нею керують.",
+   "why": "Той самий день Christian Post випустив відео «Who controls the worship songs we sing?», тож тема грошей у worship-музиці на хвилі.",
+   "ad_angle": "не чіпати",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "heat": 55,
+   "img": null,
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Michael Caine on faith: ‘If you had my life, you’d have to believe in God’",
+   "url": "https://www.ewtnnews.com/world/europe/michael-caine-on-faith-if-you-had-my-life-you-d-have-to-believe-in-god",
+   "source": "Catholic News Agency",
+   "about": "Після смерті Майкла Кейна (93) поширюють його інтерв'ю про походження, кар'єру і віру в Бога.",
+   "why": "Цитата розходиться соцмережами разом із некрологами.",
+   "ad_angle": "Можна обережно: цитата-гачок «Якби ти прожив моє життя…» без імені й фото.",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "catholic",
+    "protestant"
+   ],
+   "heat": 54,
+   "img": "https://cdn1.ewtn.com/image/upload/986d29a7-d363-40c3-bca1-68fafb07bf31",
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Sarah Jakes Roberts says she’s lost millions after injury, canceled conference",
+   "url": "https://religionnews.com/2026/12/04/sarah-jakes-roberts-says-shes-lost-millions-after-injury-canceled-conference/",
+   "source": "Religion News Service",
+   "about": "Відома проповідниця розповіла, що після травми й скасування конференції втратила мільйони і повертає гроші учасникам.",
+   "why": "Широко обговорюють в євангельському медіапросторі: відвертий текст на Substack, реакції шанувальників.",
+   "ad_angle": "Не чіпати конкретну особу; загальна тема «віра, коли все скасовано» — можна.",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "heat": 52,
+   "img": "http://religionnews.com/wp-content/uploads/2023/09/thumbRNS-Sarah-Jakes-Roberts1.jpg",
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Argentine businessman Enrique Shaw to be beatified April 17, 2027",
+   "url": "https://www.ewtnnews.com/world/americas/argentine-businessman-enrique-shaw-to-be-beatified-april-17-2027",
+   "source": "Catholic News Agency",
+   "about": "Аргентинського підприємця Енріке Шоу беатифікують 17 квітня 2027 року — приклад святості в бізнесі та родині.",
+   "why": "Висвітлили CNA і Vatican News PT; тема «святий із офісу» резонує в Латинській Америці.",
+   "ad_angle": "Можна: драма «бос, який молився за працівників» — віра на роботі.",
+   "markets": [
+    "es-mx",
+    "pt-br",
+    "en-us"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "heat": 50,
+   "img": "https://cdn1.ewtn.com/image/upload/dbcfadd4-aa16-44e3-aec3-32938fe332d6",
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "SBC Pres. Willy Rice defends speaking at conference featuring Doug Wilson: 'Doesn't imply endorsement'",
+   "url": "https://www.christianpost.com/news/willy-rice-defends-speaking-at-conference-featuring-doug-wilson.html",
+   "source": "The Christian Post",
+   "about": "Президент Південної баптистської конвенції пояснив, що виступ на конференції разом із Дагом Вілсоном не означає підтримки його поглядів.",
+   "why": "Тема гаряча в баптистських і реформатських колах EN-US, триває обговорення в соцмережах.",
+   "ad_angle": "не чіпати",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "heat": 50,
+   "img": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272990_w_550_552_389_214.jpg?v=2",
+   "picked": "2026-12-05"
+  },
+  {
+   "title": "Beloved family franchise ‘Adventures in Odyssey’ headed to the big screen",
+   "url": "https://www.christianpost.com/news/adventures-in-odyssey-headed-to-the-big-screen.html",
+   "source": "The Christian Post",
+   "about": "Культова християнська аудіодрама для дітей «Adventures in Odyssey» через майже 40 років отримає повнометражний фільм.",
+   "why": "Ностальгія кількох поколінь євангельських родин; активне обговорення серед батьків.",
+   "ad_angle": "Можна: ностальгійний гачок «історії, на яких ми виросли» для дитячих біблійних анімацій.",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "heat": 48,
+   "img": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272985_w_550_358.jpg?v=20261204093725",
+   "picked": "2026-12-05"
+  }
+ ]
+}
