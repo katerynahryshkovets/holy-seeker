@@ -1,0 +1,5381 @@
+{
+ "status": {
+  "last_run": "2026-12-12T17:00:00+02:00",
+  "next_run": "2026-12-13T10:00:00+02:00",
+  "run": "evening",
+  "sources_ok": {
+   "huggingface": true,
+   "github": true,
+   "hackernews": true,
+   "youtube": true,
+   "tiktok": true,
+   "instagram": true,
+   "threads": false,
+   "aggregator": true,
+   "web": true
+  },
+  "video_digests": true
+ },
+ "tools": {
+  "minimax-h3-image": {
+   "name": "MiniMax H3 Image",
+   "vendor": "MiniMax",
+   "cat": "image",
+   "kind": "open-source",
+   "status": "new",
+   "score": 75,
+   "summary": "Відкрита модель зображень MiniMax із нативним 4K за 6 кроків, генерацією за референсом і редагуванням. Сьогодні вдень різко зросла кількість лайків на Hugging Face, з'являються LoRA і версії для ComfyUI.",
+   "why_us": "Дешева відкрита альтернатива для паспортів героїв і локацій у 4K, яку можна запускати локально.",
+   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/MiniMax-AI/MiniMax-H3-Image"
+    },
+    {
+     "label": "ComfyUI",
+     "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-12-05T17:00:01+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "лайки HF",
+    "value": 2705,
+    "delta24": 4
+   },
+   "image": "img/minimax-h3-image.jpg",
+   "series": [
+    [
+     "2026-11-19T16:41+00:00",
+     1616
+    ],
+    [
+     "2026-11-20T09:03+00:00",
+     1660
+    ],
+    [
+     "2026-11-20T09:31+00:00",
+     1660
+    ],
+    [
+     "2026-11-20T15:00+00:00",
+     1676
+    ],
+    [
+     "2026-11-22T08:00+00:00",
+     1694
+    ],
+    [
+     "2026-11-23T08:00+00:00",
+     1790
+    ],
+    [
+     "2026-11-23T15:00+00:00",
+     2476
+    ]
+   ],
+   "signals": [
+    "hf:MiniMaxAI/MiniMax-H3-Image"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "push_text": "MiniMax H3 Image: +680 лайків HF за пів дня, з'являються LoRA і версії для ComfyUI",
+   "trend": {
+    "score": 33,
+    "parts": {
+     "velocity": 0,
+     "accel": 15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 8
+    },
+    "v": 0.09,
+    "accel": 3.0,
+    "streak": 0,
+    "sources": [
+     "github",
+     "huggingface"
+    ],
+    "relevance": 75,
+    "reason": "×0.1 від порогу (huggingface), прискорюється, 2 джерела",
+    "push": false,
+    "gate": "слабкий тренд"
+   },
+   "price": {
+    "usd": 0.02179,
+    "unit": "image",
+    "note": "офіційний API MiniMax, 1K text-to-image (Standard)",
+    "url": "https://platform.minimax.io/docs/guides/pricing-paygo.md"
+   },
+   "specs": {
+    "max_res": "6272x2688 (~16 МП)",
+    "refs": 16
+   },
+   "quality_name": "H3-Image"
+  },
+  "rea-video": {
+   "name": "rea-video",
+   "vendor": "JuneYaooo (open-source)",
+   "cat": "video",
+   "kind": "open-source",
+   "status": "new",
+   "score": 60,
+   "summary": "Відкритий інструмент, що розбирає будь-яке відео по кадрах: знято, згенеровано ШІ чи зроблено кодом, і як це повторити. Результат у форматі VIDEO.md. Майже 11 тис. зірок за 3 тижні.",
+   "why_us": "Можна розбирати креативи конкурентів по кадрах і отримувати готовий план для перезйомки в Seedance.",
+   "url": "https://github.com/JuneYaooo/rea-video",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://github.com/JuneYaooo/rea-video"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-11-25T17:00:01+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 13272,
+    "delta24": 342
+   },
+   "image": "img/rea-video.jpg",
+   "series": [
+    [
+     "2026-11-19T16:41+00:00",
+     10963
+    ],
+    [
+     "2026-11-20T09:03+00:00",
+     11206
+    ],
+    [
+     "2026-11-20T09:31+00:00",
+     11213
+    ],
+    [
+     "2026-11-20T15:00+00:00",
+     11300
+    ],
+    [
+     "2026-11-22T08:00+00:00",
+     11952
+    ],
+    [
+     "2026-11-23T08:00+00:00",
+     12373
+    ],
+    [
+     "2026-11-23T15:00+00:00",
+     12541
+    ],
+    [
+     "2026-11-24T08:00+00:00",
+     12801
+    ],
+    [
+     "2026-11-24T13:48+00:00",
+     12910
+    ],
+    [
+     "2026-11-24T15:00+00:00",
+     12930
+    ],
+    [
+     "2026-11-25T08:00+00:00",
+     13130
+    ],
+    [
+     "2026-11-25T15:00+00:00",
+     13272
+    ]
+   ],
+   "trend": {
+    "score": 34,
+    "parts": {
+     "velocity": 20,
+     "accel": 8,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 1.22,
+    "accel": 1.18,
+    "streak": 1,
+    "sources": [
+     "github"
+    ],
+    "relevance": 60,
+    "reason": "×1.2 від порогу (github), тримає темп",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "mentions": [
+    "github"
+   ],
+   "price": {
+    "usd": null,
+    "unit": "sec_720p",
+    "note": "інструмент-аналізатор, безкоштовний; платите лише за зовнішні API",
+    "url": "https://github.com/JuneYaooo/rea-video"
+   },
+   "signals": [
+    "gh:JuneYaooo/rea-video"
+   ]
+  },
+  "seedance-2-5-flash": {
+   "name": "Seedance 2.5 Flash",
+   "vendor": "ByteDance",
+   "cat": "video",
+   "kind": "модель",
+   "status": "update",
+   "score": 70,
+   "summary": "Швидша й дешевша версія Seedance 2.5; на GitHub з'явилась серія репозиторіїв про її ціни, рухи камери, reference video та API.",
+   "why_us": "Вже є в нашому агрегаторі (разом із turbo-варіантом): варто протестувати як дешевший варіант для чорнових кадрів драм.",
+   "url": "https://github.com/fujc683/seedance-2-5-flash-pricing",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://github.com/fujc683/seedance-2-5-flash-pricing"
+    }
+   ],
+   "source": "aggregator",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-12-12T17:00:00+02:00",
+   "in_aggregator": true,
+   "price": {
+    "usd": 0.152,
+    "unit": "sec_720p",
+    "note": "BytePlus: 5 с 720p 16:9 ≈ $0.76 ($7/1M токенів), дані Atlas Cloud",
+    "url": "https://www.atlascloud.ai/zh/blog/tips/seedance-2.5-flash-pricing-cost-comparison"
+   },
+   "specs": {
+    "max_res": "720p"
+   },
+   "mentions": [
+    "youtube"
+   ],
+   "trend": {
+    "score": 47,
+    "parts": {
+     "velocity": 20,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 20,
+     "relevance": 7
+    },
+    "v": 1.24,
+    "accel": null,
+    "streak": 1,
+    "sources": [
+     "aggregator",
+     "github",
+     "youtube"
+    ],
+    "relevance": 70,
+    "reason": "×1.2 від порогу (youtube), 3 джерела",
+    "push": false,
+    "gate": "слабкий тренд"
+   },
+   "image": "img/seedance-2-5-flash.jpg",
+   "speed": {
+    "text": "10-секундний кліп 720p менш ніж за 2 хв (ComfyUI)",
+    "url": "https://www.tiktok.com/@comfyorg/video/7712928464134884638"
+   },
+   "signals": [
+    "yt:FHw9-4z4in0",
+    "yt:OMJrPhPAQk0"
+   ]
+  },
+  "apple-fastframes": {
+   "name": "Apple FastFrames",
+   "vendor": "Apple",
+   "cat": "video",
+   "kind": "open-source",
+   "status": "new",
+   "score": 58,
+   "summary": "Нова text-to-video модель від Apple на Hugging Face (L- і S-версії), опублікована 3 дні тому; колектор позначив її як сплеск інтересу.",
+   "why_us": "Поки радше для спостереження: перевірити якість і ліцензію, перш ніж брати в роботу.",
+   "url": "https://huggingface.co/apple/FastFrames-L",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://huggingface.co/apple/FastFrames-L"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-11-25T10:00:00+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "лайки HF",
+    "value": 599,
+    "delta24": 24
+   },
+   "series": [
+    [
+     "2026-11-19T16:41+00:00",
+     276
+    ],
+    [
+     "2026-11-20T09:03+00:00",
+     363
+    ],
+    [
+     "2026-11-20T09:31+00:00",
+     364
+    ],
+    [
+     "2026-11-20T15:00+00:00",
+     455
+    ],
+    [
+     "2026-11-22T08:00+00:00",
+     501
+    ],
+    [
+     "2026-11-23T08:00+00:00",
+     545
+    ],
+    [
+     "2026-11-23T15:00+00:00",
+     553
+    ]
+   ],
+   "image": "img/apple-fastframes.jpg",
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 0.21,
+    "accel": 0.47,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 58,
+    "reason": "×0.2 від порогу (huggingface), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "mentions": [
+    "huggingface"
+   ],
+   "price": {
+    "usd": null,
+    "unit": "sec_720p",
+    "note": "відкриті ваги, локально безкоштовно",
+    "url": "https://huggingface.co/apple/FastFrames-L"
+   },
+   "specs": {
+    "max_res": "480p"
+   },
+   "signals": [
+    "hf:apple/FastFrames-L"
+   ]
+  },
+  "openjutsu": {
+   "name": "OpenJutsu",
+   "vendor": "D3voz (open-source)",
+   "cat": "video",
+   "kind": "open-source",
+   "status": "new",
+   "score": 55,
+   "summary": "Відкрита локальна заміна персонажа у відео в один клік на ComfyUI, MiniMax H3 і FLUX.3 Klein для перевисвітлення. Позиціонується як альтернатива Higgsfield Genjutsu.",
+   "why_us": "Може дати швидкі варіації одного ролика з різними акторами без нової генерації.",
+   "url": "https://github.com/D3voz/openjutsu",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://github.com/D3voz/openjutsu"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-11-20T11:03:33+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 2501,
+    "delta24": 12
+   },
+   "image": "img/openjutsu.jpg",
+   "price": {
+    "usd": null,
+    "unit": "sec_720p",
+    "note": "обгортка ComfyUI з відкритими вагами, локально безкоштовно",
+    "url": "https://github.com/D3voz/openjutsu"
+   },
+   "speed": {
+    "text": "≈6–13 хв на 6-секундний кліп 480p (RTX 4060 Ti 16 ГБ)",
+    "url": "https://github.com/D3voz/openjutsu"
+   },
+   "specs": {
+    "max_res": "1080p",
+    "audio": true
+   }
+  },
+  "inworld-voice-isolator": {
+   "name": "Inworld Voice Isolator",
+   "vendor": "Inworld",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 50,
+   "summary": "Відкрита audio-to-audio модель від Inworld для виділення голосу з запису; опублікована менш ніж тиждень тому, колектор зафіксував сплеск.",
+   "why_us": "Корисно для чистки звуку у вуличних інтерв'ю перед монтажем.",
+   "url": "https://huggingface.co/inworld/voice-isolator",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://huggingface.co/inworld/voice-isolator"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-12-05T10:00:01+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "лайки HF",
+    "value": 1130,
+    "delta24": 21
+   },
+   "series": [
+    [
+     "2026-11-20T09:03+00:00",
+     304
+    ],
+    [
+     "2026-11-20T09:31+00:00",
+     309
+    ],
+    [
+     "2026-11-20T15:00+00:00",
+     342
+    ],
+    [
+     "2026-11-22T08:00+00:00",
+     537
+    ]
+   ],
+   "image": "img/inworld-voice-isolator.jpg",
+   "trend": {
+    "score": 20,
+    "parts": {
+     "velocity": 0,
+     "accel": 15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 5
+    },
+    "v": 0.04,
+    "accel": 3.0,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 50,
+    "reason": "×0.0 від порогу (huggingface), прискорюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "price": {
+    "usd": null,
+    "note": "ціну API ще не оголошено; ваги відкриті (Apache 2.0, за даними каталогу моделей)",
+    "url": "https://www.llmreference.com/model/voice-isolator-v1"
+   },
+   "signals": [
+    "hf:inworld/voice-isolator"
+   ],
+   "mentions": [
+    "huggingface"
+   ]
+  },
+  "viggle-remake": {
+   "name": "Viggle Remake",
+   "vendor": "Viggle",
+   "cat": "video",
+   "kind": "open-source",
+   "status": "new",
+   "score": 50,
+   "summary": "Відкрита video-to-video модель від Viggle (близько 4 тижнів), понад 250 тис. завантажень.",
+   "why_us": "Варто перевірити для перенесення руху й заміни персонажа в готових роликах.",
+   "url": "https://huggingface.co/Viggle/Viggle-Remake",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://huggingface.co/Viggle/Viggle-Remake"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-12-02T17:00:04+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "лайки HF",
+    "value": 569,
+    "delta24": 51
+   },
+   "image": "img/viggle-remake.jpg",
+   "price": {
+    "usd": null,
+    "unit": "sec_720p",
+    "note": "відкриті ваги, локально безкоштовно (потрібна GPU від 12 ГБ)",
+    "url": "https://huggingface.co/Viggle/Viggle-Remake"
+   },
+   "speed": {
+    "text": "≈28 хв на вікно 345 кадрів (~14 с) 1280×736 на GPU 32 ГБ",
+    "url": "https://huggingface.co/Viggle/Viggle-Remake"
+   },
+   "specs": {
+    "max_sec": 14,
+    "max_res": "736p",
+    "audio": true,
+    "refs": 4
+   },
+   "mentions": [
+    "huggingface"
+   ],
+   "trend": {
+    "score": 20,
+    "parts": {
+     "velocity": 0,
+     "accel": 15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 5
+    },
+    "v": 0.06,
+    "accel": 1.65,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 50,
+    "reason": "×0.1 від порогу (huggingface), прискорюється",
+    "push": false,
+    "gate": "низька релевантність"
+   }
+  },
+  "haru-4b": {
+   "name": "Haru-4B",
+   "vendor": "higurashi-ai",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 50,
+   "summary": "Audio-to-audio модель на 4B параметрів, опублікована тиждень тому; зараз має найвищий trending-бал серед аудіо-моделей на Hugging Face.",
+   "why_us": "Поки для спостереження: перевірити, чи підходить для озвучки та зміни голосу.",
+   "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://huggingface.co/higurashi-ai/Haru-4B"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-12-05T17:00:01+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "лайки HF",
+    "value": 1267
+   },
+   "series": [
+    [
+     "2026-11-19T16:41:00+00:00",
+     2810
+    ],
+    [
+     "2026-11-20T09:03:00+00:00",
+     3691
+    ],
+    [
+     "2026-11-20T15:00:00+00:00",
+     4227
+    ]
+   ],
+   "image": "img/haru-4b.jpg",
+   "trend": {
+    "score": 13,
+    "parts": {
+     "velocity": 0,
+     "accel": 8,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 5
+    },
+    "v": 0.39,
+    "accel": 1.25,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 50,
+    "reason": "×0.4 від порогу (huggingface), тримає темп",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "price": {
+    "usd": null,
+    "unit": "1k_chars",
+    "note": "відкриті ваги, локально безкоштовно (потрібна GPU від 12 ГБ)",
+    "url": "https://huggingface.co/higurashi-ai/Haru-4B"
+   },
+   "signals": [
+    "hf:higurashi-ai/Haru-4B"
+   ],
+   "mentions": [
+    "huggingface"
+   ]
+  },
+  "flux-3-klein": {
+   "name": "FLUX.3 Klein",
+   "vendor": "Black Forest Labs",
+   "cat": "image",
+   "kind": "open-source",
+   "status": "new",
+   "score": 45,
+   "summary": "Компактна відкрита image-to-image модель FLUX.3 Klein (близько 5 тижнів) з офіційною версією для ComfyUI; понад 1 млн завантажень.",
+   "why_us": "Підходить для перевисвітлення та редагування кадрів локально.",
+   "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-12-05T17:00:01+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "лайки HF",
+    "value": 4952,
+    "delta24": 62
+   },
+   "image": "img/flux-3-klein.jpg",
+   "series": [
+    [
+     "2026-11-19T16:41+00:00",
+     3511
+    ],
+    [
+     "2026-11-20T09:03+00:00",
+     3565
+    ],
+    [
+     "2026-11-20T09:31+00:00",
+     3567
+    ],
+    [
+     "2026-11-20T15:00+00:00",
+     3584
+    ],
+    [
+     "2026-11-22T08:00+00:00",
+     3638
+    ],
+    [
+     "2026-11-23T08:00+00:00",
+     3758
+    ],
+    [
+     "2026-11-23T15:00+00:00",
+     4462
+    ]
+   ],
+   "signals": [
+    "hf:black-forest-labs/flux-3-image-klein-comfy"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "push_text": "FLUX.3 Klein: +700 лайків HF за пів дня, швидка відкрита модель зображень для ComfyUI",
+   "trend": {
+    "score": 39,
+    "parts": {
+     "velocity": 20,
+     "accel": 15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 1.11,
+    "accel": 3.0,
+    "streak": 1,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 45,
+    "reason": "×1.1 від порогу (huggingface), прискорюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "price": {
+    "usd": 0.009,
+    "unit": "image",
+    "note": "офіційний API BFL, 1K",
+    "url": "https://bfl.ai/pricing"
+   },
+   "specs": {
+    "refs": 10
+   },
+   "quality_name": "FLUX 3 Image Klein"
+  },
+  "tiny-voca": {
+   "name": "tiny-voca",
+   "vendor": "n4ze3m (open-source)",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 40,
+   "summary": "Маленька відкрита TTS-модель (5 днів), є репозиторій на GitHub; колектор зафіксував сплеск.",
+   "why_us": "Легка локальна озвучка для чернеток; до ElevenLabs за якістю, ймовірно, не дотягує.",
+   "url": "https://huggingface.co/n4ze3m/tiny-voca",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/n4ze3m/tiny-voca"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/n4ze3m/tiny-voca"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-12-02T17:00:04+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "лайки HF",
+    "value": 427,
+    "delta24": 47
+   },
+   "series": [
+    [
+     "2026-11-19T16:41:00+00:00",
+     317
+    ],
+    [
+     "2026-11-20T09:03:00+00:00",
+     344
+    ],
+    [
+     "2026-11-20T15:00:00+00:00",
+     356
+    ]
+   ],
+   "image": "img/tiny-voca.jpg",
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 4
+    },
+    "v": 0.02,
+    "accel": 0.32,
+    "streak": 0,
+    "sources": [
+     "github",
+     "huggingface"
+    ],
+    "relevance": 40,
+    "reason": "×0.0 від порогу (huggingface), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "price": {
+    "usd": null,
+    "unit": "1k_chars",
+    "note": "відкриті ваги, локально безкоштовно (працює на CPU)",
+    "url": "https://huggingface.co/n4ze3m/tiny-voca"
+   },
+   "speed": {
+    "text": "≈70× швидше за реальний час на 4 потоках CPU",
+    "url": "https://huggingface.co/n4ze3m/tiny-voca"
+   },
+   "mentions": [
+    "github"
+   ]
+  },
+  "zonos3-mini": {
+   "name": "Zonos3 Mini",
+   "vendor": "Zyphra",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 40,
+   "summary": "Нова компактна TTS-модель від Zyphra (близько 10 днів), понад 128 тис. завантажень.",
+   "why_us": "Відкрита альтернатива для озвучки; варто послухати на англійській і португальській.",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+   "links": [
+    {
+     "label": "Сторінка",
+     "url": "https://huggingface.co/Zyphra/ZONOS3-Mini"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-19T18:40:55+02:00",
+   "last_seen": "2026-12-05T10:00:01+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "лайки HF",
+    "value": 638,
+    "delta24": 64
+   },
+   "image": "img/zonos3-mini.jpg",
+   "trend": {
+    "score": 19,
+    "parts": {
+     "velocity": 0,
+     "accel": 15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0.04,
+    "accel": 3.0,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 40,
+    "reason": "×0.0 від порогу (huggingface), прискорюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "price": {
+    "usd": null,
+    "unit": "1k_chars",
+    "note": "відкриті ваги, локально безкоштовно",
+    "url": "https://huggingface.co/Zyphra/ZONOS3-Mini"
+   },
+   "speed": {
+    "text": "до 457 с аудіо за 1 с на одному H100 (8 запитів)",
+    "url": "https://huggingface.co/Zyphra/ZONOS3-Mini"
+   },
+   "mentions": [
+    "huggingface"
+   ]
+  },
+  "heygen-avatar-6": {
+   "name": "HeyGen Avatar 6",
+   "vendor": "HeyGen",
+   "cat": "lipsync",
+   "kind": "модель",
+   "status": "new",
+   "score": 72,
+   "summary": "Нова модель аватарів HeyGen, що керується аудіо: жести, міміка й рухи рук підбираються за змістом сценарію, настрій і вираз можна задавати окремо. Є дві версії, Quality і Turbo, у сервісі та через API.",
+   "why_us": "Можна спробувати для говорящих голів і UGC-вставок у наших відеокреативах. За незалежними тестами генерує повільніше за конкурентів, а реалістичне відео реальних людей доступне лише всередині HeyGen.",
+   "url": "https://www.heygen.com/models/heygen-avatar-6",
+   "links": [
+    {
+     "label": "Технічний звіт",
+     "url": "https://www.heygen.com/research/avatar-6-model"
+    },
+    {
+     "label": "Новина",
+     "url": "https://techbuzzireland.com/2026/11/17/heygen-launches-avatar-6/"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-20T11:03:33+02:00",
+   "last_seen": "2026-11-28T10:00:01+02:00",
+   "in_aggregator": false,
+   "image": "img/heygen-avatar-6.jpg",
+   "price": {
+    "usd": 0.1,
+    "unit": "sec_720p",
+    "note": "лише 1080p; хост AI/ML API (Turbo $0.05/с)",
+    "url": "https://aimlapi.com/models/heygen-avatar-6"
+   },
+   "specs": {
+    "max_res": "2K"
+   },
+   "signals": [
+    "yt:b3tuHpMYK-8"
+   ],
+   "mentions": [
+    "youtube"
+   ],
+   "trend": {
+    "score": 2,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 7
+    },
+    "v": 0.01,
+    "accel": 0.17,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 72,
+    "reason": "×0.0 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "слабкий тренд"
+   }
+  },
+  "posewear": {
+   "name": "posewear",
+   "vendor": "atuizz (open-source)",
+   "cat": "image",
+   "kind": "open-source",
+   "status": "new",
+   "score": 38,
+   "summary": "Відкрита бібліотека референсів поз, одягу й портретів з промптами англійською та китайською, плюс AI-примірка одягу просто в браузері.",
+   "why_us": "Може пришвидшити підбір поз і костюмів для паспортів героїв наших драм перед генерацією в gpt-image-2.",
+   "url": "https://github.com/atuizz/posewear",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/atuizz/posewear"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-11-20T17:00:02+02:00",
+   "last_seen": "2026-11-23T10:00:00+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 1830,
+    "delta24": 304
+   },
+   "series": [
+    [
+     "2026-11-20T09:03+00:00",
+     396
+    ],
+    [
+     "2026-11-20T09:31+00:00",
+     401
+    ],
+    [
+     "2026-11-20T15:00+00:00",
+     534
+    ],
+    [
+     "2026-11-22T08:00+00:00",
+     1526
+    ]
+   ],
+   "in_aggregator": false,
+   "image": "img/posewear.jpg",
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0.42,
+    "accel": 0.42,
+    "streak": 0,
+    "sources": [
+     "github"
+    ],
+    "relevance": 38,
+    "reason": "×0.4 від порогу (github), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "price": {
+    "usd": null,
+    "unit": "image",
+    "note": "обгортка: платите за API OpenAI/Gemini/Seedream",
+    "url": "https://github.com/atuizz/posewear"
+   },
+   "speed": {
+    "text": "≈30 с на зображення",
+    "url": "https://github.com/atuizz/posewear"
+   }
+  },
+  "viralforge": {
+   "name": "ViralForge",
+   "vendor": "fendouai (open-source)",
+   "cat": "edit",
+   "kind": "open-source",
+   "status": "new",
+   "score": 45,
+   "summary": "Агентна студія для коротких відео: розбирає вірусний ролик на хук і сценарій («Viral DNA») і робить 10 варіантів з оцінкою вартості. Працює як skill, MCP або CLI.",
+   "why_us": "Підхід близький до нашого процесу варіацій: можна підглянути, як вони розкладають хуки конкурентних креативів.",
+   "url": "https://github.com/fendouai/ViralForge",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/fendouai/ViralForge"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-11-20T17:00:02+02:00",
+   "last_seen": "2026-11-20T17:00:02+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 411,
+    "delta24": 48
+   },
+   "in_aggregator": false,
+   "image": "img/viralforge.jpg"
+  },
+  "fish-audio-drama-3": {
+   "name": "Fish Audio Drama 3",
+   "vendor": "Fish Audio",
+   "cat": "voice",
+   "kind": "модель",
+   "status": "update",
+   "score": 66,
+   "summary": "TTS-модель для сцен з кількома персонажами (до 16 спікерів в одному запиті), з клонуванням голосу й режисурою інтонації звичайним текстом. Ваги викладені на Hugging Face під Community License.",
+   "why_us": "Може озвучити діалог драми одним проходом з різними голосами; варто порівняти з ElevenLabs v4 на емоційних репліках.",
+   "url": "https://huggingface.co/fishaudio/drama-3",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/fishaudio/drama-3"
+    },
+    {
+     "label": "Огляд",
+     "url": "https://alphasignal.ai/news/fish-audio-s-drama-3-lets-developers-direct-ai-voice-like-a-human-actor"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-20T17:00:02+02:00",
+   "last_seen": "2026-12-05T10:00:01+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 1307,
+    "delta24": 4
+   },
+   "in_aggregator": false,
+   "image": "img/fish-audio-drama-3.jpg",
+   "price": {
+    "usd": 0.05,
+    "unit": "1k_chars",
+    "note": "API Fish Audio, $50/1M байт UTF-8; акція $10 до 30.11.2026",
+    "url": "https://docs.fish.audio/developer-platform/models-pricing/pricing-and-rate-limits"
+   },
+   "speed": {
+    "text": "перше аудіо <100 мс, RTF 0.131 на H200 (1 потік)",
+    "url": "https://huggingface.co/fishaudio/drama-3"
+   },
+   "mentions": [
+    "huggingface"
+   ],
+   "trend": {
+    "score": 7,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 7
+    },
+    "v": 0.0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 66,
+    "reason": "×0.0 від порогу (huggingface)",
+    "push": false,
+    "gate": "низька релевантність"
+   }
+  },
+  "reverb-tts": {
+   "name": "Reverb-TTS",
+   "vendor": "Software Mansion",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 28,
+   "summary": "Нова відкрита text-to-speech модель від Software Mansion на Hugging Face; сторінка щойно почала набирати лайки, деталей поки мало.",
+   "why_us": "Поки лише для спостереження: якщо якість виявиться високою, це ще одна безкоштовна альтернатива для чорнової озвучки.",
+   "url": "https://huggingface.co/software-mansion/Reverb-TTS",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/software-mansion/Reverb-TTS"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-20T17:00:02+02:00",
+   "last_seen": "2026-11-20T17:00:02+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 67,
+    "delta24": null
+   },
+   "series": [
+    [
+     "2026-11-20T09:03:00+00:00",
+     46
+    ],
+    [
+     "2026-11-20T15:00:00+00:00",
+     67
+    ]
+   ],
+   "in_aggregator": false,
+   "image": "img/reverb-tts.jpg",
+   "price": {
+    "usd": null,
+    "unit": "1k_chars",
+    "note": "відкриті ваги (некомерційна ліцензія), локально безкоштовно",
+    "url": "https://huggingface.co/software-mansion/Reverb-TTS"
+   },
+   "speed": {
+    "text": "≈165× реального часу на RTX 5090 (batch 32)",
+    "url": "https://huggingface.co/software-mansion/Reverb-TTS"
+   }
+  },
+  "openai-images-2-6": {
+   "name": "OpenAI Images 2.6 (GPT-Image-2.6 Flare / Sunburst)",
+   "vendor": "OpenAI",
+   "cat": "image",
+   "kind": "модель",
+   "status": "update",
+   "score": 70,
+   "summary": "Нова версія генератора зображень OpenAI: анімовані GIF, постійні референс-зображення, експорт у SVG і параметр складності; в API дві моделі — Flare і Sunburst, які за заявою OpenAI на 50% швидші.",
+   "why_us": "Постійні референси можуть краще тримати одного персонажа між кадрами для драм; варто порівняти з поточною gpt-image-2.",
+   "url": "https://openai.com/index/introducing-images-2-6/",
+   "links": [
+    {
+     "label": "Анонс",
+     "url": "https://openai.com/index/introducing-images-2-6/"
+    },
+    {
+     "label": "Новина",
+     "url": "https://testingcatalog.com/openai-launches-images-2-6-with-gifs-and-image-reference"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-21T10:03:37+02:00",
+   "last_seen": "2026-11-21T10:03:37+02:00",
+   "in_aggregator": false,
+   "image": "img/openai-images-2-6.jpg",
+   "price": {
+    "usd": null,
+    "unit": "image",
+    "note": "лише токени: $30/1M вихідних; ціну 1K medium не опубліковано",
+    "url": "https://developers.openai.com/api/docs/pricing"
+   },
+   "speed": {
+    "text": "Flare: від ≈6 с на зображення (low)",
+    "url": "https://openai.com/index/introducing-images-2-6/"
+   },
+   "specs": {
+    "max_res": "4K (3840 px)"
+   },
+   "quality_name": "GPT Image 2.6 Sunburst (max)"
+  },
+  "seedream-5-5": {
+   "name": "Seedream 5.5",
+   "vendor": "ByteDance",
+   "cat": "image",
+   "kind": "модель",
+   "status": "update",
+   "score": 62,
+   "summary": "Нова версія моделі зображень ByteDance зі стабільним багаторазовим редагуванням (до 100 кроків) і кращим текстом у кадрі; доступна в Dreamina, CapCut і BytePlus API, Pro-версія очікується пізніше.",
+   "why_us": "Тепер є в нашому генераційному бекенді: дешеві кадри й правки за кількома референсами до 3K, з прозорим фоном.",
+   "url": "https://letsdatascience.com/news/bytedance-seed-launches-seedream-55-with-100-round-stable-ed-92d2e6e8",
+   "links": [
+    {
+     "label": "Новина",
+     "url": "https://cryptobriefing.com/bytedance-seedream-5-5-image-model-rollout/"
+    },
+    {
+     "label": "Огляд на YouTube",
+     "url": "https://www.youtube.com/watch?v=P3lbvUE918Q"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-21T10:03:37+02:00",
+   "last_seen": "2026-12-10T17:00:03+02:00",
+   "in_aggregator": true,
+   "image": "img/seedream-5-5.jpg",
+   "price": {
+    "usd": 0.02,
+    "unit": "image",
+    "note": "тариф BytePlus 1K (за даними APIYI); +$0.008 за реф",
+    "url": "https://docs.apiyi.com/en/api-capabilities/seedream-image/seedream-5-5-pricing"
+   },
+   "mentions": [
+    "aggregator"
+   ],
+   "trend": {
+    "score": 26,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 20,
+     "relevance": 6
+    },
+    "v": 0.0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "aggregator",
+     "web",
+     "youtube"
+    ],
+    "relevance": 62,
+    "reason": "×0.0 від порогу (youtube), 3 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   }
+  },
+  "soundverse": {
+   "name": "Soundverse",
+   "vendor": "Soundverse",
+   "cat": "music",
+   "kind": "сервіс",
+   "status": "new",
+   "score": 45,
+   "summary": "AI-платформа для створення музики, яка 17 листопада вийшла на вебі, iOS та Android. Генерує пісні і короткі відеокліпи під структуру треку з lip-sync героя під текст.",
+   "why_us": "Можна спробувати для швидких музичних підкладок і співаних версій лонгрідів, але з комерційними правами треба розібратися окремо.",
+   "url": "https://www.soundverse.ai/blog/article/soundverse-fall-2026-launches",
+   "links": [
+    {
+     "label": "Новина",
+     "url": "https://www.soundverse.ai/blog/article/soundverse-fall-2026-launches"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-21T17:00:40+02:00",
+   "last_seen": "2026-11-21T17:00:40+02:00",
+   "in_aggregator": false,
+   "image": "img/soundverse.jpg",
+   "price": {
+    "usd": null,
+    "unit": "min",
+    "note": "ціна за генерацію ($0.07+), не за хвилину",
+    "url": "https://platform.soundverse.ai/pricing"
+   }
+  },
+  "kling-4-0": {
+   "name": "Kling 4.0",
+   "vendor": "Kuaishou (Kling AI)",
+   "cat": "video",
+   "kind": "модель",
+   "status": "update",
+   "score": 82,
+   "summary": "Kling 4.0 генерує ролики до 30 секунд. На початку грудня Kling додав у свій редактор експорт у Dolby Vision HDR: його вмикають як фінальний крок перед збереженням.",
+   "why_us": "Довгі цілісні кліпи до 30 с скорочують склейки в драмах; HDR для вертикальної реклами поки не критичний.",
+   "url": "https://bernama.com/en/press/news.php?id=2622471",
+   "links": [
+    {
+     "label": "Dolby Vision у Kling",
+     "url": "https://kling.ai/blog/kling-ai-integrates-dolby-vision-for-ai-video-creation"
+    },
+    {
+     "label": "Kling 4.0",
+     "url": "https://kling.ai/ko/feature/kling-4-ai-video-generation"
+    }
+   ],
+   "source": "youtube",
+   "first_seen": "2026-11-22T10:00:00+02:00",
+   "last_seen": "2026-12-07T17:00:02+02:00",
+   "in_aggregator": false,
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 333391,
+    "delta24": 96228
+   },
+   "image": "img/kling-4-0.jpg",
+   "trend": {
+    "score": 3,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 8
+    },
+    "v": 0.01,
+    "accel": 0.01,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 82,
+    "reason": "×0.0 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "слабкий тренд"
+   },
+   "mentions": [
+    "web",
+    "youtube"
+   ],
+   "signals": [
+    "yt:Yr-UojtUttc",
+    "yt:IFqvfzp1c0s"
+   ],
+   "price": {
+    "usd": 0.157,
+    "unit": "sec_720p",
+    "note": "хост fal.ai, зі звуком (1080p $0.235/с)",
+    "url": "https://aireiter.com/blog/kling-4-0-api-pricing-fal-cost-vs-seedance-vidu"
+   },
+   "speed": {
+    "text": "≈2.7–4.4 хв на 3-секундний кліп 720p",
+    "url": "https://aireiter.com/blog/kling-4-0-api-pricing-fal-cost-vs-seedance-vidu"
+   },
+   "specs": {
+    "max_sec": 30,
+    "max_res": "1080p",
+    "audio": true
+   },
+   "push_text": "Kling 4.0 додає Dolby Vision: відео каналу Kling набрало ~98 тис. переглядів за добу"
+  },
+  "kling-image-4-0": {
+   "name": "Kling Image 4.0",
+   "vendor": "Kuaishou (Kling AI)",
+   "cat": "image",
+   "kind": "модель",
+   "status": "new",
+   "score": 68,
+   "summary": "Нова модель зображень від Kling (17–18 листопада): нативне 8K, фотореалізм, довгий текст на зображенні і серії до 10 узгоджених картинок з одного промпту. Доступна в Kling Creative Studio і через API.",
+   "why_us": "Серії узгоджених кадрів можуть стати в пригоді для паспортів героїв і розкадровок. Варто порівняти з gpt-image-2 і Nano Banana.",
+   "url": "https://kling.ai/blog/kling-image-4-stunningly-realistic-sharp-precise",
+   "links": [
+    {
+     "label": "Блог Kling",
+     "url": "https://kling.ai/blog/kling-image-4-stunningly-realistic-sharp-precise"
+    },
+    {
+     "label": "Новина",
+     "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/11/17/kling-ai-launches-kling-image-40-with-photographic-realism-and-native-8k-generation/502070"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-22T10:00:00+02:00",
+   "last_seen": "2026-12-04T17:00:01+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 96946,
+    "delta24": 25182
+   },
+   "in_aggregator": false,
+   "image": "img/kling-image-4-0.jpg",
+   "price": {
+    "usd": 0.063,
+    "unit": "image",
+    "note": "лише 2K (без 1K); хост Runware",
+    "url": "https://aireiter.com/blog/kling-image-4-0-api-pricing-review"
+   },
+   "speed": {
+    "text": "≈35 с на зображення 2K (Pixazo)",
+    "url": "https://aireiter.com/blog/kling-image-4-0-api-pricing-review"
+   },
+   "specs": {
+    "max_res": "8K",
+    "refs": 10
+   },
+   "mentions": [
+    "youtube"
+   ],
+   "trend": {
+    "score": 2,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 7
+    },
+    "v": 0.06,
+    "accel": 0.56,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 68,
+    "reason": "×0.1 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "signals": [
+    "yt:uUwqOQPw9-g"
+   ]
+  },
+  "suno-visuals": {
+   "name": "Suno Visuals",
+   "vendor": "Suno",
+   "cat": "music",
+   "kind": "фіча",
+   "status": "new",
+   "score": 48,
+   "summary": "Suno запустив Visuals (17 листопада): з пісні в бібліотеці робить кліпи до 15 секунд із lip-sync під вокал, lyric-відео й обкладинки. Під капотом H3 Move на основі MiniMax H3.",
+   "why_us": "Можна зробити швидкий співаний кліп для музичних креативів, але API немає, тож у пайплайн поки не вбудувати.",
+   "url": "https://suno.com/blog/introducing-visuals",
+   "links": [
+    {
+     "label": "Блог Suno",
+     "url": "https://suno.com/blog/introducing-visuals"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-22T10:00:00+02:00",
+   "last_seen": "2026-11-30T17:00:05+02:00",
+   "in_aggregator": false,
+   "image": "img/suno-visuals.jpg",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 50848
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 5
+    },
+    "v": 0.05,
+    "accel": 0.33,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 48,
+    "reason": "×0.0 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "specs": {
+    "max_sec": 15
+   },
+   "mentions": [
+    "youtube"
+   ],
+   "signals": [
+    "yt:Gu5Vqz1pidc",
+    "yt:MvD1bC0CxeM"
+   ],
+   "price": {
+    "usd": null,
+    "note": "ціну за кліп ще не оголошено; окремі Visual-кредити, пакет від $14.99 за 2500 кредитів (за даними Bloomberg)",
+    "url": "https://help.suno.com/en/articles/14661185"
+   }
+  },
+  "kyutai-aura": {
+   "name": "AURA",
+   "vendor": "Kyutai",
+   "cat": "lipsync",
+   "kind": "open-source",
+   "status": "new",
+   "score": 48,
+   "summary": "Відкрита модель, що з одного портрета й мовного аудіо генерує відео говорячої голови потоково, у реальному часі. Версії 1.3B (576p, 16 к/с) і 5B (720p, 25 к/с), довжина кліпу не обмежена.",
+   "why_us": "Цікаво для швидких тестів говорячих персонажів, але ваги лише для некомерційного використання, тож у рекламу напряму не піде.",
+   "url": "https://kyutai.org/aura",
+   "links": [
+    {
+     "label": "Код",
+     "url": "https://github.com/kyutai-labs/aura"
+    },
+    {
+     "label": "Демо",
+     "url": "https://aura.kyutai.org/"
+    },
+    {
+     "label": "Стаття",
+     "url": "https://arxiv.org/abs/2611.26540"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-11-24T10:00:04+02:00",
+   "last_seen": "2026-11-24T10:00:04+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 43
+   },
+   "in_aggregator": false,
+   "signals": [
+    "gh:kyutai-labs/aura"
+   ],
+   "mentions": [
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "Kyutai AURA: відкритий lip-sync у реальному часі з одного фото, до 720p",
+   "price": {
+    "usd": null,
+    "note": "відкриті ваги (CC BY-NC / некомерційна ліцензія), локально безкоштовно, потрібна CUDA GPU (тести на H100)",
+    "url": "https://github.com/kyutai-labs/aura"
+   },
+   "speed": {
+    "text": "20,7 к/с (реальний час) для 1.3B і 9,7 к/с для 5B на одній H100",
+    "url": "https://github.com/kyutai-labs/aura"
+   },
+   "specs": {
+    "max_res": "720p",
+    "audio": false,
+    "refs": 1
+   },
+   "trend": {
+    "score": 13,
+    "parts": {
+     "velocity": 0,
+     "accel": 8,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 5
+    },
+    "v": 0.03,
+    "accel": 1.25,
+    "streak": 0,
+    "sources": [
+     "github"
+    ],
+    "relevance": 48,
+    "reason": "×0.0 від порогу (github), тримає темп",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/kyutai-aura.jpg"
+  },
+  "synthesia-syren": {
+   "name": "Synthesia Syren",
+   "vendor": "Synthesia",
+   "cat": "video",
+   "kind": "сервіс",
+   "status": "new",
+   "score": 50,
+   "summary": "AI-агент для створення відео з текстового опису: можна додати документи, картинки, відео чи посилання на YouTube, а потім доправляти ролик у чаті; для кінематографічних сцен використовує Seedance. Вийшов у бета-версії в жовтні, а цього тижня різко набирає огляди на YouTube.",
+   "why_us": "Може швидко збирати пояснювальні й маркетингові ролики з одного брифу, але для наших драм і вертикальної реклами контролю кадру поки менше, ніж у прямих генераторах.",
+   "url": "https://www.synthesia.io/syren",
+   "links": [
+    {
+     "label": "Анонс",
+     "url": "https://www.synthesia.io/updates/syren"
+    },
+    {
+     "label": "Syren + Seedance",
+     "url": "https://www.synthesia.io/updates/make-cinematic-syren-videos-with-seedance"
+    },
+    {
+     "label": "Огляд на YouTube",
+     "url": "https://www.youtube.com/watch?v=Mj8pjNBza3k"
+    }
+   ],
+   "source": "youtube",
+   "first_seen": "2026-11-25T10:00:00+02:00",
+   "last_seen": "2026-12-07T10:00:05+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 188814,
+    "delta24": 38462
+   },
+   "in_aggregator": false,
+   "signals": [
+    "yt:4rGInc7K_dA"
+   ],
+   "mentions": [
+    "youtube"
+   ],
+   "major_release": false,
+   "push_text": "Synthesia Syren: агент робить відео з брифу й документів, огляди на YouTube швидко ростуть",
+   "price": {
+    "usd": null,
+    "note": "ціну за секунду не оголошено; кредитна система, безкоштовний план із водяним знаком",
+    "url": "https://www.synthesia.io/updates/syren"
+   },
+   "trend": {
+    "score": 13,
+    "parts": {
+     "velocity": 0,
+     "accel": 8,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 5
+    },
+    "v": 0.48,
+    "accel": 1.0,
+    "streak": 0,
+    "sources": [
+     "youtube"
+    ],
+    "relevance": 50,
+    "reason": "×0.5 від порогу (youtube), тримає темп",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/synthesia-syren.jpg"
+  },
+  "nemotron-labs-image": {
+   "name": "Nemotron-Labs-Image 30B-A3B",
+   "vendor": "NVIDIA",
+   "cat": "image",
+   "kind": "open-source",
+   "status": "new",
+   "score": 30,
+   "summary": "Відкрита модель генерації зображень від NVIDIA, частина агентної системи Nemotron-Labs-VisualCreation, яка робить і растрові картинки, і редаговані макети (SVG, HTML, слайди). Ваги вже на Hugging Face.",
+   "why_us": "Поки цікаво лише для спостереження: ліцензія некомерційна, тож для реклами використовувати не можна.",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-25T17:00:01+02:00",
+   "last_seen": "2026-12-05T10:00:01+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 528,
+    "delta24": 38
+   },
+   "series": [
+    [
+     "2026-11-25T08:00+00:00",
+     31
+    ],
+    [
+     "2026-11-25T15:00+00:00",
+     80
+    ],
+    [
+     "2026-11-26T08:00+00:00",
+     200
+    ],
+    [
+     "2026-11-26T15:00+00:00",
+     229
+    ],
+    [
+     "2026-11-27T08:00+00:00",
+     291
+    ]
+   ],
+   "in_aggregator": false,
+   "signals": [
+    "hf:nvidia/Nemotron-Labs-Image-30B-A3B",
+    "yt:P2icDBMbn2g"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "major_release": false,
+   "push_text": "NVIDIA виклала відкриту модель зображень Nemotron-Labs-Image: швидко набирає лайки на Hugging Face",
+   "price": {
+    "usd": null,
+    "note": "відкриті ваги з некомерційною ліцензією NVIDIA, локально безкоштовно",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 3
+    },
+    "v": 0.0,
+    "accel": 0.0,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 30,
+    "reason": "×0.0 від порогу (huggingface), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/nemotron-labs-image.jpg"
+  },
+  "dreamina-ai-canvas": {
+   "name": "Dreamina AI Canvas",
+   "vendor": "ByteDance / CapCut",
+   "cat": "video",
+   "kind": "сервіс",
+   "status": "update",
+   "score": 55,
+   "summary": "Dreamina показує полотно AI Canvas: сторіборди, сітки ракурсів персонажа і відео Seedance в одному робочому просторі, з агентом, що бачить усе полотно. Творці на YouTube називають це «Dreamina 2.0» і пишуть про місяць безліміту на Seedance; офіційного анонсу під цією назвою ми не знайшли.",
+   "why_us": "Якщо безліміт на Seedance підтвердиться, це дешевий спосіб масово тестувати сцени для драм до фінального рендеру.",
+   "url": "https://dreamina.capcut.com/ai-video/ai-canvas",
+   "links": [
+    {
+     "label": "Огляд на YouTube",
+     "url": "https://www.youtube.com/watch?v=D7qaAYrg-8w"
+    }
+   ],
+   "source": "youtube",
+   "first_seen": "2026-11-25T17:00:01+02:00",
+   "last_seen": "2026-11-26T10:00:00+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 151305,
+    "delta24": 971
+   },
+   "series": [
+    [
+     "2026-11-23T08:00+00:00",
+     62975
+    ],
+    [
+     "2026-11-23T15:00+00:00",
+     63312
+    ],
+    [
+     "2026-11-24T08:00+00:00",
+     63720
+    ],
+    [
+     "2026-11-24T13:48+00:00",
+     63932
+    ],
+    [
+     "2026-11-24T15:00+00:00",
+     63962
+    ],
+    [
+     "2026-11-25T08:00+00:00",
+     120315
+    ],
+    [
+     "2026-11-25T15:00+00:00",
+     150334
+    ]
+   ],
+   "in_aggregator": false,
+   "signals": [
+    "yt:D7qaAYrg-8w"
+   ],
+   "mentions": [
+    "youtube",
+    "tiktok"
+   ],
+   "major_release": false,
+   "push_text": "Огляд оновленої Dreamina з AI Canvas і безлімітом Seedance набрав +86 тис. переглядів за добу",
+   "price": {
+    "usd": null,
+    "note": "доступ за підпискою Dreamina, окремої ціни за секунду немає",
+    "url": "https://dreamina.capcut.com/ai-video/ai-canvas"
+   },
+   "specs": {
+    "audio": true
+   },
+   "trend": {
+    "score": 1,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 6
+    },
+    "v": 0.01,
+    "accel": 0.03,
+    "streak": 0,
+    "sources": [
+     "tiktok",
+     "youtube"
+    ],
+    "relevance": 55,
+    "reason": "×0.0 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/dreamina-ai-canvas.jpg"
+  },
+  "magi-2": {
+   "name": "MAGI-2",
+   "vendor": "Sand.ai",
+   "cat": "video",
+   "kind": "модель",
+   "status": "new",
+   "score": 86,
+   "summary": "Флагманська відеомодель Sand.ai (480B) вийшла 24 листопада: кліпи 4–30 с до 1080p з діалогами, звуками й музикою за один прохід, до 20 референсів (зображення, відео, аудіо). На арені Artificial Analysis вона дебютувала першою в image-to-video зі звуком, статистично нарівні з Seedance 2.5.",
+   "why_us": "Якість рівня Seedance 2.5 приблизно за сьому частину ціни — варто прогнати на тих самих сценах наших драм; ваги флагмана поки закриті, доступ через API.",
+   "url": "https://sand.ai/blog/magi-2/",
+   "links": [
+    {
+     "label": "Новина",
+     "url": "https://cryptobriefing.com/sand-ai-magi-2-image-to-video-price/"
+    },
+    {
+     "label": "Лідерборд I2V",
+     "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+    },
+    {
+     "label": "Огляд і ціни",
+     "url": "https://evolink.ai/blog/what-is-magi-2"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-26T10:00:00+02:00",
+   "last_seen": "2026-12-07T10:00:05+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 340756,
+    "delta24": 43421
+   },
+   "in_aggregator": true,
+   "signals": [
+    "yt:dzfWNLOSAdM",
+    "yt:3HPpMTIxaYE",
+    "yt:WNUfCMaKJuc"
+   ],
+   "mentions": [
+    "youtube"
+   ],
+   "major_release": false,
+   "push_text": "MAGI-2: творці масово порівнюють із Seedance 2.5 — $0.08/с зі звуком, уже в нашому бекенді",
+   "price": {
+    "usd": 0.08,
+    "unit": "sec_720p",
+    "note": "API Sand.ai / Higgsfield, лише 1080p, зі звуком",
+    "url": "https://evolink.ai/blog/what-is-magi-2"
+   },
+   "specs": {
+    "max_sec": 30,
+    "max_res": "1080p",
+    "audio": true,
+    "refs": 10
+   },
+   "trend": {
+    "score": 4,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 9
+    },
+    "v": 0.02,
+    "accel": 0.66,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 86,
+    "reason": "×0.0 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "слабкий тренд"
+   },
+   "image": "img/magi-2.jpg",
+   "series": [
+    [
+     "2026-11-26T08:00+00:00",
+     37381
+    ],
+    [
+     "2026-11-26T15:00+00:00",
+     69316
+    ],
+    [
+     "2026-11-27T08:00+00:00",
+     112010
+    ],
+    [
+     "2026-11-27T15:00+00:00",
+     124374
+    ]
+   ]
+  },
+  "mai-image-2-7": {
+   "name": "MAI Image 2.7",
+   "vendor": "Microsoft",
+   "cat": "image",
+   "kind": "модель",
+   "status": "new",
+   "score": 66,
+   "summary": "Нова модель зображень Microsoft, показана на Ignite 17 листопада разом із дешевшою версією Flash: до 5 референсів (людина, продукт, локація), прозорий фон і точкові правки окремих об'єктів. За Artificial Analysis — перша в редагуванні зображень.",
+   "why_us": "Сильна в точкових правках і зведенні героя з продуктом за кілька разів дешевше за GPT-Image-2.6 Sunburst — кандидат для кадрів-паспортів і правок статичних креативів.",
+   "url": "https://www.testingcatalog.com/microsoft-launches-seven-mai-models-at-ignite-2026/",
+   "links": [
+    {
+     "label": "Новина",
+     "url": "https://www.thurrott.com/?p=343999"
+    },
+    {
+     "label": "Огляд",
+     "url": "https://felloai.com/de/mai-image-2-7/"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-26T10:00:00+02:00",
+   "last_seen": "2026-11-26T10:00:00+02:00",
+   "in_aggregator": false,
+   "mentions": [
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "MAI Image 2.7 від Microsoft: №1 у редагуванні зображень, до 5 референсів, дешевше за GPT-Image",
+   "price": {
+    "usd": 0.035,
+    "unit": "image",
+    "note": "Microsoft Foundry, $35 за 1000 зображень; Flash — $10 за 1000",
+    "url": "https://www.testingcatalog.com/microsoft-launches-seven-mai-models-at-ignite-2026/"
+   },
+   "specs": {
+    "refs": 5
+   },
+   "trend": {
+    "score": 7,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 7
+    },
+    "v": 0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web"
+    ],
+    "relevance": 66,
+    "reason": "немає даних про ріст",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/mai-image-2-7.jpg"
+  },
+  "longcat-video-avatar-1-6": {
+   "name": "LongCat Video Avatar 1.6",
+   "vendor": "Meituan",
+   "cat": "lipsync",
+   "kind": "open-source",
+   "status": "new",
+   "score": 52,
+   "summary": "Відкрита (MIT) модель аватарів від Meituan: з аудіо і фото або текстового опису робить говоряче відео й уміє продовжувати кліп. У версії 1.6 природніші рухи губ і менше накопичення помилок у довгих роликах.",
+   "why_us": "Безкоштовна локальна альтернатива для говорячих голів і довгих монологів у вуличних інтерв'ю; порівняння з HeyGen і Kling поки лише від самого розробника.",
+   "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/meituan-longcat/LongCat-Video"
+    },
+    {
+     "label": "Новина",
+     "url": "https://hermes-ai.net/news/meituan-s-longcat-video-avatar-1-6-generates-stable-10-minute-talking-videos/"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-11-26T10:00:00+02:00",
+   "last_seen": "2026-11-26T10:00:00+02:00",
+   "in_aggregator": false,
+   "mentions": [
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "LongCat Video Avatar 1.6: відкрита модель говорячих аватарів для довгих роликів",
+   "price": {
+    "usd": null,
+    "note": "відкриті ваги (MIT), локально безкоштовно (база 13,6B, потрібна потужна GPU)",
+    "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6"
+   },
+   "trend": {
+    "score": 5,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 5
+    },
+    "v": 0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web"
+    ],
+    "relevance": 52,
+    "reason": "немає даних про ріст",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/longcat-video-avatar-1-6.jpg"
+  },
+  "kandinsky-imagesr-2-0": {
+   "name": "Kandinsky ImageSR 2.0",
+   "vendor": "Kandinsky Lab",
+   "cat": "edit",
+   "kind": "open-source",
+   "status": "new",
+   "score": 40,
+   "summary": "Відкрита модель апскейлу зображень (image-to-image super-resolution) від команди Kandinsky, викладена на Hugging Face близько двох днів тому. За добу набрала близько 100 лайків, деталей і бенчмарків поки мало.",
+   "why_us": "Можна безкоштовно підтягувати різкість паспортів персонажів і кадрів-референсів перед анімацією, якщо якість виявиться не гіршою за платні апскейлери.",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-26T17:00:03+02:00",
+   "last_seen": "2026-12-11T10:00:00+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 1413,
+    "delta24": 30
+   },
+   "series": [
+    [
+     "2026-11-28T15:00+00:00",
+     230
+    ],
+    [
+     "2026-11-30T08:00+00:00",
+     435
+    ],
+    [
+     "2026-11-30T15:00+00:00",
+     464
+    ],
+    [
+     "2026-12-01T08:00+00:00",
+     532
+    ],
+    [
+     "2026-12-01T15:00+00:00",
+     553
+    ],
+    [
+     "2026-12-02T10:04+00:00",
+     621
+    ],
+    [
+     "2026-12-02T15:00+00:00",
+     514
+    ],
+    [
+     "2026-12-03T16:35+00:00",
+     597
+    ],
+    [
+     "2026-12-04T15:00+00:00",
+     683
+    ],
+    [
+     "2026-12-05T08:00+00:00",
+     728
+    ],
+    [
+     "2026-12-05T15:00+00:00",
+     743
+    ],
+    [
+     "2026-12-06T08:00+00:00",
+     801
+    ],
+    [
+     "2026-12-06T15:00+00:00",
+     866
+    ],
+    [
+     "2026-12-07T08:00+00:00",
+     1186
+    ]
+   ],
+   "in_aggregator": false,
+   "signals": [
+    "hf:kandinskylab/Kandinsky-ImageSR-2.0"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "major_release": false,
+   "push_text": "Kandinsky ImageSR 2.0: відкритий апскейлер зображень набрав +450 лайків HF за добу, вже 1,2 тис.",
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0.13,
+    "accel": 0.25,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 40,
+    "reason": "×0.1 від порогу (huggingface), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/kandinsky-imagesr-2-0.jpg"
+  },
+  "ming-image-0-2-design": {
+   "name": "Ming-Image 0.2 Design",
+   "vendor": "inclusionAI",
+   "cat": "image",
+   "kind": "open-source",
+   "status": "new",
+   "score": 32,
+   "summary": "Відкрита text-to-image модель від inclusionAI, налаштована під дизайнерські задачі. З'явилася на Hugging Face 2,5 дні тому і швидко набирає лайки.",
+   "why_us": "Можна спробувати для статичних обкладинок і текстових слайдів, але поки це експеримент, а не заміна gpt-image-2 чи Nano Banana.",
+   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-11-27T17:00:03+02:00",
+   "last_seen": "2026-12-05T17:00:01+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 418
+   },
+   "in_aggregator": false,
+   "signals": [
+    "hf:inclusionAI/Ming-Image-0.2-Design"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "major_release": false,
+   "push_text": "Ming-Image 0.2 Design: нова відкрита модель зображень під дизайн, швидко росте на Hugging Face",
+   "price": {
+    "usd": null,
+    "note": "відкриті ваги, локально безкоштовно"
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 3
+    },
+    "v": 0.13,
+    "accel": 0.33,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 32,
+    "reason": "×0.1 від порогу (huggingface), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/ming-image-0-2-design.jpg",
+   "series": [
+    [
+     "2026-11-27T08:00+00:00",
+     115
+    ],
+    [
+     "2026-11-27T15:00+00:00",
+     134
+    ],
+    [
+     "2026-11-28T08:00+00:00",
+     176
+    ],
+    [
+     "2026-11-28T15:00+00:00",
+     187
+    ],
+    [
+     "2026-11-30T08:00+00:00",
+     296
+    ],
+    [
+     "2026-11-30T15:00+00:00",
+     308
+    ],
+    [
+     "2026-12-01T08:00+00:00",
+     353
+    ]
+   ]
+  },
+  "comfyui-steppe": {
+   "name": "ComfyUI-Steppe",
+   "vendor": "tensorforger",
+   "cat": "edit",
+   "kind": "open-source",
+   "status": "new",
+   "score": 38,
+   "summary": "Відкритий генеративний латентний апскейлер для ComfyUI: збільшує зображення й відео в 2×/4× та подвоює частоту кадрів у латентному просторі Wan 2.1 / Qwen-Image за один крок, без другого проходу семплера.",
+   "why_us": "Може дешево підтягувати якість і плавність локально згенерованих кліпів перед монтажем, але працює лише з Wan/Qwen-пайплайнами.",
+   "url": "https://github.com/tensorforger/ComfyUI-Steppe",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/tensorforger/ComfyUI-Steppe"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-11-30T10:00:00+02:00",
+   "last_seen": "2026-12-02T17:00:04+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 134,
+    "delta24": 18
+   },
+   "signals": [
+    "gh:tensorforger/ComfyUI-Steppe"
+   ],
+   "mentions": [
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "ComfyUI-Steppe: відкритий апскейлер 2×/4× і подвоєння FPS для Wan/Qwen за один крок",
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0.03,
+    "accel": 0.68,
+    "streak": 0,
+    "sources": [
+     "github"
+    ],
+    "relevance": 38,
+    "reason": "×0.0 від порогу (github), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/comfyui-steppe.jpg"
+  },
+  "wizstar-wizshot-1-0": {
+   "name": "Wizshot 1.0",
+   "vendor": "Wizstar",
+   "cat": "video",
+   "kind": "модель",
+   "status": "new",
+   "score": 48,
+   "summary": "Перша власна модель Wizstar для генерації відео за референсами: до 9 референс-зображень, кліпи 5–15 с у 720p, вертикальні й горизонтальні, до 4 варіантів за раз.",
+   "why_us": "Дешевий кандидат для чернеток сцен драм із тими самими персонажами, але якість поки підтверджена лише заявами самого вендора.",
+   "url": "https://technode.global/?p=997122",
+   "links": [
+    {
+     "label": "Огляд студії аватарів (YouTube)",
+     "url": "https://www.youtube.com/watch?v=pOunGO6gwiU"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-01T10:00:02+02:00",
+   "last_seen": "2026-12-08T17:00:03+02:00",
+   "in_aggregator": false,
+   "mentions": [
+    "youtube"
+   ],
+   "major_release": false,
+   "push_text": "Wizstar випустив Wizshot 1.0: відео 5–15 с за 9 референсами, доступно без підписки",
+   "price": {
+    "usd": null,
+    "note": "5 кредитів за секунду; курс кредиту в доларах не вказано",
+    "url": "https://technode.global/?p=997122"
+   },
+   "specs": {
+    "max_sec": 15,
+    "max_res": "720p",
+    "refs": 9
+   },
+   "trend": {
+    "score": 25,
+    "parts": {
+     "velocity": 10,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 5
+    },
+    "v": 0.82,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 48,
+    "reason": "×0.8 від порогу (youtube), 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/wizstar-wizshot-1-0.jpg",
+   "signals": [
+    "yt:pOunGO6gwiU"
+   ],
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 103201
+   }
+  },
+  "gemini-omni-1-2-flash": {
+   "name": "Gemini Omni 1.2 Flash",
+   "vendor": "Google",
+   "cat": "video",
+   "kind": "модель",
+   "status": "update",
+   "score": 62,
+   "summary": "Відеомодель Google з нативним звуком: кліпи 3–15 с (раніше до 10 с), багатокрокове редагування діалогом і краще дотримання референсів. Вийшла в листопаді; з 3 грудня запити до версії 1.1 в API, за повідомленнями, автоматично перейдуть на 1.2.",
+   "why_us": "Довші 15-секундні сцени зі звуком дешевше, ніж у 1.1, — варто перевірити на драмах, бо модель 1.1 у нашому бекенді найближчим часом зміниться на 1.2.",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+   "links": [
+    {
+     "label": "Анонс Google",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+    },
+    {
+     "label": "Новина",
+     "url": "https://letsdatascience.com/news/google-launches-gemini-omni-12-flash-with-15-second-video-ch-678ef595"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-01T17:00:03+02:00",
+   "last_seen": "2026-12-03T17:00:12+02:00",
+   "in_aggregator": false,
+   "mentions": [
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "Gemini Omni 1.2 Flash: відео зі звуком до 15 с, дешевше за 1.1; з 3 грудня 1.1 переходить на 1.2",
+   "price": {
+    "usd": 0.07,
+    "unit": "sec_720p",
+    "note": "Gemini API, зі звуком; за даними letsdatascience (−30% від 1.1)",
+    "url": "https://letsdatascience.com/news/google-launches-gemini-omni-12-flash-with-15-second-video-ch-678ef595"
+   },
+   "specs": {
+    "max_sec": 15,
+    "audio": true
+   },
+   "trend": {
+    "score": 6,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web"
+    ],
+    "relevance": 62,
+    "reason": "немає даних про ріст",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/gemini-omni-1-2-flash.jpg"
+  },
+  "runway-mcp": {
+   "name": "Runway MCP",
+   "vendor": "Runway",
+   "cat": "video",
+   "kind": "сервіс",
+   "status": "new",
+   "score": 62,
+   "summary": "Сервер MCP від Runway (з травня 2026) дає змогу генерувати відео й зображення прямо з чату Claude чи ChatGPT: Seedance 2.0, Kling, Gen-4.5, Veo, GPT image 2, Nano Banana Pro залежно від плану. Цього тижня різко набирає перегляди гайд, як з одного фото продукту зробити рекламний ролик.",
+   "why_us": "Можна збирати рекламні сцени з одного фото продукту в одному чаті, не перемикаючись між генераторами.",
+   "url": "https://runwayml.com/mcp",
+   "links": [
+    {
+     "label": "Анонс",
+     "url": "https://runwayml.com/news/mcp"
+    },
+    {
+     "label": "Гайд на YouTube",
+     "url": "https://www.youtube.com/watch?v=uzLa0HN_zyc"
+    }
+   ],
+   "source": "youtube",
+   "first_seen": "2026-12-02T17:00:04+02:00",
+   "last_seen": "2026-12-04T17:00:01+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 148046,
+    "delta24": 35863
+   },
+   "series": [
+    [
+     "2026-12-02T10:04+00:00",
+     5978
+    ],
+    [
+     "2026-12-02T15:00+00:00",
+     37107
+    ]
+   ],
+   "in_aggregator": false,
+   "signals": [
+    "yt:uzLa0HN_zyc"
+   ],
+   "mentions": [
+    "youtube"
+   ],
+   "major_release": false,
+   "push_text": "Runway MCP: гайд «реклама з одного фото продукту через Claude» набрав 37 тис. переглядів за 8 год",
+   "price": {
+    "usd": null,
+    "note": "списуються кредити Runway; ціна залежить від обраної моделі",
+    "url": "https://runwayml.com/mcp"
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 0.48,
+    "accel": 0.46,
+    "streak": 0,
+    "sources": [
+     "youtube"
+    ],
+    "relevance": 62,
+    "reason": "×0.5 від порогу (youtube), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/runway-mcp.jpg"
+  },
+  "capcut-chatgpt": {
+   "name": "CapCut у ChatGPT",
+   "vendor": "ByteDance",
+   "cat": "edit",
+   "kind": "фіча",
+   "status": "new",
+   "score": 55,
+   "summary": "Інтеграція CapCut у ChatGPT: з ідеї чи готових кліпів у чаті збирається чернетка або готовий ролик. Анонсували 24 жовтня; за оглядами на YouTube цього тижня вона вже працює, але офіційні тарифи й країни ще не уточнені.",
+   "why_us": "Швидкий спосіб зібрати чорновий монтаж короткого ролика з текстового опису, без ручної роботи в редакторі.",
+   "url": "https://www.techrepublic.com/article/news-chatgpt-capcut-video-editing-integration/",
+   "links": [
+    {
+     "label": "Новина",
+     "url": "https://www.techrepublic.com/article/news-chatgpt-capcut-video-editing-integration/"
+    },
+    {
+     "label": "Огляд на YouTube",
+     "url": "https://www.youtube.com/watch?v=Pv8mdNST8zM"
+    }
+   ],
+   "source": "youtube",
+   "first_seen": "2026-12-02T17:00:04+02:00",
+   "last_seen": "2026-12-12T17:00:00+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 32323,
+    "delta24": 99433
+   },
+   "in_aggregator": false,
+   "signals": [
+    "yt:FHw9-4z4in0"
+   ],
+   "mentions": [
+    "youtube"
+   ],
+   "major_release": false,
+   "push_text": "CapCut у ChatGPT: огляд «ChatGPT тепер робить відео з CapCut» — 257 тис. переглядів",
+   "trend": {
+    "score": 26,
+    "parts": {
+     "velocity": 20,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 1.24,
+    "accel": null,
+    "streak": 1,
+    "sources": [
+     "youtube"
+    ],
+    "relevance": 55,
+    "reason": "×1.2 від порогу (youtube)",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/capcut-chatgpt.jpg",
+   "series": [
+    [
+     "2026-12-12T08:00+00:00",
+     3313
+    ],
+    [
+     "2026-12-12T15:00+00:00",
+     32323
+    ]
+   ]
+  },
+  "seed-audio-1-5": {
+   "name": "Seed Audio 1.5",
+   "vendor": "ByteDance",
+   "cat": "music",
+   "kind": "модель",
+   "status": "new",
+   "score": 72,
+   "summary": "Нова аудіомодель ByteDance Seed (реліз 30 листопада): генерує голос, звукові ефекти, ембієнт і музику з тексту, аудіо- та відеореференсів, віддає їх окремими доріжками, до 6 хвилин за раз, з керуванням за таймкодами. Окремо вміє дублювати й перекладати відео більш ніж 30 мовами.",
+   "why_us": "Можна одним інструментом озвучити драму: репліки, шуми й фон окремими доріжками під монтаж, плюс швидкий дубляж креативу на інші мови.",
+   "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+   "links": [
+    {
+     "label": "Анонс ByteDance Seed",
+     "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+    },
+    {
+     "label": "API на fal.ai",
+     "url": "https://fal.ai/seed-audio-1.5"
+    },
+    {
+     "label": "Огляд на YouTube",
+     "url": "https://www.youtube.com/watch?v=Q0eTGIT3QDo"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-03T17:00:12+02:00",
+   "last_seen": "2026-12-04T17:00:01+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 65231,
+    "delta24": 5608
+   },
+   "in_aggregator": false,
+   "signals": [
+    "yt:Q0eTGIT3QDo"
+   ],
+   "mentions": [
+    "youtube"
+   ],
+   "major_release": false,
+   "push_text": "Seed Audio 1.5 від ByteDance: голос, шуми й музика окремими доріжками + дубляж відео 30+ мовами",
+   "price": {
+    "usd": 0.15,
+    "unit": "min",
+    "note": "API fal.ai, text-to-audio; дубляж відео $0.60/хв, переклад відео $0.90/хв",
+    "url": "https://fal.ai/seed-audio-1.5"
+   },
+   "trend": {
+    "score": 2,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 7
+    },
+    "v": 0.08,
+    "accel": 0.24,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 72,
+    "reason": "×0.1 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "слабкий тренд"
+   },
+   "image": "img/seed-audio-1-5.jpg"
+  },
+  "elevenlabs-flows": {
+   "name": "ElevenLabs Flows",
+   "vendor": "ElevenLabs",
+   "cat": "edit",
+   "kind": "сервіс",
+   "status": "new",
+   "score": 58,
+   "summary": "Вузловий канвас в ElevenCreative: в одному ланцюжку поєднує понад 50 моделей зображень і відео з голосом, музикою та звуковими ефектами ElevenLabs. Будь-який крок можна перегенерувати окремо, а готові ланцюжки доступні через API.",
+   "why_us": "Можна зібрати шаблон «кадр → відео → озвучка → музика» для серійних відеокреативів і перезапускати лише крок, що не вдався.",
+   "url": "https://elevenlabs.io/flows",
+   "links": [
+    {
+     "label": "Анонс",
+     "url": "https://elevenlabs.io/blog/introducing-flows-in-elevencreative"
+    },
+    {
+     "label": "Документація",
+     "url": "https://elevenlabs.io/docs/eleven-creative/products/flows"
+    },
+    {
+     "label": "API шаблонів",
+     "url": "https://elevenlabs.io/blog/introducing-the-image-video-and-templates-apis"
+    }
+   ],
+   "source": "youtube",
+   "first_seen": "2026-12-04T17:00:01+02:00",
+   "last_seen": "2026-12-07T10:00:05+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 29619
+   },
+   "signals": [
+    "yt:46382oJ6OP8"
+   ],
+   "mentions": [
+    "youtube"
+   ],
+   "major_release": false,
+   "push_text": "ElevenLabs Flows: зображення, відео, голос і музика в одному канвасі; гайди швидко набирають перегляди",
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 0.0,
+    "accel": 0.01,
+    "streak": 0,
+    "sources": [
+     "youtube"
+    ],
+    "relevance": 58,
+    "reason": "×0.0 від порогу (youtube), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/elevenlabs-flows.jpg"
+  },
+  "mimvox": {
+   "name": "Mimvox",
+   "vendor": "tarpetos (GitHub)",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 55,
+   "summary": "Безкоштовний десктопний застосунок для Windows, macOS і Linux: клонує ваш голос із записів або короткого читання і озвучує текст ним англійською, українською та ще ~60 мовами, вміє дублювати відео. Усе працює локально; автор попереджає, що це рання версія.",
+   "why_us": "Можна спробувати як безкоштовну локальну озвучку й дубляж відеокреативів на інші мови одним голосом, але якість ще треба порівняти з ElevenLabs.",
+   "url": "https://github.com/tarpetos/mimvox",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/tarpetos/mimvox"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-12-05T10:00:01+02:00",
+   "last_seen": "2026-12-11T10:00:00+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 1958,
+    "delta24": 82
+   },
+   "signals": [
+    "gh:tarpetos/mimvox"
+   ],
+   "mentions": [
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "Mimvox: безкоштовний локальний клон голосу на 60+ мов перевалив за 1000 зірок GitHub",
+   "price": {
+    "usd": null,
+    "note": "відкритий код, локально безкоштовно",
+    "url": "https://github.com/tarpetos/mimvox"
+   },
+   "in_aggregator": false,
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 0.27,
+    "accel": 0.52,
+    "streak": 0,
+    "sources": [
+     "github"
+    ],
+    "relevance": 55,
+    "reason": "×0.3 від порогу (github), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/mimvox.jpg",
+   "series": [
+    [
+     "2026-12-04T15:00+00:00",
+     187
+    ],
+    [
+     "2026-12-05T08:00+00:00",
+     418
+    ],
+    [
+     "2026-12-05T15:00+00:00",
+     589
+    ],
+    [
+     "2026-12-06T08:00+00:00",
+     868
+    ],
+    [
+     "2026-12-06T15:00+00:00",
+     1001
+    ],
+    [
+     "2026-12-07T08:00+00:00",
+     1220
+    ]
+   ]
+  },
+  "libra-tts": {
+   "name": "Libra TTS",
+   "vendor": "Ekam",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 35,
+   "summary": "Відкрита багатомовна TTS-модель на 0,3B параметрів: 16 мов (зокрема англійська, іспанська, португальська, російська), 8 готових голосів, працює швидше за реальний час на звичайному Mac чи ПК. Зроблена на основі Qwen3-TTS.",
+   "why_us": "Легка безкоштовна озвучка для чорнових версій драм і слайдшоу іспанською та португальською, без клонування голосу.",
+   "url": "https://huggingface.co/Ekam/Libra-TTS",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/Ekam/Libra-TTS"
+    },
+    {
+     "label": "Демо",
+     "url": "https://huggingface.co/spaces/Ekam/Libra-TTS"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-12-05T10:00:01+02:00",
+   "last_seen": "2026-12-05T17:00:01+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 259
+   },
+   "signals": [
+    "hf:Ekam/Libra-TTS"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "major_release": false,
+   "push_text": "Libra TTS: відкрита озвучка 16 мовами, 0,3B параметрів, працює на звичайному ноутбуці",
+   "price": {
+    "usd": null,
+    "note": "відкриті ваги, локально безкоштовно (працює на звичайному Mac/ПК)",
+    "url": "https://huggingface.co/Ekam/Libra-TTS"
+   },
+   "in_aggregator": false,
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0.13,
+    "accel": 0.31,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 35,
+    "reason": "×0.1 від порогу (huggingface), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/libra-tts.jpg"
+  },
+  "duplex-v0": {
+   "name": "RightNow Duplex v0",
+   "vendor": "RightNowAI",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 20,
+   "summary": "Відкрита модель для живих голосових розмов (full-duplex): слухає й відповідає одночасно, сама вирішує, коли співрозмовник закінчив фразу. Призначена для голосових агентів і дзвінків, працює на власних GPU.",
+   "why_us": "Для озвучки відеокреативів напряму не підходить: це модель для розмовних ботів, а не для дикторського TTS.",
+   "url": "https://huggingface.co/RightNowAI/duplex-v0",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/RightNowAI/duplex-v0"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-12-05T17:00:01+02:00",
+   "last_seen": "2026-12-05T17:00:01+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 389,
+    "delta24": 225
+   },
+   "series": [
+    [
+     "2026-11-30T15:00+00:00",
+     27
+    ],
+    [
+     "2026-12-01T08:00+00:00",
+     89
+    ],
+    [
+     "2026-12-01T15:00+00:00",
+     101
+    ],
+    [
+     "2026-12-02T10:04+00:00",
+     136
+    ],
+    [
+     "2026-12-02T15:00+00:00",
+     93
+    ],
+    [
+     "2026-12-03T16:35+00:00",
+     125
+    ],
+    [
+     "2026-12-04T15:00+00:00",
+     164
+    ],
+    [
+     "2026-12-05T08:00+00:00",
+     258
+    ],
+    [
+     "2026-12-05T15:00+00:00",
+     389
+    ]
+   ],
+   "in_aggregator": false,
+   "signals": [
+    "hf:RightNowAI/duplex-v0"
+   ],
+   "mentions": [
+    "huggingface",
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "Duplex v0: відкрита модель для живих голосових розмов, +225 лайків HF за добу",
+   "price": {
+    "usd": null,
+    "note": "оплата лише за хвилини розмови (0,30 $/хв за хостинг), ціни за 1000 символів немає; ваги відкриті",
+    "url": "https://huggingface.co/RightNowAI/duplex-v0"
+   },
+   "trend": {
+    "score": 82,
+    "parts": {
+     "velocity": 40,
+     "accel": 15,
+     "persist": 15,
+     "confirm": 10,
+     "relevance": 2
+    },
+    "v": 5.61,
+    "accel": 7.96,
+    "streak": 2,
+    "sources": [
+     "huggingface",
+     "web"
+    ],
+    "relevance": 20,
+    "reason": "×5.6 від порогу (huggingface), прискорюється, 2 заміри поспіль, 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/duplex-v0.jpg"
+  },
+  "fish-audio-s3-pro": {
+   "name": "Fish Audio S3 Pro",
+   "vendor": "Fish Audio",
+   "cat": "voice",
+   "kind": "модель",
+   "status": "new",
+   "score": 62,
+   "summary": "Нова флагманська TTS-модель Fish Audio (вийшла 2 грудня): 68 мов, перший звук приблизно за 0,1 с і перше місце в бенчмарку вимови Artificial Analysis (95,8%). Доступна на сайті, у застосунку та через API як s3-pro.",
+   "why_us": "Ще одна дешева альтернатива ElevenLabs для озвучки: варто прогнати наші скрипти PT/ES/EN і порівняти природність та вимову імен.",
+   "url": "https://fish.audio/s3-pro/",
+   "links": [
+    {
+     "label": "Анонс",
+     "url": "https://fish.audio/blog/fish-audio-s3-pro/"
+    },
+    {
+     "label": "Огляд",
+     "url": "https://alphasignal.ai/news/fish-audio-s-s3-pro-tops-pronunciation-charts-beating-elevenlabs-at-95-8"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-06T10:00:01+02:00",
+   "last_seen": "2026-12-08T10:00:02+02:00",
+   "in_aggregator": false,
+   "mentions": [
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "Fish Audio S3 Pro: нова TTS на 68 мов, №1 за вимовою в Artificial Analysis, дешевша за ElevenLabs",
+   "price": {
+    "usd": 0.015,
+    "unit": "1k_chars",
+    "note": "офіційний API, $15 за 1 млн байтів UTF-8; кирилиця займає 2 байти на символ, тож для неї ≈ вдвічі дорожче",
+    "url": "https://fish.audio/blog/fish-audio-s3-pro/"
+   },
+   "speed": {
+    "text": "медіана ≈102 мс до першого звуку (≈80 мс у режимі low latency), дані вендора",
+    "url": "https://fish.audio/blog/fish-audio-s3-pro/"
+   },
+   "trend": {
+    "score": 6,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web"
+    ],
+    "relevance": 62,
+    "reason": "немає даних про ріст",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/fish-audio-s3-pro.jpg"
+  },
+  "seedance-space": {
+   "name": "Seedance Space",
+   "vendor": "ByteDance",
+   "cat": "video",
+   "kind": "модель",
+   "status": "new",
+   "score": 30,
+   "summary": "VR-модель ByteDance на базі Seedance 2.5: генерує 180-градусне стерео-відео 8K на кожне око. Анонсована 2 грудня разом із гарнітурою PICO Space Pro, публічного API поки немає.",
+   "why_us": "Для вертикальної реклами зараз не придатна; стежимо, бо це та сама лінійка, що й наш основний відеогенератор.",
+   "url": "https://wavespeed.ai/blog/ai-news/seedance-space-immersive-video-what-we-know",
+   "links": [
+    {
+     "label": "Огляд",
+     "url": "https://www.mindstudio.ai/blog/seedance-space-vr-video-model"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=sFlaQb9MKao"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-06T10:00:01+02:00",
+   "last_seen": "2026-12-06T17:00:02+02:00",
+   "in_aggregator": false,
+   "signals": [
+    "yt:sFlaQb9MKao"
+   ],
+   "mentions": [
+    "youtube",
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "Seedance Space: ByteDance генерує VR-відео 180° у 8K, поки лише для гарнітури PICO",
+   "price": {
+    "usd": null,
+    "unit": "sec_720p",
+    "note": "ціну ще не оголошено"
+   },
+   "specs": {
+    "max_res": "8K на око (180° стерео)"
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 3
+    },
+    "v": 0.05,
+    "accel": 0.31,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 30,
+    "reason": "×0.1 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/seedance-space.jpg"
+  },
+  "gradium-tts-2026-12": {
+   "name": "Gradium TTS (грудень 2026)",
+   "vendor": "Gradium",
+   "cat": "voice",
+   "kind": "модель",
+   "status": "new",
+   "score": 45,
+   "summary": "Gradium зробила новою моделлю за замовчуванням свою найвиразнішу TTS: за власними сліпими тестами компанії вона природніша за попередню (1051 проти 1011 Elo), а перший звук приходить швидше ніж за 50 мс. Голоси й клони переносяться без змін.",
+   "why_us": "Ще одна альтернатива ElevenLabs для емоційної озвучки драм; варто прослухати на наших скриптах, але цифри якості поки лише від самого вендора.",
+   "url": "https://gradium.ai/blog/new-tts-model-dec-2026",
+   "links": [
+    {
+     "label": "Анонс",
+     "url": "https://gradium.ai/blog/new-tts-model-dec-2026"
+    },
+    {
+     "label": "Release notes",
+     "url": "https://docs.gradium.ai/guides/release-notes"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-06T17:00:02+02:00",
+   "last_seen": "2026-12-08T10:00:02+02:00",
+   "mentions": [
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "Gradium оновила TTS: виразніший голос і перший звук швидше 50 мс",
+   "price": {
+    "usd": null,
+    "unit": "1k_chars",
+    "note": "ціну в знайдених джерелах не вказано"
+   },
+   "trend": {
+    "score": 4,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web"
+    ],
+    "relevance": 45,
+    "reason": "немає даних про ріст",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/gradium-tts-2026-12.jpg"
+  },
+  "peakcut": {
+   "name": "PeakCut",
+   "vendor": "haziqahmedqasmi",
+   "cat": "edit",
+   "kind": "open-source",
+   "status": "new",
+   "score": 35,
+   "summary": "Відкритий застосунок, що сам знаходить найкращі моменти в довгому відео чи стрімі, ріже їх у 9:16, додає пословні субтитри й хук і може одразу публікувати. Працює на вашому ключі AI-провайдера, є режим для прямих ефірів.",
+   "why_us": "Може швидко нарізати вертикальні фрагменти з довгих вуличних інтерв'ю для тестових варіацій.",
+   "url": "https://github.com/haziqahmedqasmi/PeakCut",
+   "links": [
+    {
+     "label": "Огляд",
+     "url": "https://www.scriptbyai.com/peakcut-ai-video-clipper/"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-12-06T17:00:02+02:00",
+   "last_seen": "2026-12-06T17:00:02+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 2231
+   },
+   "signals": [
+    "gh:haziqahmedqasmi/PeakCut"
+   ],
+   "mentions": [
+    "github",
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "PeakCut: відкритий нарізчик довгих відео в субтитровані 9:16-кліпи, 2,2 тис. зірок GitHub",
+   "trend": {
+    "score": 29,
+    "parts": {
+     "velocity": 0,
+     "accel": 15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 4
+    },
+    "v": 0.14,
+    "accel": 2.78,
+    "streak": 0,
+    "sources": [
+     "github",
+     "web"
+    ],
+    "relevance": 35,
+    "reason": "×0.1 від порогу (github), прискорюється, 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/peakcut.jpg"
+  },
+  "lumreels": {
+   "name": "lumreels",
+   "vendor": "lumtekvn",
+   "cat": "video",
+   "kind": "open-source",
+   "status": "new",
+   "score": 45,
+   "summary": "Відкритий інструмент «текст → вертикальне відео»: AI пише кожну сцену кодом (HTML/SVG/WebGL) у 100+ стилях і рендерить MP4 9:16 з музикою та озвучкою (англійська, в'єтнамська). Має MCP, CLI і REST для агентів.",
+   "why_us": "Близько до наших текстових слайдшоу: можна підглянути стилі й анімацію тексту або автоматизувати чернетки.",
+   "url": "https://github.com/lumtekvn/lumreels",
+   "links": [],
+   "source": "github",
+   "first_seen": "2026-12-06T17:00:02+02:00",
+   "last_seen": "2026-12-06T17:00:02+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 567
+   },
+   "signals": [
+    "gh:lumtekvn/lumreels"
+   ],
+   "mentions": [
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "lumreels: відкритий генератор текстових вертикальних відео 9:16 у 100+ стилях",
+   "price": {
+    "usd": null,
+    "unit": "sec_720p",
+    "note": "відкритий код, локально безкоштовно (рендер у браузері, без GPU-моделі відео)"
+   },
+   "trend": {
+    "score": 12,
+    "parts": {
+     "velocity": 0,
+     "accel": 8,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0.1,
+    "accel": 1.27,
+    "streak": 0,
+    "sources": [
+     "github"
+    ],
+    "relevance": 45,
+    "reason": "×0.1 від порогу (github), тримає темп",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/lumreels.jpg"
+  },
+  "video-watermark-remover": {
+   "name": "video-watermark-remover",
+   "vendor": "xuliang2024 (GitHub)",
+   "cat": "edit",
+   "kind": "open-source",
+   "status": "new",
+   "score": 50,
+   "summary": "Відкритий інструмент, що за допомогою AI прибирає з відео водяні знаки, вшиті субтитри та зайві об'єкти, зокрема пакетно. Автор орієнтує його на короткі драми для зарубіжних ринків.",
+   "why_us": "Може стати в пригоді, щоб чистити референсні кадри й чернетки драм від вшитих субтитрів і логотипів перед монтажем. Права на сам вихідний контент інструмент не дає.",
+   "url": "https://github.com/xuliang2024/video-watermark-remover",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/xuliang2024/video-watermark-remover"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-12-07T10:00:05+02:00",
+   "last_seen": "2026-12-08T10:00:02+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 800,
+    "delta24": 123
+   },
+   "signals": [
+    "gh:xuliang2024/video-watermark-remover"
+   ],
+   "mentions": [
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "Відкритий AI-інструмент прибирає з відео водяні знаки й вшиті субтитри: +86 зірок GitHub за добу",
+   "trend": {
+    "score": 30,
+    "parts": {
+     "velocity": 10,
+     "accel": 15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 5
+    },
+    "v": 0.76,
+    "accel": 6.41,
+    "streak": 0,
+    "sources": [
+     "github"
+    ],
+    "relevance": 50,
+    "reason": "×0.8 від порогу (github), прискорюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/video-watermark-remover.jpg"
+  },
+  "make-the-film": {
+   "name": "make-the-film",
+   "vendor": "JamesDimachkie (GitHub)",
+   "cat": "video",
+   "kind": "open-source",
+   "status": "new",
+   "score": 35,
+   "summary": "Відкритий скіл для кодових агентів: агент сам збирає короткий фільм чи моушн-ролик, де картинка синхронізована зі звуком.",
+   "why_us": "Варто глянути як шаблон для автоматичного складання коротких роликів агентом; самостійної моделі генерації тут немає.",
+   "url": "https://github.com/JamesDimachkie/make-the-film",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/JamesDimachkie/make-the-film"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-12-07T10:00:05+02:00",
+   "last_seen": "2026-12-08T10:00:02+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 698,
+    "delta24": 25
+   },
+   "signals": [
+    "gh:JamesDimachkie/make-the-film"
+   ],
+   "mentions": [
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "make-the-film: відкритий скіл, з яким агент сам монтує короткий фільм під звук",
+   "price": {
+    "usd": null,
+    "note": "відкритий код, безкоштовно; оплачуються лише моделі, які викликає агент",
+    "url": "https://github.com/JamesDimachkie/make-the-film"
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -5,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0.14,
+    "accel": 0.86,
+    "streak": 0,
+    "sources": [
+     "github"
+    ],
+    "relevance": 35,
+    "reason": "×0.1 від порогу (github), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/make-the-film.jpg"
+  },
+  "voicestudio-local": {
+   "name": "VoiceStudio Local",
+   "vendor": "спільнота (GitHub)",
+   "cat": "voice",
+   "kind": "open-source",
+   "status": "new",
+   "score": 45,
+   "summary": "Повністю локальна безкоштовна альтернатива ElevenLabs з відкритим кодом: озвучка й клонування голосу на власному комп'ютері. Це форк від спільноти; огляд на YouTube набирає понад 23 тис. переглядів на добу.",
+   "why_us": "Можна безкоштовно чернетково озвучувати драми та тестувати клони голосу, але якість треба порівняти з ElevenLabs на наших скриптах.",
+   "url": "https://github.com/Boltdiaqueduct/VoiceStudio-Local",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Boltdiaqueduct/VoiceStudio-Local"
+    },
+    {
+     "label": "Огляд YouTube",
+     "url": "https://www.youtube.com/watch?v=et7RF_11qC0"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-12-07T10:00:05+02:00",
+   "last_seen": "2026-12-08T10:00:02+02:00",
+   "metric": {
+    "label": "перегляди YouTube",
+    "value": 82376,
+    "delta24": 12443
+   },
+   "signals": [
+    "gh:Boltdiaqueduct/VoiceStudio-Local",
+    "yt:et7RF_11qC0"
+   ],
+   "mentions": [
+    "youtube",
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "VoiceStudio: локальна безкоштовна альтернатива ElevenLabs, огляд набирає 23 тис. переглядів за добу",
+   "price": {
+    "usd": null,
+    "note": "відкритий код, локально безкоштовно",
+    "url": "https://github.com/Boltdiaqueduct/VoiceStudio-Local"
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 4
+    },
+    "v": 0.12,
+    "accel": 0.56,
+    "streak": 0,
+    "sources": [
+     "github",
+     "youtube"
+    ],
+    "relevance": 45,
+    "reason": "×0.1 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/voicestudio-local.jpg"
+  },
+  "happywan-1-0": {
+   "name": "HappyWan 1.0",
+   "vendor": "Alibaba",
+   "cat": "video",
+   "kind": "модель",
+   "status": "update",
+   "score": 72,
+   "summary": "Відеомодель від Alibaba: до 45 секунд за один прохід зі звуком і діалогами, режими References, Frames, Edit, Extend. Тепер є офіційно в Alibaba Cloud Model Studio і на великих API-хостах, а версія HappyWan Prime з'явилася в нашому генераційному бекенді.",
+   "why_us": "Довгі кліпи зі звуком дешевше за Seedance 2.5 — варто тестувати на драмах і рекламі вже зараз через наш бекенд.",
+   "url": "https://wavespeed.ai/blog/ai-news/happywan-alibaba-video-model-what-we-know/",
+   "links": [
+    {
+     "label": "Alibaba Cloud",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/happywan-prime"
+    },
+    {
+     "label": "Порівняння Tao Prompts",
+     "url": "https://www.youtube.com/watch?v=KXhF8cRbMhw"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-07T17:00:02+02:00",
+   "last_seen": "2026-12-12T17:00:00+02:00",
+   "metric": {
+    "label": "перегляди YouTube (5 відео)",
+    "value": 263371
+   },
+   "in_aggregator": true,
+   "signals": [
+    "yt:RRUSW7IOwfE",
+    "yt:u5Yb-ekL3hw",
+    "yt:ipL474G8HrY",
+    "yt:hDcMWE0FtTU",
+    "yt:KXhF8cRbMhw",
+    "yt:ND35ROg6aV4",
+    "yt:O1_gc-VUoDQ"
+   ],
+   "mentions": [
+    "youtube",
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "HappyWan від Alibaba: за ніч 5 оглядів на YouTube, дубль до 45 с і нижча за Seedance 2.5 ціна",
+   "price": {
+    "usd": 0.14,
+    "unit": "sec_720p",
+    "note": "HappyWan Prime у нашому бекенді (Wavespeed), зі звуком; 480p — $0.07/с, 1080p — $0.28/с",
+    "url": "https://www.alibabacloud.com/help/en/model-studio/happywan-prime"
+   },
+   "trend": {
+    "score": 17,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 7
+    },
+    "v": 0.48,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 72,
+    "reason": "×0.5 від порогу (youtube), 2 джерела",
+    "push": false,
+    "gate": "слабкий тренд"
+   },
+   "image": "img/happywan-1-0.jpg",
+   "specs": {
+    "max_sec": 45,
+    "audio": true
+   }
+  },
+  "weiyu-vibevideo-skills": {
+   "name": "weiyu-vibevideo-skills",
+   "vendor": "open-source",
+   "cat": "edit",
+   "kind": "open-source",
+   "status": "new",
+   "score": 42,
+   "summary": "Набір скілів для Claude Code і Codex для монтажу коротких відео: великий текст позаду людини в кадрі та графіка «круглі вікна» для схем стосунків між героями. Автор каже, що з цими прийомами набрав 60 тис. підписників за місяць.",
+   "why_us": "Готові прийоми оформлення для вертикальних роликів, які агент накладає сам. Ліцензія забороняє комерційне використання, тож беремо лише як ідею.",
+   "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
+    }
+   ],
+   "source": "github",
+   "first_seen": "2026-12-08T10:00:02+02:00",
+   "last_seen": "2026-12-08T10:00:02+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 357,
+    "delta24": 130
+   },
+   "in_aggregator": false,
+   "signals": [
+    "gh:sakuraoxo-clio/weiyu-vibevideo-skills"
+   ],
+   "mentions": [
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "Відкриті скіли для AI-монтажу шортів: текст позаду героя і схеми стосунків, +130 зірок за добу",
+   "trend": {
+    "score": 12,
+    "parts": {
+     "velocity": 0,
+     "accel": 8,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 4
+    },
+    "v": 0.37,
+    "accel": 1.09,
+    "streak": 0,
+    "sources": [
+     "github"
+    ],
+    "relevance": 42,
+    "reason": "×0.4 від порогу (github), тримає темп",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/weiyu-vibevideo-skills.jpg"
+  },
+  "vidu-s3": {
+   "name": "Vidu S3",
+   "vendor": "ShengShu",
+   "cat": "lipsync",
+   "kind": "open-source",
+   "status": "new",
+   "score": 68,
+   "summary": "ShengShu виклала відкриті ваги Vidu S3: дві моделі реального часу — Avatar (живий персонаж із lip-sync і рухами тіла за аудіо чи голосовими командами) та Editing (заміна одягу, предметів і фону у відео за текстом і 1–2 референсами зі збереженням руху). Обидві працюють і офлайн, до 1080p.",
+   "why_us": "Можна локально робити говорящих героїв під готову озвучку та переодягати героя чи міняти реквізит у вже знятому кліпі без перегенерації, але для Pro-версії потрібно кілька GPU.",
+   "url": "https://huggingface.co/GensPI/Vidu-S3",
+   "links": [
+    {
+     "label": "Технічний звіт (arXiv)",
+     "url": "https://arxiv.org/abs/2612.05429"
+    },
+    {
+     "label": "Код (GitHub)",
+     "url": "https://github.com/shengshu-ai/Vidu-S3"
+    },
+    {
+     "label": "Avatar на сайті Vidu",
+     "url": "https://www.vidu.com/vidu-stream/avatar"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-12-08T17:00:03+02:00",
+   "last_seen": "2026-12-12T10:00:00+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 597,
+    "delta24": 54
+   },
+   "series": [
+    [
+     "2026-12-10T15:00+00:00",
+     496
+    ],
+    [
+     "2026-12-11T15:00+00:00",
+     559
+    ]
+   ],
+   "in_aggregator": false,
+   "signals": [
+    "hf:GensPI/Vidu-S3"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "major_release": false,
+   "push_text": "Vidu S3: відкриті ваги аватара з lip-sync і редагування відео в реальному часі, +200 лайків HF за добу",
+   "price": {
+    "usd": null,
+    "note": "відкриті ваги, локально безкоштовно (Pro — MoE 133B, потрібно кілька GPU; Mini — 19B)",
+    "url": "https://huggingface.co/GensPI/Vidu-S3"
+   },
+   "specs": {
+    "max_res": "1080p",
+    "refs": 2
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 7
+    },
+    "v": 0.26,
+    "accel": 0.21,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 68,
+    "reason": "×0.3 від порогу (huggingface), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/vidu-s3.jpg"
+  },
+  "nano-banana-3": {
+   "name": "Nano Banana 3",
+   "vendor": "Google DeepMind",
+   "cat": "image",
+   "kind": "модель",
+   "status": "new",
+   "score": 88,
+   "summary": "Нова версія генератора й редактора зображень від Google (8 грудня): розкладає готове зображення на окремі шари з дорисовуванням прихованого, робить прозорий фон, точно міняє кольори за hex і шрифти, редагує один об'єкт, не чіпаючи решту. Нативно 1K/2K з апскейлом до 4K і 8K, кадри до 8:1; доступна в Gemini, Flow, Gemini API, а тепер і в нашому генераційному бекенді.",
+   "why_us": "Уже можна пробувати в нашому бекенді: шари й точкові правки дозволяють міняти фон, предмети й текст у кадрах драм і слайдшоу без перегенерації всього зображення.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "links": [
+    {
+     "label": "Анонс Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "label": "Android Authority",
+     "url": "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/"
+    },
+    {
+     "label": "Відео DeepMind",
+     "url": "https://www.youtube.com/watch?v=Np09kWcQXzU"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-09T10:00:01+02:00",
+   "last_seen": "2026-12-12T17:00:00+02:00",
+   "metric": {
+    "label": "перегляди YouTube (10 відео)",
+    "value": 1467329,
+    "delta24": 154083
+   },
+   "series": [
+    [
+     "2026-12-10T15:00+00:00",
+     272113
+    ],
+    [
+     "2026-12-11T08:00+00:00",
+     287166
+    ],
+    [
+     "2026-12-11T15:00+00:00",
+     291350
+    ]
+   ],
+   "in_aggregator": true,
+   "signals": [
+    "yt:FGd_XePbvM8",
+    "yt:CuHqBJzaA74",
+    "yt:RUnmuAvYsqM",
+    "yt:DJL4sFZQNUg",
+    "yt:Np09kWcQXzU",
+    "yt:ash4fgzWrQw",
+    "yt:Xg5lSJOPdKc",
+    "yt:6PsQb-ENdvU",
+    "yt:Lu8XtPFV2gw",
+    "yt:b0MeGx2R_NY"
+   ],
+   "mentions": [
+    "youtube",
+    "web"
+   ],
+   "major_release": true,
+   "push_text": "Nano Banana 3: огляд Higgsfield набрав +125 тис. переглядів за добу, виходять туторіали й порівняння",
+   "price": {
+    "usd": 0.037,
+    "unit": "image",
+    "note": "у нашому бекенді, оплата за токени: ≈$0.037 за 1K, $0.054 за 2K, $0.117 за 4K, $0.344 за 8K",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   },
+   "specs": {
+    "max_res": "2K (апскейл до 8K)"
+   },
+   "trend": {
+    "score": 14,
+    "parts": {
+     "velocity": 10,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 9
+    },
+    "v": 0.76,
+    "accel": 0.51,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 88,
+    "reason": "×0.8 від порогу (youtube), сповільнюється, 2 джерела",
+    "push": false,
+    "gate": "слабкий тренд"
+   },
+   "trend_pushed": {
+    "t": "2026-12-09T10:09:52+02:00",
+    "v": 0,
+    "score": 29
+   },
+   "image": "img/nano-banana-3.jpg"
+  },
+  "magenta-realtime-3": {
+   "name": "Magenta RealTime 3",
+   "vendor": "Google DeepMind",
+   "cat": "music",
+   "kind": "open-source",
+   "status": "new",
+   "score": 30,
+   "summary": "Третя версія відкритої музичної моделі Google для генерації в реальному часі: тепер 2.3B-параметрична модель слухає живий аудіовхід і на льоту дограє синхронний акомпанемент у стерео 48 кГц, стиль задається текстом або аудіо. Ваги під CC-BY 4.0, працює на пристрої.",
+   "why_us": "Для готових музичних підкладок під ролики користі мало — це інструмент для живої гри; варто лише стежити за розвитком.",
+   "url": "https://huggingface.co/google/magenta-realtime-3",
+   "links": [
+    {
+     "label": "Блог Magenta",
+     "url": "https://magenta.withgoogle.com/magenta-realtime-3"
+    },
+    {
+     "label": "Код (GitHub)",
+     "url": "https://github.com/magenta/magenta-realtime"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-12-09T17:00:01+02:00",
+   "last_seen": "2026-12-12T17:00:00+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 391,
+    "delta24": 59
+   },
+   "series": [
+    [
+     "2026-12-09T08:00+00:00",
+     62
+    ],
+    [
+     "2026-12-09T15:00+00:00",
+     87
+    ],
+    [
+     "2026-12-10T09:14+00:00",
+     242
+    ],
+    [
+     "2026-12-10T15:00+00:00",
+     253
+    ],
+    [
+     "2026-12-11T08:00+00:00",
+     323
+    ],
+    [
+     "2026-12-11T15:00+00:00",
+     332
+    ],
+    [
+     "2026-12-12T08:00+00:00",
+     384
+    ],
+    [
+     "2026-12-12T15:00+00:00",
+     391
+    ]
+   ],
+   "in_aggregator": false,
+   "signals": [
+    "hf:google/magenta-realtime-3"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "major_release": false,
+   "push_text": "Google відкрила Magenta RealTime 3: музичний акомпанемент у реальному часі за живим звуком",
+   "price": {
+    "usd": null,
+    "unit": "min",
+    "note": "відкриті ваги (CC-BY 4.0), локально безкоштовно, працює на пристрої",
+    "url": "https://huggingface.co/google/magenta-realtime-3"
+   },
+   "trend": {
+    "score": 0,
+    "parts": {
+     "velocity": 0,
+     "accel": -15,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 3
+    },
+    "v": 0.3,
+    "accel": 0.25,
+    "streak": 0,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 30,
+    "reason": "×0.3 від порогу (huggingface), сповільнюється",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/magenta-realtime-3.jpg"
+  },
+  "ideogram-4-6": {
+   "name": "Ideogram 4.6",
+   "vendor": "Ideogram",
+   "cat": "image",
+   "kind": "open-source",
+   "status": "new",
+   "score": 58,
+   "summary": "Ideogram виклала на Hugging Face відкриті dev-ваги версії 4.6 (і окрему збірку для ComfyUI); хмарна 4.6 вийшла 19 листопада. Модель сильна в тексті на зображенні та дизайн-макетах; ліцензію відкритих ваг офіційно ще не уточнено.",
+   "why_us": "Може стати локальним варіантом для кадрів із читабельним текстом у слайдшоу й обкладинках, але спершу треба перевірити ліцензію на комерційне використання.",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+   "links": [
+    {
+     "label": "Ваги для ComfyUI",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+    },
+    {
+     "label": "Огляд 4.6",
+     "url": "https://www.i-scoop.eu/ideogram-4-6/"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-12-10T10:02:04+02:00",
+   "last_seen": "2026-12-12T10:00:00+02:00",
+   "metric": {
+    "label": "лайки HF",
+    "value": 854,
+    "delta24": 147
+   },
+   "signals": [
+    "hf:ideogram-ai/Ideogram-4.6-dev",
+    "hf:ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "hf:Abiray/Ideogram-4.6-dev-GGUF"
+   ],
+   "mentions": [
+    "huggingface"
+   ],
+   "major_release": false,
+   "in_aggregator": false,
+   "push_text": "Ideogram 4.6 dev: відкриті ваги для тексту на зображеннях, +432 лайки HF за добу",
+   "price": {
+    "usd": null,
+    "note": "відкриті dev-ваги, локально безкоштовно; ціну хмарної 4.6 не перевірено",
+    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+   },
+   "trend": {
+    "score": 26,
+    "parts": {
+     "velocity": 20,
+     "accel": -15,
+     "persist": 15,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 1.46,
+    "accel": 0.55,
+    "streak": 4,
+    "sources": [
+     "huggingface"
+    ],
+    "relevance": 58,
+    "reason": "×1.5 від порогу (huggingface), сповільнюється, 4 заміри поспіль",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/ideogram-4-6.jpg",
+   "series": [
+    [
+     "2026-12-10T15:00+00:00",
+     517
+    ],
+    [
+     "2026-12-11T08:00+00:00",
+     702
+    ],
+    [
+     "2026-12-11T15:00+00:00",
+     750
+    ]
+   ]
+  },
+  "flux-3-1-video": {
+   "name": "FLUX 3.1 Video",
+   "vendor": "Black Forest Labs",
+   "cat": "video",
+   "kind": "модель",
+   "status": "new",
+   "score": 70,
+   "summary": "Нова версія відеомоделі Black Forest Labs (9 грудня): кліпи 5–20 секунд із синхронним звуком, генерація з кількох вхідних картинок, відео й аудіо одночасно, вихід до 4K. До 23 грудня діє знижка 50% на API.",
+   "why_us": "Ще одна модель зі звуком і референсами для драм — варто порівняти з Seedance 2.5 і HappyWan на тих самих сценах, поки діє знижка.",
+   "url": "https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/",
+   "links": [
+    {
+     "label": "Новина",
+     "url": "https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/"
+    },
+    {
+     "label": "Ціни",
+     "url": "https://www.llmreference.com/model/flux-3-1-video/fal-api"
+    },
+    {
+     "label": "3.1 vs 3",
+     "url": "https://www.orcarouter.ai/blog/flux-3-1-video-vs-flux-3-video"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-11T10:00:00+02:00",
+   "last_seen": "2026-12-12T10:00:00+02:00",
+   "in_aggregator": false,
+   "mentions": [
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "FLUX 3.1 Video: відео до 20 с зі звуком і кількома референсами, до 23.12 знижка 50% на API",
+   "price": {
+    "usd": 0.12,
+    "unit": "sec_720p",
+    "note": "API fal.ai, 720p зі звуком; до 23.12 знижка 50%",
+    "url": "https://www.llmreference.com/model/flux-3-1-video/fal-api"
+   },
+   "specs": {
+    "max_sec": 20,
+    "max_res": "4K",
+    "audio": true,
+    "refs": 8
+   },
+   "trend": {
+    "score": 7,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 7
+    },
+    "v": 0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web"
+    ],
+    "relevance": 70,
+    "reason": "немає даних про ріст",
+    "push": false,
+    "gate": "слабкий тренд"
+   },
+   "image": "img/flux-3-1-video.jpg"
+  },
+  "midjourney-v9": {
+   "name": "Midjourney V9",
+   "vendor": "Midjourney",
+   "cat": "image",
+   "kind": "модель",
+   "status": "new",
+   "score": 55,
+   "summary": "Нова базова модель Midjourney (за повідомленнями, з 9 грудня стала моделлю за замовчуванням): власний апскейлер до 4K, живі превʼю під час генерації, перероблене редагування і повільний «thinking»-режим для складних промптів.",
+   "why_us": "Сильна естетика для ключових кадрів і локацій, але без API — у наш бекенд не підключити, лише ручна робота через вебверсію.",
+   "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
+   "links": [
+    {
+     "label": "Новина",
+     "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+    },
+    {
+     "label": "Огляд",
+     "url": "https://hol.org/blog/midjourney-v9"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-11T10:00:00+02:00",
+   "last_seen": "2026-12-12T17:00:00+02:00",
+   "in_aggregator": false,
+   "mentions": [
+    "youtube",
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "Midjourney V9: нова модель за замовчуванням з апскейлом до 4K і живими превʼю, API поки немає",
+   "price": {
+    "usd": null,
+    "note": "API немає, лише в підписці Midjourney; ціну за зображення не оголошено",
+    "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+   },
+   "specs": {
+    "max_res": "4K"
+   },
+   "trend": {
+    "score": 16,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 6
+    },
+    "v": 0.22,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web",
+     "youtube"
+    ],
+    "relevance": 55,
+    "reason": "×0.2 від порогу (youtube), 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/midjourney-v9.jpg",
+   "metric": {
+    "label": "перегляди YouTube (2 відео)",
+    "value": 50011
+   },
+   "signals": [
+    "yt:LTcHXdNneqQ"
+   ]
+  },
+  "flux-3-1-image": {
+   "name": "FLUX 3.1 Image",
+   "vendor": "Black Forest Labs",
+   "cat": "image",
+   "kind": "модель",
+   "status": "new",
+   "score": 55,
+   "summary": "Оновлена модель генерації й редагування зображень від Black Forest Labs (3 грудня): близько 3 секунд на картинку 1 МП, до нативних 4K, режими Fast і Quality; доступна в BFL API.",
+   "why_us": "Дуже швидкий і дешевий варіант для чернеток кадрів, паспортів героїв і фонів слайдшоу.",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "links": [
+    {
+     "label": "Блог BFL",
+     "url": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+     "label": "Новина",
+     "url": "https://unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing"
+    }
+   ],
+   "source": "web",
+   "first_seen": "2026-12-11T10:00:00+02:00",
+   "last_seen": "2026-12-11T10:00:00+02:00",
+   "in_aggregator": false,
+   "mentions": [
+    "web"
+   ],
+   "major_release": false,
+   "push_text": "FLUX 3.1 Image: картинка 1 МП за ~3 секунди, редагування до 4K, від $0.015 за зображення",
+   "price": {
+    "usd": 0.015,
+    "unit": "image",
+    "note": "режим Fast, 1 МП; Quality — $0.03 (дані CometAPI)",
+    "url": "https://www.cometapi.com/ar/what-is-flux-3-1-image/"
+   },
+   "speed": {
+    "text": "≈3 с на зображення 1 МП, до 15 с на 16 МП (дані BFL)",
+    "url": "https://alphasignal.ai/news/black-forest-labs-flux-3-1-image-generates-1mp-photos-in-3-seconds"
+   },
+   "specs": {
+    "max_res": "4K"
+   },
+   "trend": {
+    "score": 6,
+    "parts": {
+     "velocity": 0,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 0,
+     "relevance": 6
+    },
+    "v": 0,
+    "accel": null,
+    "streak": 0,
+    "sources": [
+     "web"
+    ],
+    "relevance": 55,
+    "reason": "немає даних про ріст",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/flux-3-1-image.jpg"
+  },
+  "ace-music-v1-flash": {
+   "name": "ACE-Music V1 Flash",
+   "vendor": "ACE Music",
+   "cat": "music",
+   "kind": "open-source",
+   "status": "new",
+   "score": 45,
+   "summary": "Відкрита модель, що генерує цілі пісні з текстом на власному комп'ютері й віддає звук потоком швидше, ніж він грає. Працює на MLX (Mac), PyTorch/vLLM і C++, є готова версія для ComfyUI.",
+   "why_us": "Безкоштовна локальна альтернатива Suno для фонових треків і пісень-історій без ліміту генерацій; якість ще треба перевірити.",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+     "label": "ComfyUI",
+     "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash"
+    }
+   ],
+   "source": "huggingface",
+   "first_seen": "2026-12-12T10:00:00+02:00",
+   "last_seen": "2026-12-12T17:00:00+02:00",
+   "metric": {
+    "label": "зірки GitHub",
+    "value": 949
+   },
+   "series": [
+    [
+     "2026-12-12T08:00+00:00",
+     566
+    ],
+    [
+     "2026-12-12T15:00+00:00",
+     949
+    ]
+   ],
+   "in_aggregator": false,
+   "signals": [
+    "hf:ACE-Music/ACE-Music-V1-Flash",
+    "gh:ACE-Music/ACE-Music-V1-Flash",
+    "hf:Comfy-Org/ACE-Music-V1-Flash"
+   ],
+   "mentions": [
+    "huggingface",
+    "github"
+   ],
+   "major_release": false,
+   "push_text": "ACE-Music V1 Flash: відкрита модель для пісень, майже +400 зірок GitHub за 7 годин",
+   "price": {
+    "usd": null,
+    "note": "відкриті ваги, локально безкоштовно (MLX на Mac, PyTorch/vLLM)",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+   },
+   "trend": {
+    "score": 44,
+    "parts": {
+     "velocity": 30,
+     "accel": 0,
+     "persist": 0,
+     "confirm": 10,
+     "relevance": 4
+    },
+    "v": 3.28,
+    "accel": null,
+    "streak": 1,
+    "sources": [
+     "github",
+     "huggingface"
+    ],
+    "relevance": 45,
+    "reason": "×3.3 від порогу (github), 2 джерела",
+    "push": false,
+    "gate": "низька релевантність"
+   },
+   "image": "img/ace-music-v1-flash.jpg"
+  }
+ },
+ "digests": {
+  "2026-11-23": {
+   "date": "2026-11-23",
+   "updated_at": "2026-11-23T17:00:03+02:00",
+   "run": "evening",
+   "headline": "Тихий день: нових моделей не вийшло, натомість різко пішли вгору відкриті генератори зображень MiniMax H3 Image і FLUX.3 Klein.",
+   "summary": [
+    "За день жодна велика лабораторія (Google, OpenAI, ByteDance, Kling, Runway) не випустила нових моделей для відео, зображень, голосу чи музики. Головна зміна — на Hugging Face: після ранку MiniMax H3 Image набрала майже 700 лайків, а FLUX.3 Klein для ComfyUI — понад 700. Навколо H3 Image з'являються LoRA (зокрема заміна персонажа) і стиснуті версії, тож її вже зручно запускати локально для паспортів героїв і локацій у 4K.",
+    "У відео творці й далі обговорюють Kling 4.0: десять оглядів за тиждень мають разом близько 682 тис. переглядів, найсвіжіший додає понад 35 тис. за добу. Водночас частина сторонніх сайтів досі пише, що повний реліз Kling 4.0 не підтверджено, тож перед тестом на наших драмах варто перевірити доступ через бекенд. Окремо популярні ролики про зв'язку Seedance 2.5 з ElevenLabs v4 для стабільних голосів персонажів.",
+    "Серед відкритих проєктів поступово ростуть rea-video (розбір відео по кадрах) і Apple FastFrames. Нових голосових, музичних і lip-sync інструментів за день не знайшли."
+   ],
+   "top": [
+    "minimax-h3-image",
+    "flux-3-klein",
+    "kling-4-0",
+    "rea-video"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-11-22": {
+   "date": "2026-11-22",
+   "updated_at": "2026-11-22T17:11:15+02:00",
+   "run": "evening",
+   "headline": "Тихий день: після ранку нових моделей не з'явилося, головне за добу — Kling 4.0 і Kling Image 4.0.",
+   "summary": [
+    "Головна тема дня — Kling 4.0: творці активно тестують кліпи до 30 с зі звуком і lip-sync, з'являються порівняння з Seedance 2.5. За одним із тестів Seedance переконливіше передає рух людей, а Kling краще тримає заданий стиль. Поряд вийшла Kling Image 4.0 з нативним 8K і серіями узгоджених кадрів. Обидві моделі варто перевірити на наших драмах; у нашому бекенді поки є лише Kling 3.0.",
+    "У музиці з'явився Suno Visuals: короткі кліпи з lip-sync під вокал пісні, поки без API. Нових голосових, lip-sync моделей і моделей для монтажу за день не знайшли; великі лабораторії (Google, OpenAI, ByteDance, Runway) у вихідні нічого не випускали.",
+    "Вечірній автоматичний збір даних (Hugging Face, GitHub, HN, YouTube) не завершився через мережевий збій, тому метрики й список обговорень лишилися з ранку."
+   ],
+   "top": [
+    "kling-4-0",
+    "kling-image-4-0",
+    "suno-visuals",
+    "inworld-voice-isolator"
+   ],
+   "counts": {
+    "video": 1,
+    "image": 1,
+    "voice": 0,
+    "music": 1,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-11-21": {
+   "date": "2026-11-21",
+   "updated_at": "2026-11-21T17:00:40+02:00",
+   "run": "evening",
+   "headline": "Тихий день: нових відео- та голосових моделей немає; на дашборді з'явилися OpenAI Images 2.6, Seedream 5.5 і музичний сервіс Soundverse.",
+   "summary": [
+    "За добу ні Kling, ні Veo, ні Runway, ні Seedance не випустили нових відеомоделей. Головне за день — два генератори зображень, які ми додали вранці: OpenAI Images 2.6 (на 50% швидше за 2.5, постійні референси, GIF і SVG) і Seedream 5.5 від ByteDance зі стабільним багатокроковим редагуванням. Обидва варто перевірити на паспортах героїв для наших драм.",
+    "У музиці додали Soundverse: сервіс вийшов на вебі та в мобільних застосунках, генерує пісні й короткі кліпи з lip-sync під текст. Він може знадобитися для співаних лонгрідів, але до тесту треба розібратися з правами. Нових TTS-моделей за добу не знайшли. Серед листопадових запусків є Fish Audio Live 3 і Scribe v3 від ElevenLabs, але вони для голосових агентів і розпізнавання мовлення, а не для озвучки.",
+    "Автоматичний збір даних (Hugging Face, GitHub, HN, YouTube) не спрацював і вранці, і ввечері через мережеву помилку. Тому метрики, статуси «зростає» і список обговорень лишилися з учорашнього вечора."
+   ],
+   "top": [
+    "openai-images-2-6",
+    "seedream-5-5",
+    "soundverse",
+    "heygen-avatar-6"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 2,
+    "voice": 0,
+    "music": 1,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-11-20": {
+   "date": "2026-11-20",
+   "updated_at": "2026-11-20T17:00:02+02:00",
+   "run": "evening",
+   "headline": "HeyGen Avatar 6 — головний реліз дня; Haru-4B, Apple FastFrames і posewear швидко ростуть на HF і GitHub.",
+   "summary": [
+    "Головний реліз дня — HeyGen Avatar 6, нова модель аватарів, що керується аудіо: сама підбирає жести й міміку за текстом, має швидку версію Turbo і API. Для говорящих голів у наших відеокреативах її варто протестувати, хоча генерує вона повільніше за конкурентів. Великих нових відео- чи зображувальних моделей від Kling, Veo, Runway чи Google за добу не з'явилося.",
+    "Серед відкритих моделей далі лідирує голосова Haru-4B (audio-to-audio): 4227 лайків, +1417 за добу. Apple FastFrames, відкрита text-to-video модель, додала 179 лайків і тепер позначена як «зростає». На GitHub найшвидше росте posewear, бібліотека поз і одягу з промптами (+361 зірка), а ViralForge розбирає вірусні ролики на хуки й робить варіації. Ріст MiniMax H3 Image і rea-video сповільнився, тож з них знято позначку «зростає».",
+    "У голосі на дашборд додано Fish Audio Drama 3: TTS для діалогів із кількома персонажами в одному запиті, з відкритими вагами. Для озвучки драм варто порівняти її з ElevenLabs v4. На YouTube найбільше обговорюють Seedance 2.5 (фентезі-короткометражка понад 200 тис. переглядів) і великі порівняння відеогенераторів."
+   ],
+   "top": [
+    "heygen-avatar-6",
+    "haru-4b",
+    "apple-fastframes",
+    "fish-audio-drama-3",
+    "posewear",
+    "viralforge"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 1,
+    "voice": 2,
+    "music": 0,
+    "lipsync": 1,
+    "edit": 1
+   }
+  },
+  "2026-11-19": {
+   "date": "2026-11-19",
+   "updated_at": "2026-11-19T18:40:55+02:00",
+   "run": "evening",
+   "headline": "Найпомітніше сьогодні: відкрита MiniMax H3 Image і її похідні, а також rea-video для покадрового розбору відео.",
+   "summary": [
+    "У зображеннях найбільше руху навколо MiniMax H3 Image: за два тижні з'явилися збірки для ComfyUI, квантизації та інструмент OpenJutsu для заміни персонажа у відео. Варто порівняти її з gpt-image-2 на паспортах героїв.",
+    "У відео Seedance 2.5 Flash уже доступна в нашому агрегаторі. Це дешевший варіант для чорнових кадрів. Apple виклала відкриту text-to-video модель FastFrames, поки лише для спостереження. Репозиторій rea-video (майже 11 тис. зірок) розбирає ролики по кадрах і може знадобитися для аналізу креативів конкурентів.",
+    "У голосі з'явилося кілька відкритих моделей: Inworld Voice Isolator для чистки звуку інтерв'ю, а також TTS-моделі Zonos3 Mini і tiny-voca. Це перший запуск радара, тож динаміки за добу ще немає, а веб-пошук цього разу не працював."
+   ],
+   "top": [
+    "minimax-h3-image",
+    "seedance-2-5-flash",
+    "rea-video",
+    "openjutsu",
+    "inworld-voice-isolator"
+   ],
+   "counts": {
+    "video": 5,
+    "image": 2,
+    "voice": 4,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-11-24": {
+   "date": "2026-11-24",
+   "updated_at": "2026-11-24T17:00:00+02:00",
+   "run": "evening",
+   "headline": "Тихий день: нових великих моделей не вийшло, єдина новинка — lip-sync у реальному часі Kyutai AURA, а творці й далі тестують Kling 4.0 і Seedance 2.5.",
+   "summary": [
+    "За день жоден великий генератор відео, зображень, голосу чи музики не випустив нової версії. Єдина новинка — Kyutai AURA: говоряча голова з одного портрета й аудіо в реальному часі (до 720p), але з некомерційною ліцензією, тож для наших відеокреативів це поки орієнтир.",
+    "У соцмережах найбільше реальних переглядів у роликах на Seedance 2.5 Flash (TikTok-кліп через PixVerse — 1,6 млн переглядів) та Kling Image 4.0 разом із Kling 4.0 (1,2 млн). На YouTube з'явилися свіжі тести Omni Reference і ключових кадрів у Kling 4.0, а також ролики про 4K-режим Seedance 2.5, API для якого відкрили минулого тижня.",
+    "Відкриті генератори зображень MiniMax H3 Image і FLUX.3 Klein після різкого стрибку сповільнилися (60 і 120 нових лайків на Hugging Face за добу), тому вони більше не в списку тих, що злітають. Нових голосових, музичних і монтажних інструментів за день не знайшли."
+   ],
+   "top": [
+    "kyutai-aura",
+    "kling-4-0",
+    "seedance-2-5-flash",
+    "kling-image-4-0"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 1,
+    "edit": 0
+   }
+  },
+  "2026-11-25": {
+   "date": "2026-11-25",
+   "updated_at": "2026-11-25T17:00:01+02:00",
+   "run": "evening",
+   "headline": "Великих релізів за день немає; найбільше обговорюють оновлену Dreamina з полотном і безлімітом Seedance.",
+   "summary": [
+    "За день жоден великий генератор відео, зображень, голосу чи музики не випустив нової версії. Головна тема в соцмережах — Dreamina: огляд її полотна AI Canvas з місяцем безліміту на Seedance набрав +86 тис. переглядів за добу (150 тис. загалом). Творці називають це «Dreamina 2.0», але офіційного анонсу під такою назвою ми не знайшли. Ми додали Dreamina AI Canvas на дашборд як оновлення сервісу.",
+    "Зранку додали Synthesia Syren — агента, що збирає відео з брифу і документів, використовуючи Seedance для сцен. Kling 4.0 і Seedance 2.5 й далі порівнюють на драмах і рекламі; окремо обговорюють чернетковий режим Seedance 2.5 (дешевий прев'ю 480p перед рендером 1080p) — корисно для наших тестів сцен.",
+    "Серед відкритих моделей швидко росте NVIDIA Nemotron-Labs-Image (+168 лайків на Hugging Face за добу), але ліцензія некомерційна, тож для реклами вона не підходить. Репозиторій rea-video, що розбирає ролики по кадрах, додав +342 зірки за добу. Нових голосових, музичних і монтажних релізів сьогодні немає."
+   ],
+   "top": [
+    "dreamina-ai-canvas",
+    "synthesia-syren",
+    "kling-4-0",
+    "seedance-2-5-flash",
+    "nemotron-labs-image"
+   ],
+   "counts": {
+    "video": 2,
+    "image": 1,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-11-26": {
+   "date": "2026-11-26",
+   "updated_at": "2026-11-26T17:00:03+02:00",
+   "run": "evening",
+   "headline": "MAGI-2 від Sand.ai стала головною темою дня: якість на рівні Seedance 2.5 за значно меншу ціну, і творці вже масово її порівнюють.",
+   "summary": [
+    "Головне — MAGI-2, відеомодель Sand.ai, що вийшла 24 листопада: кліпи 4–30 с до 1080p зі звуком і діалогами, до 20 референсів, перше місце на арені Artificial Analysis в image-to-video зі звуком нарівні з Seedance 2.5. Ціна в API — близько $0,08 за секунду 1080p. Огляд «AI Video Is Basically Free Now (MAGI-2 vs Seedance 2.5)» за день набрав майже 70 тис. переглядів. У порівняннях пишуть, що MAGI-2 менше блокує драматичні сцени, — це варто перевірити на наших драмах.",
+    "Вранці на дашборд також додали MAI Image 2.7 від Microsoft (сильна в редагуванні зображень) і відкриту модель говорячих аватарів LongCat Video Avatar 1.6. Увечері з'явився відкритий апскейлер зображень Kandinsky ImageSR 2.0 на Hugging Face, а Nemotron-Labs-Image від NVIDIA дійшла до 229 лайків.",
+    "Великі лабораторії (Google, OpenAI, ByteDance, Kling, Runway, ElevenLabs) за день нових моделей не випускали. Творці й далі тестують Kling 4.0 і шукають, як здешевити генерацію в Seedance 2.5. Нових голосових і музичних релізів не знайшли."
+   ],
+   "top": [
+    "magi-2",
+    "mai-image-2-7",
+    "longcat-video-avatar-1-6",
+    "kandinsky-imagesr-2-0"
+   ],
+   "counts": {
+    "video": 1,
+    "image": 1,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 1,
+    "edit": 1
+   }
+  },
+  "2026-11-27": {
+   "date": "2026-11-27",
+   "updated_at": "2026-11-27T17:00:03+02:00",
+   "run": "evening",
+   "headline": "Спокійний день без великих релізів: головна тема — MAGI-2 як дешева альтернатива Seedance 2.5.",
+   "summary": [
+    "Нових версій відомих генераторів відео, зображень, голосу чи музики за добу не вийшло. Найбільше обговорюють MAGI-2 від Sand.ai: з'явилося ще кілька відео з порівнянням із Seedance 2.5, найпопулярніше вже має 124 тис. переглядів. Модель є в нашому бекенді за $0.08 за секунду зі звуком, тож її варто прогнати на кількох сценах наших драм.",
+    "Огляд Synthesia Syren далі росте (189 тис. переглядів), а Kling 4.0 і Suno Visuals тримаються в темах тижня. На Hugging Face з'явилася відкрита модель зображень Ming-Image 0.2 Design, апскейлер Kandinsky ImageSR 2.0 додав ще ~90 лайків за добу.",
+    "В Instagram далі вибухають AI-драми про стосунки на Nano Banana й ElevenLabs: одне відео має 15 млн переглядів і 647 тис. лайків — це той самий формат, що й наші відеокреативи."
+   ],
+   "top": [
+    "magi-2",
+    "synthesia-syren",
+    "kandinsky-imagesr-2-0",
+    "ming-image-0-2-design"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 1,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-11-28": {
+   "date": "2026-11-28",
+   "updated_at": "2026-11-28T17:00:01+02:00",
+   "run": "evening",
+   "headline": "Тихий день: нових моделей не вийшло, автори далі тестують Kling 4.0 і порівнюють дешевий MAGI-2 із Seedance 2.5.",
+   "summary": [
+    "За суботу жодна велика лабораторія не випустила нової моделі для відео, зображень, голосу, музики чи lip-sync. Головна тема — Kling 4.0: огляди з ключовими кадрами, HDR і Omni Reference разом додали понад 96 тис. переглядів за добу. Водночас частина сторонніх сайтів досі пише, що повний доступ до Kling 4.0 відкрито не всім, тож перед тестом на наших драмах варто перевірити, чи модель уже доступна в нашому бекенді.",
+    "Друга тема — MAGI-2 проти Seedance 2.5: три свіжі порівняння мають майже 195 тис. переглядів. Автори пишуть, що MAGI-2 у кілька разів дешевший і годиться для чернеток та швидких правок, а фінальні сцени радять робити в Seedance. MAGI-2 уже є в нашому бекенді, тому його варто прогнати на тестових сценах.",
+    "Серед відкритих моделей далі росте Kandinsky ImageSR 2.0 для апскейлу зображень: 230 лайків на Hugging Face, +67 за добу. Нових голосових, музичних і монтажних інструментів за день не знайшли."
+   ],
+   "top": [
+    "kling-4-0",
+    "magi-2",
+    "kandinsky-imagesr-2-0"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-11-30": {
+   "date": "2026-11-30",
+   "updated_at": "2026-11-30T17:00:05+02:00",
+   "run": "evening",
+   "headline": "Тихий понеділок: нових великих моделей не вийшло, а творці масово порівнюють дешевий MAGI-2 із Seedance 2.5.",
+   "summary": [
+    "За день жоден великий генератор відео, зображень, голосу чи музики не випустив нову версію. Головна тема в YouTube — порівняння відкритої моделі MAGI-2 із Seedance 2.5: ролики на кшталт «AI Video Is Basically Free Now» набирають десятки тисяч переглядів на добу. Висновок оглядів: MAGI-2 значно дешевший, а Seedance 2.5 стабільніший у фізиці й обличчях. Для наших драм варто протестувати MAGI-2 на чернетках сцен.",
+    "Kling 4.0 і Kling Image 4.0 тримають увагу в TikTok та Instagram, але приріст переглядів сповільнився. Seedance 2.5 Flash активно просувають у CapCut як швидкий режим для ітерацій. З'явилося кілька практичних гайдів, як зменшити витрати кредитів Seedance 2.5 і Higgsfield.",
+    "Серед відкритих моделей далі зростає апскейлер Kandinsky ImageSR 2.0 (+99 лайків на Hugging Face за добу). Новий ComfyUI-Steppe (апскейл відео в 2–4 рази та подвоєння FPS) повільно набирає зірки на GitHub."
+   ],
+   "top": [
+    "magi-2",
+    "kling-4-0",
+    "seedance-2-5-flash",
+    "kandinsky-imagesr-2-0",
+    "comfyui-steppe"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 1
+   }
+  },
+  "2026-12-01": {
+   "date": "2026-12-01",
+   "updated_at": "2026-12-01T17:00:03+02:00",
+   "run": "evening",
+   "headline": "Спокійний вівторок: великих релізів немає; головне за день — Wizshot 1.0 і швидке зростання гайдів по Seedance 2.5.",
+   "summary": [
+    "За день жоден великий генератор відео, зображень, голосу чи музики не випустив нову версію. Із нового — відеомодель Wizshot 1.0 від Wizstar (5–15 с, 720p, до дев'яти референсів), її якість поки не перевірена незалежними оглядами. Окремо додали на дашборд Gemini Omni 1.2 Flash від Google: кліпи до 15 с зі звуком, дешевше за 1.1, а з 3 грудня запити до 1.1, за повідомленнями, автоматично перейдуть на 1.2.",
+    "У YouTube найшвидше росте практика, а не новинки: гайд, як ставити камеру для Seedance 2.5 через макет у Blender (+36 тис. переглядів за добу), розбори, як заощаджувати кредити в Seedance 2.5 і Higgsfield. Порівняння MAGI-2 і Seedance 2.5 далі набирають перегляди, але приріст сповільнився; Kling Image 4.0 тримається в TikTok (252 тис. переглядів у ролика з собаками).",
+    "Серед відкритих моделей апскейлер Kandinsky ImageSR 2.0 росте повільніше (+72 лайки на Hugging Face за добу проти ~97 учора); інші нові open-source моделі зображень і голосу додають по 20–40 лайків."
+   ],
+   "top": [
+    "wizstar-wizshot-1-0",
+    "gemini-omni-1-2-flash",
+    "magi-2",
+    "kling-4-0",
+    "kandinsky-imagesr-2-0"
+   ],
+   "counts": {
+    "video": 2,
+    "image": 0,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-12-02": {
+   "date": "2026-12-02",
+   "updated_at": "2026-12-02T17:00:04+02:00",
+   "run": "evening",
+   "headline": "Тиха середа без великих релізів: найшвидше ростуть гайди з реклами з одного фото продукту через Runway MCP, а завтра Gemini Omni 1.1 в API переходить на 1.2.",
+   "summary": [
+    "За день жоден великий генератор відео, зображень, голосу чи музики не випустив нову версію. Анонс Dolby Vision для Kling 4.0 так і не отримав офіційних деталей, а приріст переглядів ролика Kling майже зупинився. Нагадування: з 3 грудня запити до Gemini Omni 1.1 в API автоматично йдуть на 1.2 і тарифікуються за її цінами.",
+    "Найпомітніше в YouTube — практика навколо агентів: гайд, як з одного фото продукту зробити рекламний ролик через Runway MCP у Claude (37 тис. переглядів за 8 годин), огляди інтеграції CapCut у ChatGPT (+55 тис. за добу) і порівняння відеоагента Synthesia Syren. Обидва нові записи додали на дашборд як сервіси, а не нові моделі.",
+    "Серед гайдів ростуть зв'язка LLM + Seedance 2.5 для покадрових промптів, повний цикл аніме-ролика з озвучкою ElevenLabs і локальний апскейл AI-відео в ComfyUI. Відкриті моделі на Hugging Face цього вечора помітного росту не показали."
+   ],
+   "top": [
+    "runway-mcp",
+    "capcut-chatgpt",
+    "gemini-omni-1-2-flash",
+    "kling-4-0",
+    "magi-2"
+   ],
+   "counts": {
+    "video": 1,
+    "image": 0,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 1
+   }
+  },
+  "2026-12-03": {
+   "date": "2026-12-03",
+   "updated_at": "2026-12-03T17:00:12+02:00",
+   "run": "evening",
+   "headline": "ByteDance випустила Seed Audio 1.5 — одну модель для голосу, шумів, музики й дубляжу відео, а Kling додав Dolby Vision HDR.",
+   "summary": [
+    "Головне за день — Seed Audio 1.5 від ByteDance (вийшла 30 листопада, обговорення розгорнулося зараз). Модель робить голос, звукові ефекти, ембієнт і музику окремими доріжками, до 6 хвилин за раз, бере за референс текст, аудіо й відео та дублює відео більш ніж 30 мовами. Через API на fal.ai генерація коштує $0.15 за хвилину, дубляж — $0.60 за хвилину. Для наших драм це кандидат на тест: репліки й фон одразу окремо під монтаж, плюс швидкі мовні версії креативів.",
+    "У відео Kling і Dolby офіційно оголосили інтеграцію Dolby Vision: HDR накладається на готовий ролик в один клік; ролик Kling про це вже має 169 тис. переглядів. Для вертикальної реклами користь обмежена, бо більшість стрічок показує SDR. Творці й далі порівнюють MAGI-2 із Seedance 2.5 і наголошують, що MAGI-2 у 6–10 разів дешевша за схожої якості. Огляди також згадують чутки про Seedance 3.0, але офіційного анонсу немає.",
+    "Найшвидше зростає практичний гайд, як зробити рекламу з одного фото товару через Runway і Claude MCP: 112 тис. переглядів, близько 70 тис. за добу. На Hugging Face росте LoRA для перенесення стилю на MiniMax H3. Нових інструментів для ліпсинку, редагування чи голосу, крім Seed Audio, за день не з'явилося."
+   ],
+   "top": [
+    "seed-audio-1-5",
+    "kling-4-0",
+    "runway-mcp",
+    "magi-2"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 0,
+    "music": 1,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-12-04": {
+   "date": "2026-12-04",
+   "updated_at": "2026-12-04T17:00:01+02:00",
+   "run": "evening",
+   "headline": "Спокійний день без великих релізів: творці переходять від новинок до практики — гайди з Kling 4.0, Seedance 2.5 і ElevenLabs Flows.",
+   "summary": [
+    "Офіційних запусків нових моделей для відео, зображень чи голосу сьогодні не було. Чутки про Seedance 3.0 і VR-версію Seedance обговорюють в оглядах, але анонсу від ByteDance немає. Pika Enact (керування сценою під час генерації) поки лише дослідницький прев'ю без доступу.",
+    "Найбільше переглядів зібрали практичні відео. Ролик Kling про інтеграцію Dolby Vision має 238 тис. переглядів. Гайд, як зробити рекламу з одного фото товару через Runway і Claude MCP, виріс до 148 тис., хоча приріст за добу вже вдвічі менший, ніж учора. Також з'явилися покрокові гайди з Kling 4.0 через MCP на Artlist і з фотореалістичного Seedance 2.5.",
+    "Нове в радарі — ElevenLabs Flows: канвас, де в один ланцюжок збираються моделі зображень і відео, озвучка, музика та ефекти. Для серійних відеокреативів це спосіб зробити шаблон і перезапускати лише невдалий крок. Seed Audio 1.5 і MAGI-2 далі обговорюють, але без різкого росту."
+   ],
+   "top": [
+    "elevenlabs-flows",
+    "kling-4-0",
+    "runway-mcp",
+    "seed-audio-1-5",
+    "magi-2"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 1
+   }
+  },
+  "2026-12-05": {
+   "date": "2026-12-05",
+   "updated_at": "2026-12-05T17:00:01+02:00",
+   "run": "evening",
+   "headline": "Тихий день без великих релізів: найпомітніше — безкоштовний локальний клонувальник голосу Mimvox з українською мовою.",
+   "summary": [
+    "За день не вийшло жодної нової версії великих генераторів відео, зображень чи голосу. Seedance 2.5, Kling 4.0 і MiniMax H3 лишаються актуальними, про Seedance 3.0 досі лише чутки, офіційних анонсів немає.",
+    "Найшвидше росте Mimvox: за добу +400 зірок на GitHub. Це безкоштовний застосунок, який клонує голос і озвучує ним текст 60+ мовами, зокрема українською, а також дублює відео. Версія рання, тож якість ще треба порівняти з ElevenLabs. На Hugging Face також з'явилися легка відкрита TTS Libra на 16 мов і модель для живих голосових розмов Duplex v0. Остання росте швидко, але для озвучки реклами не підходить.",
+    "У соцмережах найбільше дивляться практичні гайди: покроковий AI-монтаж вірусного ролика в Instagram (майже 950 тис. переглядів) і TikTok-інструкцію, як зробити три рекламні ролики з одного фото товару в Seedance 2.5. YouTube сьогодні недоступний, тому відео з YouTube у списку вчорашні."
+   ],
+   "top": [
+    "mimvox",
+    "libra-tts",
+    "duplex-v0"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 3,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-12-06": {
+   "date": "2026-12-06",
+   "updated_at": "2026-12-06T17:00:02+02:00",
+   "run": "evening",
+   "headline": "Спокійна неділя: великих релізів немає, головне за день — Fish Audio S3 Pro, Dolby Vision у Kling і швидке зростання локального клонувальника голосу Mimvox.",
+   "summary": [
+    "Жодна велика лабораторія за день не випустила нової моделі для відео, зображень чи музики. Чутки про Seedance 3.0 не підтверджені: офіційних анонсів від ByteDance немає. Для озвучки найкорисніша новина дня — Fish Audio S3 Pro (68 мов, перше місце в бенчмарку вимови), а Gradium зробила новою моделлю за замовчуванням свою найвиразнішу TTS. Обидві варто порівняти з ElevenLabs на наших скриптах.",
+    "Mimvox, безкоштовний локальний клонувальник голосу на 60+ мов, і далі швидко росте: понад 1000 зірок на GitHub, +412 за добу. У відео Kling 4.0 тримається на хвилі анонсу Dolby Vision. ByteDance показала VR-модель Seedance Space, але для вертикальної реклами вона не підходить.",
+    "Серед відкритих проєктів з'явилися два інструменти для вертикального формату: PeakCut нарізає довгі відео в субтитровані кліпи 9:16, а lumreels робить текстові відео в 100+ стилях, схожі на наші слайдшоу. На YouTube найбільше дивляться практичні гайди: UGC-реклама на Seedance 2.5, фотореалізм у Seedance 2.5 і ElevenLabs Flows."
+   ],
+   "top": [
+    "fish-audio-s3-pro",
+    "mimvox",
+    "kling-4-0",
+    "gradium-tts-2026-12",
+    "lumreels"
+   ],
+   "counts": {
+    "video": 2,
+    "image": 0,
+    "voice": 2,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 1
+   }
+  },
+  "2026-12-07": {
+   "date": "2026-12-07",
+   "updated_at": "2026-12-07T17:00:02+02:00",
+   "run": "evening",
+   "headline": "Тихий день: великих релізів немає, але в мережі вже обговорюють HappyWan 1.0, відеомодель Alibaba проти Seedance 2.5.",
+   "summary": [
+    "Сьогодні жоден великий генератор відео, зображень чи голосу не випустив нової версії. Найпомітніша новина — HappyWan 1.0 від Alibaba: за повідомленнями, це спільна модель команд Wan і HappyHorse, яка має конкурувати із Seedance 2.5. Офіційного анонсу й ціни ще немає, проте перше порівняння із Seedance 2.5 на YouTube за добу набрало понад 12 тис. переглядів. Kling тим часом додав експорт у Dolby Vision HDR, але для вертикальної реклами це поки не критично.",
+    "З відкритих інструментів найшвидше росте локальний клон голосу Mimvox: +350 зірок на GitHub за добу, разом понад 1,3 тис. Апскейлер Kandinsky ImageSR 2.0 сповільнився до +24 лайків на добу. Ранкові знахідки, інструмент для видалення водяних знаків і вшитих субтитрів та скіл make-the-film, ростуть спокійно.",
+    "Серед гайдів дня: повний розбір Higgsfield, UGC-реклама на Seedance 2.5 та реклама з одного фото продукту через Runway. Окремо творці обговорюють, що YouTube обмежив монетизацію AI-музики. Це варто врахувати, коли обираємо музику для наших відеокреативів."
+   ],
+   "top": [
+    "happywan-1-0",
+    "mimvox",
+    "kling-4-0",
+    "voicestudio-local",
+    "video-watermark-remover"
+   ],
+   "counts": {
+    "video": 2,
+    "image": 0,
+    "voice": 1,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 1
+   }
+  },
+  "2026-12-08": {
+   "date": "2026-12-08",
+   "updated_at": "2026-12-08T17:00:03+02:00",
+   "run": "evening",
+   "headline": "Головне за день — відкриті ваги Vidu S3 для говорящих аватарів і редагування відео, а HappyWan і далі обговорюють без офіційного релізу.",
+   "summary": [
+    "ShengShu (Vidu) виклала на Hugging Face відкриту модель Vidu S3. Вона має дві частини: Avatar робить персонажа з lip-sync і рухами тіла під аудіо, а Editing змінює одяг, предмети й фон у готовому відео за текстом і одним-двома референсами, зберігаючи рух. Працює до 1080p, зокрема офлайн; за добу модель набрала близько 200 лайків. Для наших драм це шанс міняти деталі в уже згенерованих кліпах без нової генерації, але повна версія потребує кількох GPU.",
+    "HappyWan 1.0 від Alibaba досі не має офіційного анонсу, API чи ціни: сторонні хости позначають її як «скоро». Проте за добу про неї вийшло вже сім оглядів і порівнянь на YouTube, зокрема із Seedance 2.5 і MAGI-2. Ролик про Wizstar (студія AI-аватарів для UGC) перевищив 100 тис. переглядів, а локальний клон голосу Mimvox додав ще +267 зірок на GitHub.",
+    "Нових версій великих генераторів відео, зображень, голосу чи музики за день не вийшло. Серед гайдів дня — повний розбір HappyWan, фотореалістичні люди в Seedance 2.5 і реклама з одного фото товару через Runway."
+   ],
+   "top": [
+    "vidu-s3",
+    "happywan-1-0",
+    "wizstar-wizshot-1-0",
+    "mimvox",
+    "weiyu-vibevideo-skills"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 1,
+    "edit": 1
+   }
+  },
+  "2026-12-09": {
+   "date": "2026-12-09",
+   "updated_at": "2026-12-09T17:00:01+02:00",
+   "run": "evening",
+   "headline": "Головне за день — Nano Banana 3 від Google: модель уже з'явилася в нашому бекенді, а огляди на YouTube набрали сотні тисяч переглядів.",
+   "summary": [
+    "Google випустила Nano Banana 3 — нову версію генератора й редактора зображень. Вона розкладає картинку на шари, робить прозорий фон, точно міняє кольори й шрифти й редагує один об'єкт, не чіпаючи решту; нативно 1K/2K з апскейлом до 8K. За день модель додали в наш генераційний бекенд: приблизно $0.037 за зображення 1K і $0.117 за 4K. Офіційне відео DeepMind уже має 195 тис. переглядів, а п'ять найпопулярніших оглядів разом — понад 660 тис. Творці вже порівнюють її з GPT Image 2.6 і записують детальні туторіали.",
+    "У відео нових моделей за день не вийшло. HappyWan від Alibaba (до 45 с зі звуком, є в нашому бекенді) і далі обговорюють як дешевшу альтернативу Seedance 2.5. Відкрита Vidu S3 (аватари з lip-sync і редагування відео) росте повільніше: +29 лайків на Hugging Face після ранку, 393 загалом.",
+    "У музиці Google виклала відкриту Magenta RealTime 3 — модель, що дограє акомпанемент у реальному часі за живим звуком; для готових підкладок під ролики вона мало корисна. Нових голосових, lip-sync і монтажних інструментів за день не знайшли."
+   ],
+   "top": [
+    "nano-banana-3",
+    "happywan-1-0",
+    "vidu-s3",
+    "magenta-realtime-3"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 1,
+    "voice": 0,
+    "music": 1,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-12-10": {
+   "date": "2026-12-10",
+   "updated_at": "2026-12-10T17:00:03+02:00",
+   "run": "evening",
+   "headline": "Тихий день: нових великих моделей немає, головна тема — практичні туторіали з Nano Banana 3, а Seedream 5.5 з'явилася в нашому бекенді.",
+   "summary": [
+    "Nano Banana 3 від Google і далі на першому місці за увагою: огляди й інструкції на YouTube додають десятки тисяч переглядів за добу (ролик Higgsfield — понад 170 тис.), творці показують розкладання картинки на шари, точкові правки предметів і порівняння з GPT Image 2.6. Модель уже є в нашому бекенді, тож її варто пробувати для кадрів драм і слайдшоу.",
+    "Відкриті dev-ваги Ideogram 4.6 за добу набрали понад 430 лайків на Hugging Face — модель добре малює текст на зображеннях, але умови комерційного використання досі не зрозумілі. У нашому генераційному бекенді тепер доступна Seedream 5.5 (зображення й правки за референсами до 3K, з прозорим фоном) — дешевий варіант для паспортів героїв і локацій.",
+    "Нових відео-, голосових, музичних і lip-sync моделей за день не знайшли. Ріст Vidu S3 на Hugging Face сповільнився, а на YouTube тривають порівняння HappyWan із Seedance 2.5 і інструкції, як поєднувати Seedance 2.5 Flash із CapCut."
+   ],
+   "top": [
+    "nano-banana-3",
+    "ideogram-4-6",
+    "seedream-5-5",
+    "happywan-1-0"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 1,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-12-11": {
+   "date": "2026-12-11",
+   "updated_at": "2026-12-11T17:00:04+02:00",
+   "run": "evening",
+   "headline": "Головне за день: Black Forest Labs випустила FLUX 3.1 Video зі звуком і кліпами до 20 секунд, а Nano Banana 3 і далі збирає найбільше уваги в соцмережах.",
+   "summary": [
+    "FLUX 3.1 Video від Black Forest Labs робить кліпи 5–20 секунд із синхронним звуком, бере кілька референсів (картинки, відео, аудіо) і видає до 4K. До 23 грудня на API діє знижка 50%, тож його варто спробувати для чернеток кадрів наших драм. Разом із FLUX 3.1 Image (близько 3 секунд на картинку) це дешевий варіант для швидких розкадровок.",
+    "Nano Banana 3 вже є в нашому бекенді генерації, і вона лишається головною темою серед авторів: огляд Higgsfield додав близько 125 тис. переглядів за добу, з’являються покрокові туторіали й порівняння з GPT Image 2.6 та Midjourney V9. Сама Midjourney V9 стала моделлю за замовчуванням, але API в неї немає, тож у конвеєр її не вбудуєш.",
+    "За день не знайшли нових голосових, музичних чи lip-sync моделей. Відкриті ваги Ideogram 4.6 набрали ще ~230 лайків на Hugging Face, Vidu S3 і Magenta RealTime 3 ростуть повільно."
+   ],
+   "top": [
+    "flux-3-1-video",
+    "nano-banana-3",
+    "midjourney-v9",
+    "flux-3-1-image",
+    "ideogram-4-6"
+   ],
+   "counts": {
+    "video": 1,
+    "image": 2,
+    "voice": 0,
+    "music": 0,
+    "lipsync": 0,
+    "edit": 0
+   }
+  },
+  "2026-12-12": {
+   "date": "2026-12-12",
+   "updated_at": "2026-12-12T17:00:00+02:00",
+   "run": "evening",
+   "headline": "Тихий день без великих релізів: найшвидше росте відкрита музична модель ACE-Music V1 Flash, а творці масово знімають гайди з Seedance 2.5 у CapCut.",
+   "summary": [
+    "Нових моделей відео, зображень чи голосу від великих компаній за день не вийшло. Найбільше зростання серед відкритих моделей у ACE-Music V1 Flash: репозиторій на GitHub додав майже 400 зірок за 7 годин, на Hugging Face +70 лайків. Модель пише цілі пісні локально, тож її варто перевірити як безкоштовне джерело фонової музики для наших відеокреативів.",
+    "На YouTube найшвидше росте інструкція, як через плагін ChatGPT у CapCut зробити реалістичного AI-інфлюенсера на Seedance 2.5 (+99 тис. переглядів за добу). Це прямо про формат наших UGC-роликів. Ще одне популярне відео показує, як правити кліпи Seedance 2.5 Flash у CapCut Web замість того, щоб генерувати їх наново.",
+    "Nano Banana 3 і далі збирає огляди та туторіали: тест від Higgsfield уже має 351 тис. переглядів. Ideogram 4.6 стабільно набирає лайки на Hugging Face, а HappyWan обговорюють як дешевшу альтернативу Seedance 2.5 для довгих кліпів."
+   ],
+   "top": [
+    "ace-music-v1-flash",
+    "capcut-chatgpt",
+    "nano-banana-3",
+    "ideogram-4-6"
+   ],
+   "counts": {
+    "video": 0,
+    "image": 0,
+    "voice": 0,
+    "music": 1,
+    "lipsync": 0,
+    "edit": 0
+   }
+  }
+ },
+ "alerts": [
+  {
+   "t": "2026-12-11T17:05:58+02:00",
+   "slug": "digest",
+   "title": "Оновлення дня готове",
+   "text": "Головне за день: Black Forest Labs випустила FLUX 3.1 Video зі звуком і кліпами до 20 секунд, а Nano Banana 3 "
+  },
+  {
+   "t": "2026-12-09T17:05:24+02:00",
+   "slug": "digest",
+   "title": "Оновлення дня готове",
+   "text": "Головне за день — Nano Banana 3 від Google: модель уже з'явилася в нашому бекенді, а огляди на YouTube набрали"
+  },
+  {
+   "t": "2026-12-09T10:09:52+02:00",
+   "slug": "nano-banana-3",
+   "title": "Nano Banana 3 злітає 🚀",
+   "text": "Google випустила Nano Banana 3: шари, прозорий фон, точні правки й апскейл до 8K"
+  },
+  {
+   "t": "2026-12-03T18:42:54+02:00",
+   "slug": "digest",
+   "title": "Оновлення дня готове",
+   "text": "ByteDance випустила Seed Audio 1.5 — одну модель для голосу, шумів, музики й дубляжу відео, а Kling додав Dolb"
+  },
+  {
+   "t": "2026-11-26T17:04:35+02:00",
+   "slug": "digest",
+   "title": "Оновлення дня готове",
+   "text": "MAGI-2 від Sand.ai стала головною темою дня: якість на рівні Seedance 2.5 за значно меншу ціну, і творці вже м"
+  },
+  {
+   "t": "2026-11-22T17:11:15+02:00",
+   "slug": "digest",
+   "title": "Оновлення дня готове",
+   "text": "Тихий день: нових моделей після ранку немає; головне — Kling 4.0 і Kling Image 4.0."
+  },
+  {
+   "t": "2026-11-22T10:00:00+02:00",
+   "slug": "kling-4-0",
+   "title": "Kling 4.0 злітає 🚀",
+   "text": "На YouTube вал оглядів Kling 4.0: кліпи до 30 с, звук і lip-sync. Варто тестувати для драм."
+  },
+  {
+   "t": "2026-11-22T10:00:00+02:00",
+   "slug": "inworld-voice-isolator",
+   "title": "Inworld Voice Isolator злітає 🚀",
+   "text": "Відкрита модель очищення голосу від шуму: +114 лайків на HF за добу, 537 загалом. Для чистої озвучки."
+  },
+  {
+   "t": "2026-11-21T17:00:40+02:00",
+   "slug": "digest",
+   "title": "Оновлення дня готове",
+   "text": "Тихий день: нових відеомоделей немає; додали Soundverse і генератори зображень OpenAI Images 2.6 та Seedream 5.5."
+  },
+  {
+   "t": "2026-11-20T17:00:02+02:00",
+   "slug": "apple-fastframes",
+   "title": "Apple FastFrames злітає 🚀",
+   "text": "Відкрита text-to-video модель Apple: +179 лайків на HF за добу, 455 загалом. Варто глянути для чорнових кадрів."
+  },
+  {
+   "t": "2026-11-20T17:00:02+02:00",
+   "slug": "posewear",
+   "title": "posewear злітає 🚀",
+   "text": "Бібліотека поз, одягу й портретних референсів з промптами: +361 зірка GitHub за добу. Згодиться для образів героїв."
+  },
+  {
+   "t": "2026-11-20T17:00:02+02:00",
+   "slug": "digest",
+   "title": "Оновлення дня готове",
+   "text": "HeyGen Avatar 6 — головний реліз дня; Haru-4B, Apple FastFrames і posewear швидко ростуть на HF і GitHub."
+  },
+  {
+   "t": "2026-11-20T11:03:33+02:00",
+   "slug": "haru-4b",
+   "title": "Haru-4B злітає 🚀",
+   "text": "Відкрита audio-to-audio модель: +1291 лайк на HF за добу, 3,7 тис. загалом. Варто глянути для озвучки."
+  },
+  {
+   "t": "2026-11-20T11:03:33+02:00",
+   "slug": "minimax-h3-image",
+   "title": "MiniMax H3 Image злітає 🚀",
+   "text": "Відкрита 16-Мп модель генерації й редагування зображень; 3 млн завантажень ComfyUI-версії, заміна персонажа."
+  },
+  {
+   "t": "2026-11-20T11:03:33+02:00",
+   "slug": "rea-video",
+   "title": "rea-video злітає 🚀",
+   "text": "Розбирає будь-яке відео по кадрах і пояснює, як повторити; 11,2 тис. зірок GitHub, +240 за ніч."
+  }
+ ],
+ "buzz": [
+  {
+   "source": "youtube",
+   "kind": "new",
+   "title": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)",
+   "author": "Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
+   "thumb": "https://i.ytimg.com/vi/Lu8XtPFV2gw/mqdefault.jpg",
+   "note": "Найсміливіші сценарії Nano Banana 3: шари, точкові правки, перенесення стилю",
+   "metric": "351 тис. переглядів · +61 тис. за добу",
+   "digest": {
+    "tldr": "Огляд нових можливостей генеративної моделі Nano Banana 3 на платформі Higgsfield, що включає точкове редагування, генерацію у 8K, створення SVG та роботу з відеоінпутами. Інструмент демонструє феноменальну точність локальних змін без спотворення решти кадру.",
+    "facts": [
+     "Nano Banana 3 підтримує до 10 вхідних відеокліпів як референс (Nano Banana 2.1 підтримувала лише 1)",
+     "Модель підтримує створення справжніх прозорих PNG з альфа-каналом, векторних SVG та розбиття зображення на окремі шари",
+     "Генерує зображення у роздільній здатності до 8K з можливістю кропу кількох планів 1080p",
+     "Створює мапи глибини (depth map), нормалі поверхонь (surface normals) та семантичну сегментацію з одного фото або панорами 360°"
+    ],
+    "comparison": [
+     {
+      "what": "Точність редагування об'єкта (заміна однієї бляшанки на полиці з 32 іншими напоя",
+      "result": "Nano Banana 3 змінила менше ніж 0.1% пікселів поза об'єктом, тоді як GPT Image 2.6 змінила 20.8%, Nano Banana Pro — 25.8%, а Nano Banana 2.1 — 27.6%"
+     }
+    ],
+    "prompts": [
+     {
+      "text": "Replace the red can with a yellow one called SUNNY. Touch nothing else.",
+      "for": "точкової заміни банки на полиці"
+     },
+     {
+      "text": "Remove the cup and its straw.",
+      "for": "видалення склянки зі столу"
+     },
+     {
+      "text": "A logo for a record label called NIGHT MOTH, as a clean vector.",
+      "for": "генерації векторного логотипа в SVG"
+     },
+     {
+      "text": "Relight this exact frame. Change only the lighting: the house is dark, one hard spotlight from above. 8K.",
+      "for": "зміни освітлення сцени в 8K"
+     },
+     {
+      "text": "Give every sheep its own flat colour, everything else black.",
+      "for": "сегментації та маскування сотень овець"
+     },
+     {
+      "text": "A small Japanese fishing village on a rocky coast in late-afternoon light; a harbour with three boats, a fisherman mending a net, a gate on a rock offshore. 8K. Then crop five shots out of it.",
+      "for": "генерації 8K сцени для нарізки планів"
+     }
+    ],
+    "tips": [
+     "Генеруйте один загальний майстер-план у 8K і нарізайте з нього крупні плани 1080p для ідеальної узгодженості персонажів і оточення.",
+     "Використовуйте розділення на шари з прозорим фоном, щоб легко замінювати рекламні продукти без зміни світла й композиції.",
+     "Змінюйте ракурси та кути камери на основі одного готового кадру для швидкого монтажу розкадрувань."
+    ],
+    "verdict": "Безумовно варто тестувати: ультраточкове редагування без пошкодження сусідніх пікселів, релайтинг і нарізка 8K-кадрів значно спрощують створення узгоджених відеореклам та шорт-драм.",
+    "lang": "en",
+    "model": "gemini-3.8-flash",
+    "made_at": "2026-12-11T10:11:39+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "new",
+   "title": "This Newest AI Model Makes 45-Second Videos in One Shot (HappyWan)",
+   "author": "Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=u5Yb-ekL3hw",
+   "thumb": "https://i.ytimg.com/vi/u5Yb-ekL3hw/mqdefault.jpg",
+   "note": "HappyWan робить 45-секундний ролик за один прохід: показ на прикладах",
+   "metric": "245 тис. переглядів · +29 тис. за добу",
+   "digest": {
+    "tldr": "Огляд нової генеративної відеомоделі HappyWan від Higgsfield, яка здатна створювати узгоджені 45-секундні сюжетні ролики у роздільності 1080p разом із синхронізованим аудіо.",
+    "facts": [
+     "Генерація відео тривалістю до 45 секунд в 1080p з автоматичним звуком і ліпсінком",
+     "Вартість у 2.5 раза нижча за Seedance 2.5",
+     "Підтримка Prev-vis (3D-чернеток) для точного керування камерою та таймінгом",
+     "Збереження узгодженості персонажів за допомогою до 19 референсних зображень",
+     "Порівняння витрат: Magi 2 — 25 кредитів, Seedance 2.5 — 160 кредитів"
+    ],
+    "comparison": [
+     {
+      "what": "Перетворення іграшок на монстрів",
+      "result": "HappyWan надає істотам реалістичні деталі та вагу, а Seedance 2.5 залишає їх схожими на пластикові фігурки."
+     },
+     {
+      "what": "Рекламна зйомка (Steak Commercial)",
+      "result": "HappyWan створює динамічний монтаж і живий закадровий голос, тоді як Seedance 2.5 генерує статичні кадри й штучний звук."
+     },
+     {
+      "what": "Хореографія та балет",
+      "result": "HappyWan зберігає точність складних рухів танцюристів, тоді як Seedance 2.5 втрачає анатомію та логіку монтажу."
+     },
+     {
+      "what": "Аніме-екшн",
+      "result": "HappyWan точно передає масштаб, динаміку камери та кульмінаційні кадри вибуху, відсутні в Seedance 2.5."
+     }
+    ],
+    "prompts": [],
+    "tips": [
+     "Використовуйте прості 3D-чернетки (Previz) для керування ракурсами, рухом камери та склейками.",
+     "Завантажуйте набір референсів персонажів та сцен для стабільності вигляду протягом усього ролика."
+    ],
+    "verdict": "HappyWan є чудовим інструментом для виробництва AI-реклами та короткометражних драм завдяки високій деталізації, тривалості кадру та вбудованому звуку.",
+    "lang": "en",
+    "model": "gemini-3.6-flash",
+    "made_at": "2026-12-08T10:15:32+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "new",
+   "title": "Midjourney V9 Stuns, Nano Banana 3 & a FREE AI Video Fix!",
+   "author": "Theoretically Media",
+   "url": "https://www.youtube.com/watch?v=LTcHXdNneqQ",
+   "thumb": "https://i.ytimg.com/vi/LTcHXdNneqQ/mqdefault.jpg",
+   "note": "Огляд тижня: Midjourney V9, Nano Banana 3 і безкоштовне виправлення AI-відео",
+   "metric": "34 тис. переглядів · +18 тис. за добу",
+   "digest": {
+    "tldr": "У випуску розглядаються великі оновлення Midjourney v9 та Nano Banana 3, безкоштовна локальна утиліта Smoothr для виправлення посмикувань у генераціях відео, а також чутки про реліз Seedance 2.6.",
+    "facts": [
+     "Midjourney v9 отримав режим «thinking mode», живий прев'ю-бар, новий 4K-апскейлер та оновлений інтерфейс з регулюванням ваги стилів повзунками.",
+     "Колишнім платним підписникам Midjourney нараховано 25 безкоштовних генерацій для тестування моделі v9.",
+     "Midjourney v9 на момент релізу не підтримує прямі референси зображень (image attachments) як змінні структури, лише як референси стилю.",
+     "Nano Banana 3 підтримує генерацію прозорих PNG, GIF-анімацій та має суттєво покращене розуміння реальних локацій за координатами.",
+     "Безкоштовна утиліта Smoothr від PROMPTR Studios усуває мікропосмикування у відео Wan 2.1 та Seedance через інтерполяцію дубльованих кадрів (рух 16 fps у контейнері 24 fps).",
+     "Seedance 2.6 очікується на конференції FORCE із тривалістю генерації 45–60 секунд, розширеним лімітом асетів та потенційною підтримкою 4K."
+    ],
+    "comparison": [
+     {
+      "what": "Nano Banana 2 проти Nano Banana 3 (геолокація за GPS-координатами Fisherman's Wh",
+      "result": "Nano Banana 3 видав набагато точніше та фотографічно вивірене зображення реального пірсу в Сан-Франциско, тоді як NB2 відтворив лише приблизний ракурс."
+     },
+     {
+      "what": "Nano Banana 2 проти Nano Banana 3 (кінематографічна сцена в дайнері)",
+      "result": "Nano Banana 3 точніше виконав фізику (напис OPEN повернутий на вулицю), але NB2 зберіг глибшу текстуру й атмосферу; кадр NB3 виглядає більш стерильним і пласким."
+     }
+    ],
+    "prompts": [
+     {
+      "text": "action pose, female futuristic assassin with short red hair, wearing a sleek black cyber suit with glossy armor plates, holding a double sided katana and leaping off a building in a neon-lit cyberpunk city, rainy night, holographic billboards, glowing signs in kanji, wet reflective streets, electric wires overhead, moody atmosphere, comic book art style, high contrast lighting",
+      "for": "Midjourney v9 thinking mode test"
+     },
+     {
+      "text": "Show me what is happening at 37.81° N, -122.42° W",
+      "for": "Nano Banana 3 GPS coordinates test"
+     },
+     {
+      "text": "Create an image of a pelican riding a bike, ensure absolute realism",
+      "for": "Nano Banana 3 photorealism test"
+     },
+     {
+      "text": "an underwater photo of a dark haired woman slightly crouched, hair flowing up, the scene is a well kept 90s bedroom completely submersed in water, she is wearing jeans and a black sweater, dark blue walls, plush red carpet, 80s laptop, wicker white table, hazy high iso, white light through window",
+      "for": "Nano Banana 3 underwater bedroom test"
+     },
+     {
+      "text": "A weary long-haul truck driver, mid-50s, sitting alone in a rain-soaked roadside diner at 2AM along I-70 in rural Kansas... buzzing overhead fluorescents... neon 'OPEN' sign reflected in the wet window glass... Edward Hopper filtered through Roger Deakins.",
+      "for": "Cinematography roadside diner test"
+     }
+    ],
+    "tips": [
+     "Використовуйте Smoothr для обробки згенерованих кліпів Wan/Seedance замість повторної дорогої генерації, щоб прибрати ривки 16 fps.",
+     "У новому інтерфейсі Midjourney v9 комбінуйте готові профілі персоналізації та стилі за допомогою повзунків замість довгих описових промптів.",
+     "Застосовуйте Nano Banana 3 як пошаровий редактор для підготовки складних розкадровок і багатокутових ключових кадрів перед запуском Image-to-Video."
+    ],
+    "verdict": "Однозначно варто протестувати: Midjourney v9 забезпечує чудовий художній концепт-арт із 4K-апскейлом, а Smoothr вирішує критичну проблему посмикування кадрів у відеогенераторах.",
+    "lang": "en",
+    "model": "gemini-3.8-flash",
+    "made_at": "2026-12-12T17:06:48+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "new",
+   "title": "HappyWan is 2.5x Cheaper Than Seedance 2.5 - Is It Better?",
+   "author": "Dan Kieft",
+   "url": "https://www.youtube.com/watch?v=ipL474G8HrY",
+   "thumb": "https://i.ytimg.com/vi/ipL474G8HrY/mqdefault.jpg",
+   "note": "HappyWan у 2,5 раза дешевший за Seedance 2.5: порівняння на однакових промптах",
+   "metric": "91 тис. переглядів · +3 тис. за добу",
+   "digest": {
+    "tldr": "Огляд нової нейромережі HappyWan (Black Falcon), яка створює відео тривалістю до 45 секунд у 1080p і є в 2,5 раза дешевшою за Seedance 2.5, хоч і генерує повільніше.",
+    "facts": [
+     "Генерація відео до 45 секунд у роздільності 1080p",
+     "Підтримка до 70 референсів (50 зображень, 10 відео, 10 аудіо)",
+     "Вартість генерації: 6.25 кредитів/сек у HappyWan проти 16 кредитів/сек у Seedance 2.5",
+     "Базова частота кадрів — 24 FPS, генерація займає понад 20 хвилин"
+    ],
+    "comparison": [
+     {
+      "what": "AI-анімація",
+      "result": "HappyWan виграв завдяки живописному стилю та природній мікроекспресії персонажів"
+     },
+     {
+      "what": "Багато референсів (Pre-viz chase)",
+      "result": "HappyWan краще дотримується складних візуальних референсів та руху камери"
+     },
+     {
+      "what": "Точність промпту (зміна ракурсів)",
+      "result": "Seedance 2.5 краще виконав інструкції щодо складних змін ракурсів камери"
+     },
+     {
+      "what": "Фізика та емоції",
+      "result": "HappyWan демонструє реалістичнішу фізику об'єктів та сильнішу акторську гру персонажів"
+     }
+    ],
+    "prompts": [
+     {
+      "text": "GOAL: Military action thriller, 30 seconds, one take of twelve shots with eleven hard cuts, 2.39:1 anamorphic, real speed...",
+      "for": "Cinematic military action scene"
+     },
+     {
+      "text": "GOAL: A 30-second mockumentary clip in one continuous handheld take: Dan walks across a huge city scramble crossing while an absurd stream of calm pass-byers...",
+      "for": "Multiple reference crowd test"
+     },
+     {
+      "text": "GOAL: One continuous 30-second one-take first-person chase, no cuts: the camera IS the eyes of a bun vendor chasing a street girl who has just stolen a steamed bun...",
+      "for": "Pre-viz animation chase sequence"
+     },
+     {
+      "text": "GOAL: Comedy scene, 25 seconds, one continuous shot. Summer 1987, an American parking lot. A man and a woman by a black car bicker about whether Muhammad Ali or Mike Tyson would fight...",
+      "for": "Dialogue with audio input reference"
+     }
+    ],
+    "tips": [
+     "Використовуйте інструмент FPS Boost (30 FPS), щоб прибрати смиканість відео 24 FPS",
+     "Комбінуйте найкращі кадри з HappyWan та Seedance 2.5 під час монтажу складних екшн-сцен",
+     "Завантажуйте окремий аудіофайл замість відео з голосом для кращої синхронізації діалогів"
+    ],
+    "verdict": "HappyWan однозначно варто тестувати для коротких реклам та драм завдяки вищій кінематографічності, мікроекспресії та в 2.5 раза нижчій ціні.",
+    "lang": "en",
+    "model": "gemini-3.6-flash",
+    "made_at": "2026-12-08T10:16:48+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "new",
+   "title": "I Tested Nano Banana 3 vs GPT Image 2.6",
+   "author": "Code Bear",
+   "url": "https://www.youtube.com/watch?v=Xg5lSJOPdKc",
+   "thumb": "https://i.ytimg.com/vi/Xg5lSJOPdKc/mqdefault.jpg",
+   "note": "Nano Banana 3 проти GPT Image 2.6: текст, обличчя, правки",
+   "metric": "64 тис. переглядів · +1 тис. за добу",
+   "digest": {
+    "tldr": "Відео оцінює Nano Banana 3 у 14 тестах на редагування, деталізацію та консистентність. Модель чудово працює з пошаровим редагуванням і персонажами, але схильна помилятися у підрахунку елементів і розмивати деталі при 8K.",
+    "facts": [
+     "Nano Banana 3 генерує зображення нативно в 1K/2K з апскейлом до 4K та 8K",
+     "Підтримує до 14 референсних зображень одночасно",
+     "Ціна в API: від $0.0336 (1K) до $0.3402 (8K) за зображення",
+     "В Higgsfield вартість становить від 1.25 кредитів (1K) до 11 кредитів (8K)",
+     "Усі зображення маркуються SynthID та C2PA Content Credentials"
+    ],
+    "comparison": [
+     {
+      "what": "Прозорий фоновий стікер",
+      "result": "Нічия: обидві моделі згенерували якісний PNG із прозорим тлом"
+     },
+     {
+      "what": "Генерація повноцінного SVG",
+      "result": "Nano Banana 3 перемогла, зберігши вшиті шрифти та текст уздовж кривої"
+     },
+     {
+      "what": "Точність редагування в масці",
+      "result": "Nano Banana 3 змінила лише об'єкт у масці, зберігши 99.9% пікселів довкола"
+     },
+     {
+      "what": "Консистентність персонажа",
+      "result": "Nano Banana 3 зберегла всі деталі робота (око, шарф, цифру 7) у 3 різних сценах"
+     },
+     {
+      "what": "Переклад тексту зі збереженням верстки",
+      "result": "Nano Banana 3 точно переклала дошку меню на японську без зсуву цін"
+     },
+     {
+      "what": "Точність лічби (17 свічок)",
+      "result": "Обидві програли: Nano Banana 3 видала 18 свічок, GPT-Image — 14"
+     }
+    ],
+    "prompts": [
+     {
+      "text": "bear mascot",
+      "for": "generation of bear sticker"
+     },
+     {
+      "text": "white die-cut edge",
+      "for": "die-cut edge for sticker"
+     },
+     {
+      "text": "clear background",
+      "for": "transparent PNG output"
+     },
+     {
+      "text": "retro conference poster",
+      "for": "SVG poster design"
+     },
+     {
+      "text": "curved badge",
+      "for": "curved text element on poster"
+     },
+     {
+      "text": "free entry",
+      "for": "badge text string"
+     }
+    ],
+    "tips": [
+     "Для точного локального редагування використовуйте інструмент маскування або текстовий промпт із назвою об'єкта",
+     "Зберігайте постери в форматі SVG для подальшого редагування текстів і шрифтів",
+     "Використовуйте до 14 референсів для збереження деталей персонажів між кадрами"
+    ],
+    "verdict": "Варто тестувати для підготовки консистентних персонажів, пошарової графіки та SVG-макетів у рекламних AI-відео.",
+    "lang": "en",
+    "model": "gemini-3.6-flash",
+    "made_at": "2026-12-09T17:06:42+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "guide",
+   "title": "CapCut ChatGPT Plugin – Create Realistic AI Influencers with Seedance 2.5",
+   "author": "Eigi and AI",
+   "url": "https://www.youtube.com/watch?v=FHw9-4z4in0",
+   "thumb": "https://i.ytimg.com/vi/FHw9-4z4in0/mqdefault.jpg",
+   "note": "Як у CapCut через плагін ChatGPT зробити реалістичного AI-інфлюенсера на Seedance 2.5",
+   "metric": "32 тис. переглядів · +99 тис. за добу",
+   "digest": {
+    "tldr": "Огляд плагіна CapCut для ChatGPT, який дозволяє створювати узгодженого AI-інфлюенсера, генерувати 30-секундні розмовні відео через модель Seedance 2.5 та редагувати проєкт прямо через текстові промпти в чаті.",
+    "facts": [
+     "Відеомодель: Seedance 2.5 для створення 30-секундних вертикальних розмовних відео (talking head)",
+     "Роздільна здатність відео: підтримка до 1080p (також доступно 720p)",
+     "Вартість у кредитах: 2750 кредитів за 30-секундне відео у 1080p, 70 кредитів за генерацію 3 зображень",
+     "Інтеграція: керування монтажним столом CapCut (гучність музики, автосубтитри, додавання кліпів) текстовими командами в ChatGPT",
+     "Функція багаторазових навичок (Skill Creator) дозволяє зберегти AI-персонажа та викликати його в нових чатах без повторного завантаження референсів"
+    ],
+    "comparison": [],
+    "prompts": [
+     {
+      "text": "Use CapCut and Seedance 2.5 to generate one 30-second vertical walking-vlog with Seedance 2.5 at 1080p, vertical 9:16 based on Emma and the house reference images. Put it on the CapCut project and open it in CapCut.",
+      "for": "генерація 30-секундного розмовного влогу інфлюенсера"
+     },
+     {
+      "text": "adjust the background music clip with a lower volume fitting to the video clip",
+      "for": "автоматичне зниження гучності фонової музики"
+     },
+     {
+      "text": "Use Emma-vlog style guide to generate one vertical 9:16 still image in CapCut of Emma on her first visit to a New York farmers market.",
+      "for": "генерація фото через збережену навичку"
+     }
+    ],
+    "tips": [
+     "Зберігайте узгодженого персонажа як окремий скіл (Skill), щоб не завантажувати референсні фото вручну в кожному новому діалозі.",
+     "Коригуйте баланс звуку фонової музики та закадрового голосу звичайними текстовими промптами до плагіна."
+    ],
+    "verdict": "Так, інструмент чудово підходить для AI-драм та реклами завдяки високій узгодженості персонажа, реалістичній синхронізації губ та можливості монтувати відео промптами.",
+    "lang": "en",
+    "model": "gemini-3.8-flash",
+    "made_at": "2026-12-12T17:07:45+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "guide",
+   "title": "Stop Regenerating AI Videos! CapCut Web + Seedance 2.5 Flash",
+   "author": "Keibron Studio",
+   "url": "https://www.youtube.com/watch?v=OMJrPhPAQk0",
+   "thumb": "https://i.ytimg.com/vi/OMJrPhPAQk0/mqdefault.jpg",
+   "note": "Як правити кліп Seedance 2.5 Flash у CapCut Web замість нових генерацій",
+   "metric": "55 тис. переглядів · +30 тис. за добу",
+   "digest": {
+    "tldr": "Відео демонструє воркфлоу створення рекламного ролика товару за допомогою моделі Seedance 2.5 Flash у CapCut Web та точкового ШІ-редагування окремих дефектів замість повної перегенерації сцен.",
+    "facts": [
+     "Seedance 2.5 Flash генерує відео приблизно на 35% дешевше, ніж Seedance 2.5, з вищою якістю за версії 2.0 Mini / 2.0 Fast",
+     "Генерація 10-секундного шоту 720p (16:9) у Seedance 2.5 Flash коштує 150 кредитів",
+     "Точкове видалення об'єкта через 'Edit with AI' (Seedance 2.0 Mini) тривало 3 хв 51 с та коштувало 132 кредити",
+     "Швидкі правки через EditPilot у CapCut Desktop (колір, пуш-ін камери) коштують по 9 кредитів і займають менше 10 секунд",
+     "CapCut Space дозволяє синхронізувати референси та асети між мобільним додатком, десктопом та вебом"
+    ],
+    "comparison": [
+     {
+      "what": "Генерація 10-секундного шоту 720p (Seedance 2.5 проти Seedance 2.5 Flash)",
+      "result": "Seedance 2.5 витратив 280 кредитів, тоді як Seedance 2.5 Flash — 150 кредитів (економія 46.4% у тесті)"
+     },
+     {
+      "what": "Виправлення шоту: повна перегенерація Flash проти точкового 'Edit with AI'",
+      "result": "Точкове редагування зберегло всю композицію та обійшлося в 132 кредити замість 150 за повторну генерацію"
+     }
+    ],
+    "prompts": [
+     {
+      "text": "Using the attached reference image, create a premium cinematic product commercial for this exact unbranded matte-black desk lamp. A slow smooth dolly-in across a warm minimalist wooden desk, soft window light, natural shadows and subtle reflections. Preserve the lamp's geometry, proportions, finish and color. Photorealistic, restrained, stable camera motion, no text, logos or watermark, 16:9 composition.",
+      "for": "Shot 01: Hero reveal лампи"
+     },
+     {
+      "text": "Use the same reference lamp. A controlled lateral macro tracking shot across the lamp's base and arm, realistic metal texture, soft highlights, shallow depth of field. Maintain the exact product design and finish, no deformation, no flicker, no text or logos, 16:9.",
+      "for": "Shot 02: Макро-деталі лампи"
+     },
+     {
+      "text": "Use the same reference lamp in a clean modern workspace, transitioning from soft ambient daylight to a cozy warm glow as the lamp illuminates the desk. Smooth camera slide, realistic lighting and shadows, consistent lamp design, no people, no text or logos, 16:9.",
+      "for": "Shot 03: Лайфстайл сцена з увімкненням"
+     },
+     {
+      "text": "Remove the green plant and its ceramic pot from the desk throughout the entire selected video. Naturally reconstruct the background and wooden desk where the plant was located. Preserve the exact black desk lamp design, books, original camera movement, lighting, shadows and composition. Maintain temporal consistency, with no flickering or deformation. Do not change anything else.",
+      "for": "Точкове видалення рослини з шоту"
+     }
+    ],
+    "tips": [
+     "Використовуйте одне й те саме референсне зображення в кожному промпті для збереження консистентності продукту",
+     "Не перегенеровуйте всю сцену заради однієї правки — використовуйте 'Edit with AI' для видалення зайвих елементів",
+     "Для коригування світла або масштабування використовуйте швидкі інструменти монтажу та EditPilot замість ШІ-відеомоделей"
+    ],
+    "verdict": "Однозначно варто тестувати: зв'язка Seedance 2.5 Flash та точкового інпафарбування/редагування суттєво економить кредити й час при комерційному виробництві реклами.",
+    "lang": "en",
+    "model": "gemini-3.8-flash",
+    "made_at": "2026-12-12T17:08:30+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "guide",
+   "title": "If You Want Consistent AI Characters, Watch This",
+   "author": "Tao Prompts",
+   "url": "https://www.youtube.com/watch?v=40_amJqDR6U",
+   "thumb": "https://i.ytimg.com/vi/40_amJqDR6U/mqdefault.jpg",
+   "note": "Як тримати одне обличчя героя в усіх кадрах: референси і структура промпту",
+   "metric": "48 тис. переглядів · +5 тис. за добу",
+   "digest": {
+    "tldr": "Замість пласких суцільних чаршитів автор пропонує генерувати окремі референси голови та безголового костюма, перетворювати їх на 360° turnaround-відео та подавати як відеореференси в генератор сцен. Це дозволяє досягти безпрецедентної консистентності персонажів, зачісок і деталей одягу в динамічних сценах.",
+    "facts": [
+     "Використовується платформа OpenArt з моделлю генерації зображень Seedream 5.5",
+     "Для 360° обльотів (turnarounds) використовується відеомодель MAGI-2 (3:4, 1080p, 10–11 секунд)",
+     "Для фінальних динамічних AI-сцен застосовується модель Seedance 2.5",
+     "Генерація вихідних 3-колонкових референсів виконується у співвідношенні 16:9 та роздільності 2K",
+     "Ліміт загальної тривалості референсних відео в OpenArt становить близько 30 секунд"
+    ],
+    "comparison": [
+     {
+      "what": "MAGI-2 проти Seedance 2.5",
+      "result": "MAGI-2 точніше тримає мікронюанси зовнішності (пасма волосся, тату) від кадру до кадру під час обертання, тоді як Seedance 2.5 краще розуміє фізику динамічних сцен і взаємодію в просторі"
+     }
+    ],
+    "prompts": [
+     {
+      "text": "Generate a realistic video of the woman in @image1 slowly turning in a full circle on the spot. Calm and natural, like a real camera test shot outdoors. Use @image1 as the reference for her face, hair, skin and tattoos. The left panel is her front, the center panel is the left side of her face, the right panel is her back. Show one single woman in one full-frame shot, do not show three panels. Framed from the collarbone up, her head centered and the same size for the whole shot, with both hair buns visible at all times. Subtle natural movement only. The tassels and the two long tails swing a little as she turns and then settle. A few loose strands move slightly. Natural skin texture stays visible. One continuous shot, no cuts. Smooth, steady motion with no jitter or flicker. Her face, hair, tattoos, skin tone and proportions stay exactly the same as in @image1 from every angle. Do not change, smooth or beautify her face. No clothing in frame. No text. No music. No sound.",
+      "for": "360-градусний turnaround голови та обличчя персонажа"
+     },
+     {
+      "text": "Generate a set of real photos of one complete outfit worn by a headless figure, laid out in three equal columns. A woman's body is inside the clothes and fills them naturally: average height, slim, athletic build. The head and neck are completely absent, as if erased. Above the collar there is only empty background, with clear space between the top of the outfit and the top edge of the frame. The image is NOT cropped at the neck. Both hands are visible and empty, with the same light golden skin tone as the woman in @image1. Plain empty grey barren outdoor background. Soft, even, flat diffuse lighting. Shot on 35mm film.",
+      "for": "Трьохвидовий референс костюма без голови"
+     }
+    ],
+    "tips": [
+     "Генеруйте окремо референс голови (від ключиць угору) і окремо костюм на тілі без голови, щоб ШІ не змішував деталі.",
+     "Прискорюйте 10-секундні turnaround-відео удвічі (2x speed) до 5 секунд, щоб поміститися в загальний ліміт 30 секунд при завантаженні кількох референсів персонажів та їхніх костюмів."
+    ],
+    "verdict": "Обов'язково для тестування у виробництві AI-серіалів та реклами, оскільки метод вирішує головну проблему дрифту обличчя та деталей костюма при русі камери.",
+    "lang": "en",
+    "model": "gemini-3.8-flash",
+    "made_at": "2026-12-11T10:15:48+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "guide",
+   "title": "Nano Banana 3 Tutorial for Beginners",
+   "author": "Kevin Stratvert",
+   "url": "https://www.youtube.com/watch?v=RUnmuAvYsqM",
+   "thumb": "https://i.ytimg.com/vi/RUnmuAvYsqM/mqdefault.jpg",
+   "note": "Nano Banana 3 з нуля: інтерфейс, правки частин кадру, корисні промпти",
+   "metric": "63 тис. переглядів · +13 тис. за добу",
+   "digest": {
+    "tldr": "Відео демонструє роботу моделі генерації зображень Nano Banana 3 в Gemini, показуючи точкове редагування об'єктів, ізоляцію елементів на прозорий фон та створення власних повторюваних стилів бренду.",
+    "facts": [
+     "Модель Nano Banana 3 інтегрована в інтерфейс Gemini на gemini.google.com",
+     "Функція Select автоматично сегментує згенероване зображення на окремі об'єкти для редагування",
+     "Підтримується точне перефарбовування елементів за HEX-кодами кольорів",
+     "Модель дозволяє редагувати текст на зображенні зі збереженням шрифту та кольору",
+     "Можливість ізолювати об'єкт безпосередньо на прозорий фон для експорту в презентації",
+     "Розділ Library дозволяє зберігати власні стилі з референсами й палітрами та викликати їх через @"
+    ],
+    "comparison": [],
+    "prompts": [
+     {
+      "text": "Create a vertical 4:5 launch poster for the Kevin Cookie Company. Put the headline \"Meet Salted Caramel\" at the top. Show one large salted caramel cookie beside a cream-colored cookie box on a warm beige counter. Use soft afternoon light and leave some empty space along the bottom. Use only the headline as text.",
+      "for": "вертикальний рекламний постер печива"
+     },
+     {
+      "text": "Replace \"Salted Caramel\" with \"Caramel Crush\". Keep the same font, color, and placement. Leave \"Meet\"",
+      "for": "заміна тексту заголовка на постері"
+     },
+     {
+      "text": "Isolate the cookie on a transparent background. Keep its shape, texture, and lighting. Remove the box, text.",
+      "for": "ізоляція печива на прозорому фоні"
+     },
+     {
+      "text": "Create an image using @kcc a square social post with two salted caramel cookies beside the box. Show one cookie broken open and leave out the text.",
+      "for": "квадратний пост у збереженому стилі бренду"
+     }
+    ],
+    "tips": [
+     "Використовуйте інструмент Select для вибіркового перефарбовування або видалення зайвих елементів без перегенерації всього зображення.",
+     "Зберігайте брендові кольори, асети та референси в Styles (Library), щоб легко підтримувати консистентність стилю за допомогою тегу @."
+    ],
+    "verdict": "Інструмент дуже корисний для рекламних креативів завдяки сегментації об'єктів, точній заміні тексту та функції створення консистентних стилів бренду.",
+    "lang": "en",
+    "model": "gemini-3.8-flash",
+    "made_at": "2026-12-11T10:12:47+0200"
+   }
+  },
+  {
+   "source": "youtube",
+   "kind": "guide",
+   "title": "One Video, Many Languages – ElevenLabs Dub & Sync",
+   "author": "Eigi and AI",
+   "url": "https://www.youtube.com/watch?v=j3UQdHnh20o",
+   "thumb": "https://i.ytimg.com/vi/j3UQdHnh20o/mqdefault.jpg",
+   "note": "Як ElevenLabs Dub & Sync перекладає одне відео кількома мовами з липсинком",
+   "metric": "163 тис. переглядів · +206 за добу",
+   "digest": {
+    "tldr": "Огляд та тестування функції Dub & Sync від ElevenLabs, яка автоматично перекладає відео, клонує оригінальні голоси з емоціями та генерує точний ліпсінк під різні мови.",
+    "facts": [
+     "Інструмент: ElevenLabs Dub & Sync (платформа ElevenCreative)",
+     "Підтримує завантаження вихідного відео тривалістю до 2 хвилин",
+     "Дозволяє генерувати дубляж одночасно на декілька мов (до 11 мов за один раз)",
+     "Автоматично підлаштовує рухи губ (lip-sync) під нову мову озвучення",
+     "Зберігає тембр голосу, інтонації та емоції оригінальних акторів",
+     "Тест дубляжу на 3 мови для 23-секундного кліпу потребував 22.7K кредитів"
+    ],
+    "comparison": [],
+    "prompts": [],
+    "tips": [
+     "Використовуйте лише ті відео та голоси, на які маєте прямий дозвіл автора",
+     "Зберігайте позначки штучного інтелекту (AI labels) та водяні знаки згідно з правилами платформи"
+    ],
+    "verdict": "Інструмент обов'язковий до тестування для масштабування AI-реклами та драм на міжнародні ринки без необхідності окремо перезнімати ліпсінк.",
+    "lang": "en",
+    "model": "gemini-3.8-flash",
+    "made_at": "2026-12-09T17:24:42+0200"
+   }
+  }
+ ]
+}
