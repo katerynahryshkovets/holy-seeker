@@ -1,0 +1,1006 @@
+{
+ "updated_at": "2026-12-18T17:13+02:00",
+ "boards": {
+  "i2v": {
+   "label": "Відео з кадру",
+   "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
+   "size": 46
+  },
+  "t2v": {
+   "label": "Відео з тексту",
+   "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+   "size": 44
+  },
+  "t2i": {
+   "label": "Зображення з тексту",
+   "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+   "size": 86
+  },
+  "edit": {
+   "label": "Редагування зображень",
+   "url": "https://artificialanalysis.ai/image/leaderboard/editing",
+   "size": 61
+  },
+  "tts": {
+   "label": "Озвучка",
+   "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+   "size": 111
+  }
+ },
+ "models": [
+  {
+   "model": "eleven-v3",
+   "name": "ElevenLabs v3",
+   "modality": "audio",
+   "unit": "1k_chars",
+   "usd": 0.198,
+   "note": "",
+   "specs": {},
+   "speed": null,
+   "speed_note": "≈5.7 с (тестовий замір)",
+   "quality": {
+    "tts": {
+     "elo": 1197,
+     "rank": 25,
+     "of": 111,
+     "as": "Eleven v3"
+    }
+   }
+  },
+  {
+   "model": "eleven-v3-dialogue",
+   "name": "ElevenLabs v3 Dialogue",
+   "modality": "audio",
+   "unit": "1k_chars",
+   "usd": 0.198,
+   "note": "",
+   "specs": {},
+   "speed": null,
+   "speed_note": "≈38.4 с (тестовий замір)",
+   "quality": {
+    "tts": {
+     "elo": 1197,
+     "rank": 25,
+     "of": 111,
+     "as": "Eleven v3"
+    }
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-lite-image",
+   "name": "Nano Banana 2 Lite",
+   "modality": "image",
+   "unit": "image",
+   "usd": 0.034,
+   "note": "1K",
+   "specs": {
+    "res": [
+     "1K"
+    ]
+   },
+   "speed": null,
+   "speed_note": null,
+   "quality": {
+    "t2i": {
+     "elo": 1109,
+     "rank": 24,
+     "of": 86,
+     "as": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)"
+    },
+    "edit": {
+     "elo": 1052,
+     "rank": 44,
+     "of": 61,
+     "as": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)"
+    }
+   }
+  },
+  {
+   "model": "gemini-nano-banana-3",
+   "name": "Nano Banana 3",
+   "modality": "image",
+   "unit": "image",
+   "usd": 0.037,
+   "note": "1K",
+   "specs": {
+    "res": [
+     "1K",
+     "2K",
+     "4K",
+     "8K"
+    ]
+   },
+   "speed": {
+    "median_s": 22,
+    "p90_s": 55,
+    "n": 106
+   },
+   "speed_note": null,
+   "quality": {
+    "t2i": {
+     "elo": 1213,
+     "rank": 5,
+     "of": 86,
+     "as": "Nano Banana 3"
+    },
+    "edit": {
+     "elo": 1189,
+     "rank": 6,
+     "of": 61,
+     "as": "Nano Banana 3"
+    }
+   }
+  },
+  {
+   "model": "wavespeed/seedream-4.5",
+   "name": "Seedream 4.5",
+   "modality": "image",
+   "unit": "image",
+   "usd": 0.04,
+   "note": "",
+   "specs": {
+    "res": [
+     "2K",
+     "4K"
+    ]
+   },
+   "speed": null,
+   "speed_note": "≈9 с (тестовий замір)",
+   "quality": {
+    "t2i": {
+     "elo": 1031,
+     "rank": 38,
+     "of": 86,
+     "as": "Seedream 4.5"
+    },
+    "edit": {
+     "elo": 1039,
+     "rank": 49,
+     "of": 61,
+     "as": "Seedream 4.5"
+    }
+   }
+  },
+  {
+   "model": "gpt-image-2",
+   "name": "GPT Image 2",
+   "modality": "image",
+   "unit": "image",
+   "usd": 0.053,
+   "note": "якість medium",
+   "specs": {},
+   "speed": {
+    "median_s": 63,
+    "p90_s": 105,
+    "n": 736
+   },
+   "speed_note": null,
+   "quality": {
+    "t2i": {
+     "elo": 1198,
+     "rank": 7,
+     "of": 86,
+     "as": "GPT Image 2 (high)"
+    },
+    "edit": {
+     "elo": 1145,
+     "rank": 16,
+     "of": 61,
+     "as": "GPT Image 2 (high)"
+    }
+   }
+  },
+  {
+   "model": "gpt-image-2.5-flare",
+   "name": "GPT Image 2.5 Flare",
+   "modality": "image",
+   "unit": "image",
+   "usd": 0.053,
+   "note": "якість medium",
+   "specs": {},
+   "speed": null,
+   "speed_note": null,
+   "quality": {
+    "t2i": {
+     "elo": 1213,
+     "rank": 4,
+     "of": 86,
+     "as": "GPT Image 2.5 Flare (max)"
+    },
+    "edit": {
+     "elo": 1189,
+     "rank": 5,
+     "of": 61,
+     "as": "GPT Image 2.5 Flare (max)"
+    }
+   }
+  },
+  {
+   "model": "gpt-image-2.5-sunburst",
+   "name": "GPT Image 2.5 Sunburst",
+   "modality": "image",
+   "unit": "image",
+   "usd": 0.053,
+   "note": "якість medium",
+   "specs": {},
+   "speed": {
+    "median_s": 29,
+    "p90_s": 44,
+    "n": 78
+   },
+   "speed_note": null,
+   "quality": {
+    "t2i": {
+     "elo": 1227,
+     "rank": 3,
+     "of": 86,
+     "as": "GPT Image 2.5 Sunburst (max)"
+    },
+    "edit": {
+     "elo": 1206,
+     "rank": 4,
+     "of": 61,
+     "as": "GPT Image 2.5 Sunburst (max)"
+    }
+   }
+  },
+  {
+   "model": "gemini-3.1-flash-image",
+   "name": "Nano Banana 2",
+   "modality": "image",
+   "unit": "image",
+   "usd": 0.069,
+   "note": "1K",
+   "specs": {
+    "res": [
+     "512",
+     "1K",
+     "2K",
+     "4K"
+    ]
+   },
+   "speed": null,
+   "speed_note": null,
+   "quality": {
+    "t2i": {
+     "elo": 1145,
+     "rank": 16,
+     "of": 86,
+     "as": "Nano Banana 2 (Gemini 3.1 Flash Image)"
+    },
+    "edit": {
+     "elo": 1128,
+     "rank": 21,
+     "of": 61,
+     "as": "Nano Banana 2 (Gemini 3.1 Flash Image)"
+    }
+   }
+  },
+  {
+   "model": "gemini-3-pro-image",
+   "name": "Nano Banana Pro",
+   "modality": "image",
+   "unit": "image",
+   "usd": 0.14,
+   "note": "1K",
+   "specs": {
+    "res": [
+     "1K",
+     "2K",
+     "4K"
+    ]
+   },
+   "speed": {
+    "median_s": 24,
+    "p90_s": 63,
+    "n": 19
+   },
+   "speed_note": null,
+   "quality": {
+    "t2i": {
+     "elo": 1117,
+     "rank": 21,
+     "of": 86,
+     "as": "Nano Banana Pro (Gemini 3 Pro Image)"
+    },
+    "edit": {
+     "elo": 1114,
+     "rank": 27,
+     "of": 61,
+     "as": "Nano Banana Pro (Gemini 3 Pro Image)"
+    }
+   }
+  },
+  {
+   "model": "music-v2.5",
+   "name": "ElevenLabs Music v2.5",
+   "modality": "audio",
+   "unit": "min",
+   "usd": 0.325,
+   "note": "",
+   "specs": {
+    "max_sec": 300
+   },
+   "speed": {
+    "median_s": 10,
+    "p90_s": 19,
+    "n": 23
+   },
+   "speed_note": "≈15 с (тестовий замір)",
+   "quality": null
+  },
+  {
+   "model": "wavespeed/magi-2",
+   "name": "Magi-2",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.08,
+   "note": "",
+   "specs": {
+    "max_sec": 30,
+    "refs": 10,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": "≈707 с (тестовий замір)",
+   "quality": {
+    "i2v": {
+     "elo": 1156,
+     "rank": 5,
+     "of": 46,
+     "as": "MAGI-2"
+    },
+    "t2v": {
+     "elo": 1149,
+     "rank": 11,
+     "of": 44,
+     "as": "MAGI-2"
+    }
+   }
+  },
+  {
+   "model": "wavespeed/seedance-2.0-mini-turbo",
+   "name": "Seedance 2.0 Mini Turbo",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.08,
+   "note": "720p",
+   "specs": {
+    "max_sec": 15,
+    "res": [
+     "720p",
+     "1080p"
+    ],
+    "refs": 9,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": null,
+   "quality": null
+  },
+  {
+   "model": "gemini-omni-1.1-flash",
+   "name": "Gemini Omni Flash 1.1",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.101,
+   "note": "720p",
+   "specs": {
+    "max_sec": 10,
+    "res": [
+     "360p",
+     "720p",
+     "1080p"
+    ],
+    "refs": 6,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": "≈29–34 с (тестовий замір)",
+   "quality": {
+    "i2v": {
+     "elo": 1043,
+     "rank": 28,
+     "of": 46,
+     "as": "Gemini Omni Flash 1.1"
+    },
+    "t2v": {
+     "elo": 1120,
+     "rank": 20,
+     "of": 44,
+     "as": "Gemini Omni Flash 1.1"
+    }
+   }
+  },
+  {
+   "model": "wavespeed/seedance-2.0-fast-turbo",
+   "name": "Seedance 2.0 Fast Turbo",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.12,
+   "note": "720p",
+   "specs": {
+    "max_sec": 15,
+    "res": [
+     "720p",
+     "1080p"
+    ],
+    "refs": 9,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": null,
+   "quality": null
+  },
+  {
+   "model": "wavespeed/seedance-2.0-mini",
+   "name": "Seedance 2.0 Mini",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.12,
+   "note": "720p",
+   "specs": {
+    "max_sec": 15,
+    "res": [
+     "480p",
+     "720p",
+     "1080p",
+     "4k"
+    ],
+    "refs": 9,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": {
+    "median_s": 151,
+    "p90_s": 257,
+    "n": 293
+   },
+   "speed_note": "≈92–133 с (тестовий замір)",
+   "quality": null
+  },
+  {
+   "model": "wavespeed/kling-v3.0-std",
+   "name": "Kling v3.0 Standard",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.126,
+   "note": "зі звуком",
+   "specs": {
+    "max_sec": 15,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": "≈44–85 с (тестовий замір)",
+   "quality": null
+  },
+  {
+   "model": "wavespeed/happywan-prime",
+   "name": "HappyWan Prime",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.14,
+   "note": "720p",
+   "specs": {
+    "max_sec": 45,
+    "res": [
+     "480p",
+     "720p",
+     "1080p"
+    ],
+    "refs": 50,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": {
+    "median_s": 166,
+    "p90_s": 362,
+    "n": 125
+   },
+   "speed_note": "≈390 с (тестовий замір)",
+   "quality": null
+  },
+  {
+   "model": "wavespeed/seedance-2.0-turbo",
+   "name": "Seedance 2.0 Turbo",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.14,
+   "note": "720p",
+   "specs": {
+    "max_sec": 15,
+    "res": [
+     "720p",
+     "1080p"
+    ],
+    "refs": 9,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": null,
+   "quality": null
+  },
+  {
+   "model": "wavespeed/seedance-2.5-flash-turbo",
+   "name": "Seedance 2.5 Flash Turbo",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.14,
+   "note": "720p",
+   "specs": {
+    "max_sec": 30,
+    "res": [
+     "720p",
+     "1080p"
+    ],
+    "refs": 10,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": "≈122 с (тестовий замір)",
+   "quality": null
+  },
+  {
+   "model": "wavespeed/kling-v3.0-pro",
+   "name": "Kling v3.0 Pro",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.168,
+   "note": "зі звуком",
+   "specs": {
+    "max_sec": 15,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": null,
+   "quality": {
+    "i2v": {
+     "elo": 1000,
+     "rank": 34,
+     "of": 46,
+     "as": "Kling 3.0 1080p (Pro)"
+    },
+    "t2v": {
+     "elo": 1000,
+     "rank": 32,
+     "of": 44,
+     "as": "Kling 3.0 1080p (Pro)"
+    }
+   }
+  },
+  {
+   "model": "argolink/seedance-2.5",
+   "name": "Seedance 2.5",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.196,
+   "note": "720p",
+   "specs": {
+    "max_sec": 30,
+    "res": [
+     "480p",
+     "720p",
+     "1080p",
+     "4k"
+    ],
+    "refs": 30,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": {
+    "median_s": 317,
+    "p90_s": 438,
+    "n": 407
+   },
+   "speed_note": "≈184–211 с (тестовий замір)",
+   "quality": {
+    "i2v": {
+     "elo": 1158,
+     "rank": 4,
+     "of": 46,
+     "as": "Dreamina Seedance 2.5"
+    },
+    "t2v": {
+     "elo": 1151,
+     "rank": 9,
+     "of": 44,
+     "as": "Dreamina Seedance 2.5"
+    }
+   }
+  },
+  {
+   "model": "wavespeed/seedance-2.0-fast",
+   "name": "Seedance 2.0 Fast",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.2,
+   "note": "720p",
+   "specs": {
+    "max_sec": 15,
+    "res": [
+     "480p",
+     "720p",
+     "1080p",
+     "4k"
+    ],
+    "refs": 9,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": null,
+   "quality": null
+  },
+  {
+   "model": "wavespeed/seedance-2.5-turbo",
+   "name": "Seedance 2.5 Turbo",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.2,
+   "note": "720p",
+   "specs": {
+    "max_sec": 30,
+    "res": [
+     "720p",
+     "1080p"
+    ],
+    "refs": 30,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": "≈199–1069 с (тестовий замір)",
+   "quality": null
+  },
+  {
+   "model": "wavespeed/seedance-2.0",
+   "name": "Seedance 2.0",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.24,
+   "note": "720p",
+   "specs": {
+    "max_sec": 15,
+    "res": [
+     "480p",
+     "720p",
+     "1080p",
+     "4k"
+    ],
+    "refs": 9,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": null,
+   "quality": {
+    "i2v": {
+     "elo": 1139,
+     "rank": 9,
+     "of": 46,
+     "as": "Dreamina Seedance 2.0"
+    },
+    "t2v": {
+     "elo": 1135,
+     "rank": 16,
+     "of": 44,
+     "as": "Dreamina Seedance 2.0"
+    }
+   }
+  },
+  {
+   "model": "wavespeed/seedance-2.5-flash",
+   "name": "Seedance 2.5 Flash",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.24,
+   "note": "720p",
+   "specs": {
+    "max_sec": 30,
+    "res": [
+     "480p",
+     "720p",
+     "1080p",
+     "4k"
+    ],
+    "refs": 10,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": null,
+   "speed_note": "≈62 с (тестовий замір)",
+   "quality": {
+    "i2v": {
+     "elo": 1126,
+     "rank": 13,
+     "of": 46,
+     "as": "Dreamina Seedance 2.5 Flash (720p)"
+    },
+    "t2v": {
+     "elo": 1117,
+     "rank": 22,
+     "of": 44,
+     "as": "Dreamina Seedance 2.5 Flash (720p)"
+    }
+   }
+  },
+  {
+   "model": "wavespeed/seedance-2.5",
+   "name": "Seedance 2.5",
+   "modality": "video",
+   "unit": "sec_720p",
+   "usd": 0.36,
+   "note": "720p",
+   "specs": {
+    "max_sec": 30,
+    "res": [
+     "480p",
+     "720p",
+     "1080p",
+     "4k"
+    ],
+    "refs": 30,
+    "keyframes": 2,
+    "audio": true
+   },
+   "speed": {
+    "median_s": 196,
+    "p90_s": 196,
+    "n": 3
+   },
+   "speed_note": null,
+   "quality": {
+    "i2v": {
+     "elo": 1158,
+     "rank": 4,
+     "of": 46,
+     "as": "Dreamina Seedance 2.5"
+    },
+    "t2v": {
+     "elo": 1151,
+     "rank": 9,
+     "of": 44,
+     "as": "Dreamina Seedance 2.5"
+    }
+   }
+  }
+ ],
+ "tools": {
+  "minimax-h3-image": {
+   "t2i": {
+    "elo": 1064,
+    "rank": 30,
+    "of": 86,
+    "as": "H3-Image"
+   },
+   "edit": {
+    "elo": 1129,
+    "rank": 20,
+    "of": 61,
+    "as": "H3-Image"
+   }
+  },
+  "seedance-2-5-flash": {
+   "i2v": {
+    "elo": 1126,
+    "rank": 13,
+    "of": 46,
+    "as": "Dreamina Seedance 2.5 Flash (720p)"
+   },
+   "t2v": {
+    "elo": 1117,
+    "rank": 22,
+    "of": 44,
+    "as": "Dreamina Seedance 2.5 Flash (720p)"
+   }
+  },
+  "flux-3-klein": {
+   "t2i": {
+    "elo": 1038,
+    "rank": 33,
+    "of": 86,
+    "as": "FLUX 3 Image Klein"
+   },
+   "edit": {
+    "elo": 1063,
+    "rank": 39,
+    "of": 61,
+    "as": "FLUX 3 Image Klein"
+   }
+  },
+  "fish-audio-drama-3": {
+   "tts": {
+    "elo": 1280,
+    "rank": 11,
+    "of": 111,
+    "as": "Fish Audio Drama 3"
+   }
+  },
+  "openai-images-2-6": {
+   "t2i": {
+    "elo": 1266,
+    "rank": 1,
+    "of": 86,
+    "as": "GPT Image 2.6 Sunburst (max)"
+   },
+   "edit": {
+    "elo": 1211,
+    "rank": 2,
+    "of": 61,
+    "as": "GPT Image 2.6 Sunburst (max)"
+   }
+  },
+  "seedream-5-5": {
+   "t2i": {
+    "elo": 1135,
+    "rank": 17,
+    "of": 86,
+    "as": "Seedream 5.5"
+   },
+   "edit": {
+    "elo": 1156,
+    "rank": 12,
+    "of": 61,
+    "as": "Seedream 5.5"
+   }
+  },
+  "kling-4-0": {
+   "i2v": {
+    "elo": 1137,
+    "rank": 10,
+    "of": 46,
+    "as": "Kling 4.0"
+   },
+   "t2v": {
+    "elo": 1143,
+    "rank": 15,
+    "of": 44,
+    "as": "Kling 4.0"
+   }
+  },
+  "kling-image-4-0": {
+   "t2i": {
+    "elo": 1177,
+    "rank": 10,
+    "of": 86,
+    "as": "Kling Image 4.0"
+   },
+   "edit": {
+    "elo": 1182,
+    "rank": 7,
+    "of": 61,
+    "as": "Kling Image 4.0"
+   }
+  },
+  "magi-2": {
+   "i2v": {
+    "elo": 1156,
+    "rank": 5,
+    "of": 46,
+    "as": "MAGI-2"
+   },
+   "t2v": {
+    "elo": 1149,
+    "rank": 11,
+    "of": 44,
+    "as": "MAGI-2"
+   }
+  },
+  "mai-image-2-7": {
+   "t2i": {
+    "elo": 1206,
+    "rank": 6,
+    "of": 86,
+    "as": "MAI-Image-2.7"
+   },
+   "edit": {
+    "elo": 1218,
+    "rank": 1,
+    "of": 61,
+    "as": "MAI-Image-2.7"
+   }
+  },
+  "ming-image-0-2-design": {
+   "t2i": {
+    "elo": 1093,
+    "rank": 26,
+    "of": 86,
+    "as": "Ming-Image-0.2-Design"
+   }
+  },
+  "fish-audio-s3-pro": {
+   "tts": {
+    "elo": 1341,
+    "rank": 4,
+    "of": 111,
+    "as": "Fish Audio S3 Pro"
+   }
+  },
+  "nano-banana-3": {
+   "t2i": {
+    "elo": 1213,
+    "rank": 5,
+    "of": 86,
+    "as": "Nano Banana 3"
+   },
+   "edit": {
+    "elo": 1189,
+    "rank": 6,
+    "of": 61,
+    "as": "Nano Banana 3"
+   }
+  },
+  "ideogram-4-6": {
+   "t2i": {
+    "elo": 984,
+    "rank": 67,
+    "of": 86,
+    "as": "Ideogram 4.6 (High)"
+   },
+   "edit": {
+    "elo": 1088,
+    "rank": 33,
+    "of": 61,
+    "as": "Ideogram 4.6 (High)"
+   }
+  },
+  "flux-3-1-image": {
+   "t2i": {
+    "elo": 1185,
+    "rank": 8,
+    "of": 86,
+    "as": "FLUX 3.1 Image (Fast)"
+   },
+   "edit": {
+    "elo": 1161,
+    "rank": 10,
+    "of": 61,
+    "as": "FLUX 3.1 Image (Fast)"
+   }
+  },
+  "luna-tts": {
+   "tts": {
+    "elo": 1182,
+    "rank": 27,
+    "of": 111,
+    "as": "Luna TTS"
+   }
+  },
+  "pixverse-v7": {
+   "i2v": {
+    "elo": 1186,
+    "rank": 2,
+    "of": 46,
+    "as": "PixVerse V7"
+   },
+   "t2v": {
+    "elo": 1209,
+    "rank": 2,
+    "of": 44,
+    "as": "PixVerse V7"
+   }
+  },
+  "muse-video-2": {
+   "i2v": {
+    "elo": 1185,
+    "rank": 3,
+    "of": 46,
+    "as": "Muse Video 2 (720p)"
+   },
+   "t2v": {
+    "elo": 1260,
+    "rank": 1,
+    "of": 44,
+    "as": "Muse Video 2 (720p)"
+   }
+  }
+ }
+}

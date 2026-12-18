@@ -1,0 +1,1617 @@
+{
+ "generated": "2026-12-18",
+ "events": [
+  {
+   "date": "2026-12-16",
+   "name": "Посадас (16–24 грудня)",
+   "orig": "Las Posadas",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2026-12-02",
+   "kind": "season",
+   "angle": "Дев'ять вечорів різдвяних процесій у Мексиці.",
+   "days_left": -2,
+   "approx": false,
+   "shots": [
+    "процесія зі свічками: Марія і Йосип просять нічлігу",
+    "пісня «En nombre del cielo» біля дверей",
+    "піньята-зірка із сімома променями",
+    "гарячий ponche з фруктами"
+   ],
+   "hook": "«Дев'ять вечорів перед Різдвом — дев'ять розділів Євангелія»",
+   "note": "Мексиканська й мексикансько-американська католицька традиція; англомовні протестанти США її майже не знають.",
+   "img": "cimg/posadas.jpg",
+   "hooks": [
+    "«Дев'ять вечорів перед Різдвом — дев'ять розділів Євангелія»",
+    "«Марія й Йосип стукали в двері. А в які двері ти не пускаєш Бога?»",
+    "«Цього грудня ми не лише б'ємо піньяту — ми читаємо, чому вона з сімома променями»"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Святвечір",
+   "orig": "Christmas Eve · Véspera de Natal · Nochebuena",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 30,
+   "prep_from": "2026-11-24",
+   "kind": "holiday",
+   "angle": "Родинна вечеря, нічна меса, Луки 2 вголос за столом.",
+   "days_left": 6,
+   "approx": false,
+   "shots": [
+    "свічкова служба: «Silent Night» при вимкненому світлі",
+    "свічка з паперовим кружечком від воску",
+    "діти в халатах-пастухах на різдвяній виставі",
+    "дідусь читає Луки 2 до того, як відкрити подарунки",
+    "Nochebuena: тамалес і пунш за великим столом (Мексика)",
+    "Missa do Galo опівночі (Бразилія)"
+   ],
+   "hook": "«Перш ніж відкрити подарунки — 10 хвилин з Луки 2»",
+   "note": "Свічкова служба Святвечора дуже поширена в протестантських церквах США, але не в усіх. У Мексиці й Бразилії головне — пізня родинна вечеря і нічна меса.",
+   "img": "cimg/christmas-eve.jpg",
+   "hooks": [
+    "«Перш ніж відкрити подарунки — 10 хвилин з Луки 2»",
+    "«Silent Night співають усі. А хто з нас читав, що було тієї ночі?»",
+    "«Наша нова традиція Святвечора: свічка, Біблія і жодного телефону»"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Різдво",
+   "orig": "Christmas · Natal · Navidad",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 35,
+   "prep_from": "2026-11-20",
+   "kind": "holiday",
+   "angle": "Найбільший сезон року: справжній сенс Різдва, родина, подарунок із вірою.",
+   "days_left": 7,
+   "approx": false,
+   "shots": [
+    "ранок у однакових піжамах біля ялинки",
+    "дитяча Біблія серед подарунків",
+    "вертеп на подвір'ї перед будинком",
+    "бабуся в «потворному» різдвяному светрі",
+    "кузен-скептик за святковим столом",
+    "студент, що приїхав додому на канікули"
+   ],
+   "hook": "«Цього Різдва я зрозумів, що святкую Ісуса, але майже не знаю Його Слова»",
+   "note": "У США головна церковна подія — служба Святвечора; 25 грудня багато протестантських церков служби не проводять. Різдво — сімейний день удома.",
+   "img": "cimg/christmas.jpg",
+   "hooks": [
+    "«Цього Різдва я зрозумів, що святкую Ісуса, але майже не знаю Його Слова»",
+    "«Подарунок, який мої діти розгорнули першим, — Біблія»",
+    "«Кузен-скептик спитав про Різдво. Цього разу я знав, що відповісти»"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Новорічне служіння",
+   "orig": "Watch Night · Culto da Virada",
+   "markets": [
+    "en-us",
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 14,
+   "prep_from": "2026-12-17",
+   "kind": "holiday",
+   "angle": "Зустріч Нового року в церкві; обітниці на рік.",
+   "days_left": 13,
+   "approx": false,
+   "shots": [
+    "опівнічна молитва в церкві на колінах",
+    "обітниці на рік, записані на картці",
+    "Culto da Virada: усі в білому (Бразилія)",
+    "відлік до півночі в церковному залі, а не на вечірці"
+   ],
+   "hook": "«Останні хвилини року — з Богом, а не з телефоном»",
+   "note": "Для афроамериканських церков Watch Night пов'язана з «Freedom's Eve» 31.12.1862 — поважна історія, не просто фон для реклами.",
+   "img": "cimg/watch-night.jpg",
+   "hooks": [
+    "«Останні хвилини року — з Богом, а не з телефоном»",
+    "«Опівночі я не загадую бажання — я молюсь»",
+    "«Перший вірш нового року прочитаю ще до феєрверку»"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Новий рік",
+   "orig": "New Year · Ano Novo · Año Nuevo",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2026-12-11",
+   "kind": "holiday",
+   "angle": "Нові обіцянки: план читання Біблії на рік, «цього року ближче до Бога».",
+   "days_left": 14,
+   "approx": false,
+   "shots": [
+    "план читання Біблії на рік у телефоні",
+    "блокнот із цілями на кухонному столі",
+    "переповнений спортзал 2 січня",
+    "21 день посту й молитви з церквою («Даниїлів піст»)",
+    "друга спокуса: пончики в офісі на 3-й день посту"
+   ],
+   "hook": "«Перша неділя січня — найкращий день почати читати Біблію щодня»",
+   "note": "Січневий 21-денний піст популярний у багатьох євангельських і харизматичних церквах, але не є загальною практикою всіх протестантів.",
+   "img": "cimg/new-year.jpg",
+   "hooks": [
+    "«Перша неділя січня — найкращий день почати читати Біблію щодня»",
+    "«Спортзал я кину до лютого. Біблію — ні»",
+    "«365 днів, 10 хвилин на день — і ти прочитаєш більше, ніж за все життя»"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "name": "Богоявлення / День трьох царів",
+   "orig": "Epiphany · Dia de Reis · Día de Reyes",
+   "markets": [
+    "es-mx",
+    "pt-br",
+    "other"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2026-12-23",
+   "kind": "holiday",
+   "angle": "У Мексиці велике сімейне свято (Rosca de Reyes); у Бразилії Folia de Reis.",
+   "days_left": 19,
+   "approx": false,
+   "shots": [
+    "Rosca de Reyes із захованою фігуркою Немовляти",
+    "хто знайшов фігурку — той готує тамалес 2 лютого",
+    "діти лишають взуття для трьох царів",
+    "Folia de Reis: музиканти з прапором ходять по домах (Бразилія)"
+   ],
+   "hook": "«Мудреці йшли за зіркою. А ти за чим ідеш цього року?»",
+   "note": "Велике сімейне свято в Мексиці й серед латиноамериканців США; для більшості англомовних протестантів США — майже непомітна дата.",
+   "img": "cimg/epiphany.jpg",
+   "hooks": [
+    "«Мудреці йшли за зіркою. А ти за чим ідеш цього року?»",
+    "«Мені випала фігурка в Rosca — тепер я готую тамалес. А ти знаєш, чому вона там?»",
+    "«Три царі принесли дари. Що принесеш ти цього року?»"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "name": "«Золотий глобус»",
+   "orig": "Golden Globes",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-01-03",
+   "kind": "culture",
+   "angle": "Старт сезону нагород; фільми й актори віри в номінаціях.",
+   "days_left": 23,
+   "approx": true
+  },
+  {
+   "date": "2027-01-11",
+   "name": "Старт Big Brother Brasil",
+   "orig": "BBB (до квітня)",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-01-04",
+   "kind": "culture",
+   "angle": "Шоу, яке обговорює вся Бразилія 3 місяці; віра учасників і реакції — готовий гачок.",
+   "days_left": 24,
+   "approx": true
+  },
+  {
+   "date": "2027-02-02",
+   "name": "Свічки (Candelaria)",
+   "orig": "Día de la Candelaria",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-01-26",
+   "kind": "holiday",
+   "angle": "Тамалі в родині після Дня трьох царів; освячення фігурки Немовляти.",
+   "days_left": 46,
+   "approx": false,
+   "shots": [
+    "тамалес і атоле в родині",
+    "фігурку Немовляти Ісуса в новому вбранні несуть до церкви на освячення",
+    "той, кому випала фігурка в Rosca, пригощає всіх"
+   ],
+   "hook": "«Обіцяв тамалес на Candelaria — тримаю слово»",
+   "note": "Мексиканська католицька традиція; поза Мексикою й мексиканськими громадами США майже невідома.",
+   "img": "cimg/candelaria.jpg",
+   "hooks": [
+    "«Обіцяв тамалес на Candelaria — тримаю слово»",
+    "«Тамалес — за традицією. Історія Симеона й Анни — за бажанням серця»",
+    "«Бабуся одягнула Немовля в нове вбрання. А я вперше прочитав Луки 2:22»"
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "name": "«Греммі»",
+   "orig": "Grammy Awards (вкл. Best Contemporary Christian Music Album)",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-01-28",
+   "kind": "culture",
+   "angle": "Християнські категорії «Греммі», виступи госпел-артистів, «що сказав переможець зі сцени».",
+   "days_left": 51,
+   "approx": true
+  },
+  {
+   "date": "2027-02-07",
+   "name": "Парад шкіл самби в Ріо (Самбодром)",
+   "orig": "Desfile das Escolas de Samba · Rio",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-01-17",
+   "kind": "culture",
+   "angle": "Найбільше шоу Бразилії; контраст «моя ніч карнавалу — в церкві», ретріти, молитва за місто.",
+   "days_left": 51,
+   "approx": false
+  },
+  {
+   "date": "2027-02-09",
+   "name": "Карнавал (вівторок) · Ріо, Салвадор",
+   "orig": "Carnaval",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-01-19",
+   "kind": "culture",
+   "angle": "Євангельські «retiros de carnaval» та контраст «я обрав інше свято».",
+   "days_left": 53,
+   "approx": false
+  },
+  {
+   "date": "2027-02-10",
+   "name": "Попільна середа · початок Посту",
+   "orig": "Ash Wednesday · Quarta-feira de Cinzas · Miércoles de Ceniza",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-01-20",
+   "kind": "season",
+   "angle": "Старт 40 днів: челенджі посту, щоденне читання, від чого відмовляюсь.",
+   "days_left": 54,
+   "approx": false,
+   "shots": [
+    "попільний хрест на чолі в офісі чи в школі",
+    "колега питає: «у тебе щось на лобі»",
+    "список «від чого відмовляюсь на 40 днів»",
+    "риба в п'ятниці посту (католики)"
+   ],
+   "hook": "«Цього Посту я не відмовляюсь від солодкого — я додаю 10 хвилин Біблії щодня»",
+   "note": "Попіл — католики, лютерани, англікани, методисти; багато євангельських і баптистських церков Попільну середу не відзначають.",
+   "img": "cimg/ash-wednesday.jpg",
+   "hooks": [
+    "«Цього Посту я не відмовляюсь від солодкого — я додаю 10 хвилин Біблії щодня»",
+    "«Колега спитав про хрест на лобі. Я мав 30 секунд, щоб пояснити»",
+    "«40 днів Посту = 40 днів, щоб нарешті прочитати Євангеліє»"
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "name": "Супербоул",
+   "orig": "Super Bowl Sunday",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-01-24",
+   "kind": "culture",
+   "angle": "Найбільший рекламний день США; віра-реклами тут помітні щороку.",
+   "days_left": 58,
+   "approx": false,
+   "shots": [
+    "вечірка з крилами й начос у вітальні",
+    "джерсі команди поверх светра",
+    "уся родина обговорює рекламу в перерві",
+    "гравці моляться в колі на полі після гри",
+    "перегляд гри в церковному залі"
+   ],
+   "hook": "«Кікоф увечері. Девоушнл — до нього»",
+   "note": "Супербоул — неформальне «свято» для більшості американців; деякі церкви влаштовують спільний перегляд, але це не загальна практика.",
+   "img": "cimg/super-bowl.jpg",
+   "hooks": [
+    "«Кікоф увечері. Девоушнл — до нього»",
+    "«Гравці моляться на полі. А ти молишся до кікофу?»",
+    "«Реклама в перерві — 30 секунд. Девоушнл — 5 хвилин. Встигнеш обидва»"
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "name": "День закоханих",
+   "orig": "Valentine's Day · Día del Amor y la Amistad",
+   "markets": [
+    "en-us",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-01-31",
+   "kind": "culture",
+   "angle": "Шлюб, побачення з вірою, «любов за 1 Коринтян 13».",
+   "days_left": 58,
+   "approx": false,
+   "shots": [
+    "вечеря при свічках, на столі дві Біблії",
+    "пара робить спільний девоушнл",
+    "листівка з 1 Коринтян 13",
+    "Día del Amor y la Amistad: подарунки друзям, не лише парам (Мексика)"
+   ],
+   "hook": "«Найромантичніше, що ми зробили цього року, — почали читати Біблію разом»",
+   "img": "cimg/valentines.jpg",
+   "hooks": [
+    "«Найромантичніше, що ми зробили цього року, — почали читати Біблію разом»",
+    "«Квіти зав'януть. Звичка читати Біблію разом — ні»",
+    "«1 Коринтян 13 — найкраща валентинка, яку я колись отримала»"
+   ]
+  },
+  {
+   "date": "2027-03-08",
+   "name": "Міжнародний жіночий день",
+   "orig": "Dia da Mulher · Día de la Mujer · Women's Day",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-02-26",
+   "kind": "culture",
+   "angle": "Жінки Біблії, Притчі 31, сильна жінка віри.",
+   "days_left": 80,
+   "approx": false
+  },
+  {
+   "date": "2027-03-14",
+   "name": "«Оскар»",
+   "orig": "Academy Awards · Oscars",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-03-04",
+   "kind": "culture",
+   "angle": "Найобговорюваніша ніч кіно; біблійні й християнські фільми, промови з подякою Богу.",
+   "days_left": 86,
+   "approx": true
+  },
+  {
+   "date": "2027-03-17",
+   "name": "День святого Патрика",
+   "orig": "St. Patrick's Day",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-03-10",
+   "kind": "culture",
+   "angle": "Святий Патрик як місіонер, а не лише зелене пиво.",
+   "days_left": 89,
+   "approx": false
+  },
+  {
+   "date": "2027-03-21",
+   "name": "Вербна неділя",
+   "orig": "Palm Sunday · Domingo de Ramos",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-03-07",
+   "kind": "holiday",
+   "angle": "Початок Страсного тижня; Semana Santa — пік релігійного контенту в Мексиці й Бразилії.",
+   "days_left": 93,
+   "approx": false,
+   "shots": [
+    "діти з пальмовими гілками в процесії",
+    "хрестики, сплетені з пальмового листя",
+    "вхід у церкву з гілками в руках"
+   ],
+   "img": "cimg/palm-sunday.jpg",
+   "hooks": [
+    "«Пальмова гілка засохне до понеділка. Історія Страсного тижня — ні»",
+    "«Сьогодні вони кричали “Осанна”. За п'ять днів — “Розіпни”. Прочитай, що сталося між цим»",
+    "«Дитина спитала, навіщо гілки. Я відкрив Івана 12»"
+   ]
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Страсна п'ятниця",
+   "orig": "Good Friday · Sexta-feira Santa · Viernes Santo",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-03-05",
+   "kind": "holiday",
+   "angle": "Хресна дорога, «Він помер за тебе», тиха емоційна подача.",
+   "days_left": 98,
+   "approx": false,
+   "shots": [
+    "служба Tenebrae: свічки гасять одну за одною",
+    "Via Crucis на вулицях (Іштапалапа, Мексика)",
+    "риба на обід замість м'яса",
+    "тиша, чорне покривало на хресті"
+   ],
+   "hook": "«Найтемніший день, щоб зрозуміти, чому неділя така світла»",
+   "img": "cimg/good-friday.jpg",
+   "hooks": [
+    "«Найтемніший день, щоб зрозуміти, чому неділя така світла»",
+    "«Остання свічка гасне. Що ти чуєш у тиші?»",
+    "«Сім слів з хреста — прочитай їх сьогодні ввечері»"
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Великдень",
+   "orig": "Easter · Páscoa · Pascua",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 28,
+   "prep_from": "2027-02-28",
+   "kind": "holiday",
+   "angle": "Найбільше свято року: «Він воскрес», запрошення до церкви, нові відвідувачі.",
+   "days_left": 100,
+   "approx": false,
+   "shots": [
+    "світанкова служба надворі (sunrise service)",
+    "пастельні сукні й костюми на Великдень",
+    "полювання на яйця після служби",
+    "бранч усією родиною",
+    "людина, що приходить у церкву двічі на рік, — на Різдво й Великдень"
+   ],
+   "hook": "«Він воскрес. А ти коли востаннє відкривав Євангеліє?»",
+   "note": "Великдень — найвідвідуваніша неділя в церквах США; у залі багато тих, хто приходить лише на свята.",
+   "img": "cimg/easter.jpg",
+   "hooks": [
+    "«Він воскрес. А ти коли востаннє відкривав Євангеліє?»",
+    "«Прийшов на Великдень. Залишись на Євангеліє»",
+    "«Великдень у пастельному — гарно. Великдень з Біблією — назавжди»"
+   ]
+  },
+  {
+   "date": "2027-04-05",
+   "name": "Фінал March Madness",
+   "orig": "NCAA Final Four",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-03-29",
+   "kind": "culture",
+   "angle": "Спортсмени, що моляться на майданчику; тренери віри.",
+   "days_left": 108,
+   "approx": true
+  },
+  {
+   "date": "2027-04-30",
+   "name": "День дітей (Мексика)",
+   "orig": "Día del Niño",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-04-16",
+   "kind": "culture",
+   "angle": "Віра для дітей, біблійні історії, батьки, що моляться за дітей.",
+   "days_left": 133,
+   "approx": false
+  },
+  {
+   "date": "2027-05-02",
+   "name": "Формула 1: Гран-прі Маямі",
+   "orig": "F1 Miami Grand Prix",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-04-25",
+   "kind": "culture",
+   "angle": "Швидкість і віра: пілоти-християни, «біжи свій забіг» (Євр 12:1).",
+   "days_left": 135,
+   "approx": true
+  },
+  {
+   "date": "2027-05-03",
+   "name": "Met Gala",
+   "orig": "Met Gala",
+   "markets": [
+    "en-us",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-04-26",
+   "kind": "culture",
+   "angle": "Мода і релігійні образи (2018 «Heavenly Bodies» підірвала мережу).",
+   "days_left": 136,
+   "approx": true
+  },
+  {
+   "date": "2027-05-06",
+   "name": "Національний день молитви",
+   "orig": "National Day of Prayer",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-04-22",
+   "kind": "culture",
+   "angle": "Спільна молитва, молитва за країну й родину.",
+   "days_left": 139,
+   "approx": false
+  },
+  {
+   "date": "2027-05-06",
+   "name": "Вознесіння",
+   "orig": "Ascension · Ascensão · Ascensión",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-04-29",
+   "kind": "holiday",
+   "angle": "Менш помітне свято; варто лише для католицьких аудиторій.",
+   "days_left": 139,
+   "approx": false
+  },
+  {
+   "date": "2027-05-09",
+   "name": "День матері",
+   "orig": "Mother's Day · Dia das Mães",
+   "markets": [
+    "en-us",
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-04-18",
+   "kind": "culture",
+   "angle": "Мама, що молилась за мене; Притчі 31; подарунок із сенсом.",
+   "days_left": 142,
+   "approx": false,
+   "shots": [
+    "квітка або корсаж для кожної мами в церкві",
+    "бранч після служби",
+    "мамина стара Біблія з нотатками на полях",
+    "дорослий син дзвонить мамі з молитвою"
+   ],
+   "hook": "«Мамина Біблія з нотатками — найцінніше, що вона мені лишила»",
+   "img": "cimg/mothers-day.jpg",
+   "hooks": [
+    "«Мамина Біблія з нотатками — найцінніше, що вона мені лишила»",
+    "«Найкращий подарунок мамі — прочитати її улюблений вірш разом»",
+    "«Мама молилась за мене щодня. Тепер моя черга»"
+   ]
+  },
+  {
+   "date": "2027-05-10",
+   "name": "День матері (Мексика)",
+   "orig": "Día de las Madres",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-04-19",
+   "kind": "culture",
+   "angle": "Найемоційніше сімейне свято Мексики: молитва мами, Притчі 31.",
+   "days_left": 143,
+   "approx": false
+  },
+  {
+   "date": "2027-05-15",
+   "name": "День учителя (Мексика)",
+   "orig": "Día del Maestro",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-05-08",
+   "kind": "culture",
+   "angle": "Вчитель, що змінив життя; Ісус як Учитель.",
+   "days_left": 148,
+   "approx": false
+  },
+  {
+   "date": "2027-05-16",
+   "name": "П'ятидесятниця",
+   "orig": "Pentecost · Pentecostes",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-05-02",
+   "kind": "holiday",
+   "angle": "Святий Дух; дуже сильне для п'ятидесятників і харизматів у Бразилії.",
+   "days_left": 149,
+   "approx": false
+  },
+  {
+   "date": "2027-05-27",
+   "name": "Тіло Христове · Марш за Ісуса",
+   "orig": "Corpus Christi · Marcha para Jesus (SP, usually this day)",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-05-13",
+   "kind": "holiday",
+   "angle": "Вихідний у Бразилії; у Сан-Паулу цього дня зазвичай Marcha para Jesus — мільйони євангельських.",
+   "days_left": 160,
+   "approx": false
+  },
+  {
+   "date": "2027-05-31",
+   "name": "День пам'яті",
+   "orig": "Memorial Day",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-05-21",
+   "kind": "culture",
+   "angle": "«Немає більшої любові» (Ів 15:13), пам'ять полеглих.",
+   "days_left": 164,
+   "approx": false
+  },
+  {
+   "date": "2027-06-01",
+   "name": "Сезон випускних",
+   "orig": "Graduation season",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-05-18",
+   "kind": "season",
+   "angle": "Єремії 29:11, благословення випускнику, «куди далі з Богом».",
+   "days_left": 165,
+   "approx": false,
+   "shots": [
+    "Біблія з гравіюванням імені — подарунок випускнику",
+    "фото в мантії та шапці з батьками",
+    "церква благословляє випускників на службі",
+    "Єремії 29:11 на листівці"
+   ],
+   "hook": "«Перед коледжем — план, з яким ти не загубишся»",
+   "img": "cimg/graduation.jpg",
+   "hooks": [
+    "«Перед коледжем — план, з яким ти не загубишся»",
+    "«Мантію ти знімеш. Біблія з твоїм ім'ям лишиться»",
+    "«Єремії 29:11 — вірш, який варто прочитати в контексті перед коледжем»"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "name": "День закоханих (Бразилія)",
+   "orig": "Dia dos Namorados",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-05-29",
+   "kind": "culture",
+   "angle": "Побачення з вірою, пари, що читають Біблію разом.",
+   "days_left": 176,
+   "approx": false
+  },
+  {
+   "date": "2027-06-13",
+   "name": "День пастора (Бразилія)",
+   "orig": "Dia do Pastor",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-06-06",
+   "kind": "culture",
+   "angle": "Подяка пастору, історії служіння.",
+   "days_left": 177,
+   "approx": false
+  },
+  {
+   "date": "2027-06-20",
+   "name": "День батька",
+   "orig": "Father's Day · Día del Padre",
+   "markets": [
+    "en-us",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-05-30",
+   "kind": "culture",
+   "angle": "Тато як духовний лідер, молитва батька.",
+   "days_left": 184,
+   "approx": false
+  },
+  {
+   "date": "2027-06-24",
+   "name": "Свято Сан-Жуан (Festa Junina)",
+   "orig": "Festa Junina · São João",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-06-10",
+   "kind": "holiday",
+   "angle": "Найбільші народні гуляння північного сходу Бразилії; родина, село, традиції.",
+   "days_left": 188,
+   "approx": false
+  },
+  {
+   "date": "2027-07-04",
+   "name": "День незалежності США",
+   "orig": "Independence Day · 4th of July",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-06-20",
+   "kind": "culture",
+   "angle": "Молитва за країну, свобода у Христі (Гал 5:1).",
+   "days_left": 198,
+   "approx": false
+  },
+  {
+   "date": "2027-07-20",
+   "name": "День друга (Бразилія)",
+   "orig": "Dia do Amigo",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-07-13",
+   "kind": "culture",
+   "angle": "Друг, що молиться за тебе; Притчі 17:17.",
+   "days_left": 214,
+   "approx": false
+  },
+  {
+   "date": "2027-07-26",
+   "name": "День бабусь і дідусів (Бразилія) · св. Анна і Яким",
+   "orig": "Dia dos Avós",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-07-12",
+   "kind": "culture",
+   "angle": "Віра, передана бабусею; дуже емоційний гачок для 45+.",
+   "days_left": 220,
+   "approx": false
+  },
+  {
+   "date": "2027-08-01",
+   "name": "Повернення до школи",
+   "orig": "Back to School · Volta às aulas · Regreso a clases",
+   "markets": [
+    "en-us",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-07-18",
+   "kind": "season",
+   "angle": "Молитва за дітей перед школою, вірш у ланчбокс.",
+   "days_left": 226,
+   "approx": false,
+   "shots": [
+    "пастор молиться над рюкзаками дітей (Blessing of the Backpacks)",
+    "записка з віршем у ланчбоксі",
+    "мама молиться біля шкільного автобуса"
+   ],
+   "hook": "«Вірш у ланчбокс — 30 секунд, які дитина запам'ятає»",
+   "note": "«Благословення рюкзаків» — поширена, але не загальна практика: проводять окремі церкви різних деномінацій.",
+   "img": "cimg/back-to-school.jpg",
+   "hooks": [
+    "«Вірш у ланчбокс — 30 секунд, які дитина запам'ятає»",
+    "«Новий рюкзак, новий клас, той самий Бог»",
+    "«Перший день у школі ми почали з молитви біля автобуса»"
+   ]
+  },
+  {
+   "date": "2027-08-08",
+   "name": "День батька (Бразилія)",
+   "orig": "Dia dos Pais",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-07-18",
+   "kind": "culture",
+   "angle": "Тато як духовний лідер, молитва батька.",
+   "days_left": 233,
+   "approx": false
+  },
+  {
+   "date": "2027-08-28",
+   "name": "День бабусь і дідусів (Мексика)",
+   "orig": "Día de los Abuelos",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-08-14",
+   "kind": "culture",
+   "angle": "Молитви бабусі, родинна віра поколінь.",
+   "days_left": 253,
+   "approx": false
+  },
+  {
+   "date": "2027-09-01",
+   "name": "Місяць Біблії (католики Бразилії)",
+   "orig": "Mês da Bíblia (setembro)",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-08-18",
+   "kind": "season",
+   "angle": "Цілий вересень парафії читають одну книгу Біблії — природний гачок для читання.",
+   "days_left": 257,
+   "approx": false
+  },
+  {
+   "date": "2027-09-06",
+   "name": "День праці",
+   "orig": "Labor Day",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-08-30",
+   "kind": "culture",
+   "angle": "Праця як служіння (Кол 3:23), відпочинок у Бозі.",
+   "days_left": 262,
+   "approx": false
+  },
+  {
+   "date": "2027-09-07",
+   "name": "День незалежності Бразилії",
+   "orig": "Independência do Brasil",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-08-28",
+   "kind": "culture",
+   "angle": "Молитва за Бразилію, свобода у Христі.",
+   "days_left": 263,
+   "approx": false
+  },
+  {
+   "date": "2027-09-12",
+   "name": "День бабусь і дідусів (США)",
+   "orig": "National Grandparents Day",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-08-29",
+   "kind": "culture",
+   "angle": "Спадщина віри від бабусь і дідусів; 2 Тим 1:5.",
+   "days_left": 268,
+   "approx": false
+  },
+  {
+   "date": "2027-09-16",
+   "name": "День незалежності Мексики",
+   "orig": "Día de la Independencia · Grito",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-09-06",
+   "kind": "culture",
+   "angle": "Свято нації й родини; молитва за Мексику.",
+   "days_left": 272,
+   "approx": false
+  },
+  {
+   "date": "2027-09-22",
+   "name": "«Зустріч біля флагштока»",
+   "orig": "See You at the Pole",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-09-12",
+   "kind": "culture",
+   "angle": "Школярі моляться біля шкільного флагштока; молодіжний контент.",
+   "days_left": 278,
+   "approx": false
+  },
+  {
+   "date": "2027-10-10",
+   "name": "День вдячності пастору",
+   "orig": "Pastor Appreciation Day (October = Pastor Appreciation Month)",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-09-26",
+   "kind": "culture",
+   "angle": "Подяка пастору, весь жовтень.",
+   "days_left": 296,
+   "approx": false
+  },
+  {
+   "date": "2027-10-12",
+   "name": "Богоматір Апаресіда · День дітей",
+   "orig": "Nossa Senhora Aparecida · Dia das Crianças",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-09-28",
+   "kind": "holiday",
+   "angle": "Покровителька Бразилії, вихідний; того ж дня День дітей — віра для дітей.",
+   "days_left": 298,
+   "approx": false
+  },
+  {
+   "date": "2027-10-12",
+   "name": "Dove Awards (християнська музика)",
+   "orig": "GMA Dove Awards",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-10-02",
+   "kind": "culture",
+   "angle": "Головні нагороди християнської музики: хто виграв — ті пісні й ростуть.",
+   "days_left": 298,
+   "approx": true
+  },
+  {
+   "date": "2027-10-15",
+   "name": "День учителя (Бразилія)",
+   "orig": "Dia do Professor",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-10-08",
+   "kind": "culture",
+   "angle": "Вчитель, що змінив життя; учителі недільної школи.",
+   "days_left": 301,
+   "approx": false
+  },
+  {
+   "date": "2027-10-17",
+   "name": "Формула 1: Гран-прі США (Остін)",
+   "orig": "F1 United States Grand Prix",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-10-10",
+   "kind": "culture",
+   "angle": "Пілоти-християни, «біжи свій забіг».",
+   "days_left": 303,
+   "approx": true
+  },
+  {
+   "date": "2027-10-31",
+   "name": "День Реформації · Гелловін",
+   "orig": "Reformation Day · Halloween",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "other"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-10-17",
+   "kind": "holiday",
+   "angle": "Протестанти: Лютер, «Sola Scriptura»; в США — альтернатива Гелловіну (trunk-or-treat).",
+   "days_left": 317,
+   "approx": false,
+   "shots": [
+    "trunk-or-treat на парковці церкви: прикрашені багажники",
+    "осінній фестиваль із тюками сіна й гарбузами",
+    "діти в костюмах біблійних героїв",
+    "Лютер і 95 тез — для протестантів"
+   ],
+   "hook": "«Гелловін? Наша церква роздає цукерки — і Євангеліє»",
+   "note": "Ставлення до Гелловіну дуже різне: від повного неприйняття до спокійної участі. Не показувати одну позицію як «християнську».",
+   "img": "cimg/halloween.jpg",
+   "hooks": [
+    "«Гелловін? Наша церква роздає цукерки — і Євангеліє»",
+    "«Лютер прибив 95 тез, щоб люди могли читати Біблію самі. Читаєш?»",
+    "«Цукерки — дітям, вірш — батькам: наш trunk-or-treat»"
+   ]
+  },
+  {
+   "date": "2027-10-31",
+   "name": "Формула 1: Гран-прі Мексики",
+   "orig": "F1 Gran Premio de la Ciudad de México",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-10-21",
+   "kind": "culture",
+   "angle": "Чеко Перес і віра, Мехіко на вихідних Дня мертвих.",
+   "days_left": 317,
+   "approx": true
+  },
+  {
+   "date": "2027-11-01",
+   "name": "День усіх святих",
+   "orig": "All Saints · Todos os Santos · Todos los Santos",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-10-25",
+   "kind": "holiday",
+   "angle": null,
+   "days_left": 318,
+   "approx": false
+  },
+  {
+   "date": "2027-11-02",
+   "name": "День мертвих / Задушний день",
+   "orig": "Día de Muertos · Finados",
+   "markets": [
+    "es-mx",
+    "pt-br"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-10-12",
+   "kind": "holiday",
+   "angle": "Мексика: величезне культурне свято; надія воскресіння, пам'ять про рідних.",
+   "days_left": 319,
+   "approx": false
+  },
+  {
+   "date": "2027-11-11",
+   "name": "День ветеранів",
+   "orig": "Veterans Day",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-11-04",
+   "kind": "culture",
+   "angle": "Подяка ветеранам, Псалом 91 для військових.",
+   "days_left": 328,
+   "approx": false
+  },
+  {
+   "date": "2027-11-11",
+   "name": "Латинська «Греммі»",
+   "orig": "Latin Grammy · Grammy Latino",
+   "markets": [
+    "es-mx",
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-11-01",
+   "kind": "culture",
+   "angle": "Категорії християнської музики іспанською й португальською.",
+   "days_left": 328,
+   "approx": true
+  },
+  {
+   "date": "2027-11-14",
+   "name": "Формула 1: Гран-прі Сан-Паулу (Інтерлагос)",
+   "orig": "F1 Grande Prêmio de São Paulo",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-11-04",
+   "kind": "culture",
+   "angle": "Айртон Сенна читав Біблію; найбільший спортивний вікенд Бразилії восени.",
+   "days_left": 331,
+   "approx": true
+  },
+  {
+   "date": "2027-11-20",
+   "name": "Формула 1: Гран-прі Лас-Вегаса",
+   "orig": "F1 Las Vegas Grand Prix",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-11-13",
+   "kind": "culture",
+   "angle": "Нічні перегони в місті гріха — контраст для гачка.",
+   "days_left": 337,
+   "approx": true
+  },
+  {
+   "date": "2027-11-25",
+   "name": "День подяки",
+   "orig": "Thanksgiving",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-11-04",
+   "kind": "holiday",
+   "angle": "Вдячність, сімейний стіл, молитва перед їжею.",
+   "days_left": 342,
+   "approx": false,
+   "shots": [
+    "молитва перед тим, як різати індичку",
+    "кожен за столом каже, за що вдячний",
+    "футбол «Детройт Лайонз» у вітальні",
+    "дитячий стіл із паперовими серветками",
+    "дядько, що сперечається про політику"
+   ],
+   "hook": "«Цього року за столом я скажу, за що насправді вдячний»",
+   "img": "cimg/thanksgiving.jpg",
+   "hooks": [
+    "«Цього року за столом я скажу, за що насправді вдячний»",
+    "«Дякуємо за індичку. А за що ти справді вдячний?»",
+    "«Псалом 100 перед вечерею — 60 секунд, які змінюють розмову за столом»"
+   ]
+  },
+  {
+   "date": "2027-11-26",
+   "name": "Чорна п'ятниця",
+   "orig": "Black Friday",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-11-12",
+   "kind": "culture",
+   "angle": "Найбільший день реклами й знижок; контраст «справжній подарунок безкоштовний».",
+   "days_left": 343,
+   "approx": false
+  },
+  {
+   "date": "2027-11-28",
+   "name": "Перша неділя Адвенту",
+   "orig": "Advent · Advento · Adviento",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-11-07",
+   "kind": "season",
+   "angle": "Чотири тижні очікування Різдва: адвент-читання, щоденні вірші.",
+   "days_left": 345,
+   "approx": false,
+   "shots": [
+    "адвент-вінок із чотирма свічками на столі",
+    "щоденний адвент-календар із віршами",
+    "родина запалює свічку в неділю ввечері"
+   ],
+   "hook": "«Адвент-календар із шоколадом є в усіх. А з віршами?»",
+   "note": "Адвент-вінок — літургійні церкви й багато євангельських сімей, але не всі протестанти його знають.",
+   "img": "cimg/advent.jpg",
+   "hooks": [
+    "«Адвент-календар із шоколадом є в усіх. А з віршами?»",
+    "«Чотири свічки, чотири неділі, одна історія»",
+    "«Цього Адвенту — 24 вечори, 24 вірші»"
+   ]
+  },
+  {
+   "date": "2027-11-30",
+   "name": "День євангельських християн (Бразилія)",
+   "orig": "Dia Nacional do Evangélico",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 10,
+   "prep_from": "2027-11-20",
+   "kind": "culture",
+   "angle": "Офіційний день євангельських у Бразилії.",
+   "days_left": 347,
+   "approx": false
+  },
+  {
+   "date": "2027-11-30",
+   "name": "Щедрий вівторок",
+   "orig": "Giving Tuesday",
+   "markets": [
+    "en-us"
+   ],
+   "denoms": [
+    "protestant",
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-11-23",
+   "kind": "culture",
+   "angle": "Щедрість, десятина, служіння ближнім.",
+   "days_left": 347,
+   "approx": false
+  },
+  {
+   "date": "2027-12-08",
+   "name": "Непорочне зачаття",
+   "orig": "Immaculate Conception · Imaculada Conceição · Inmaculada",
+   "markets": [
+    "en-us",
+    "pt-br",
+    "es-mx",
+    "other"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 7,
+   "prep_from": "2027-12-01",
+   "kind": "holiday",
+   "angle": null,
+   "days_left": 355,
+   "approx": false
+  },
+  {
+   "date": "2027-12-12",
+   "name": "День Біблії (Бразилія)",
+   "orig": "Dia da Bíblia",
+   "markets": [
+    "pt-br"
+   ],
+   "denoms": [
+    "protestant"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-11-28",
+   "kind": "culture",
+   "angle": "Євангельський день Біблії — прямий гачок для читання.",
+   "days_left": 359,
+   "approx": false
+  },
+  {
+   "date": "2027-12-12",
+   "name": "Діва Гваделупська",
+   "orig": "Día de la Virgen de Guadalupe",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 21,
+   "prep_from": "2027-11-21",
+   "kind": "holiday",
+   "angle": "Найбільше католицьке свято Мексики, мільйони паломників.",
+   "days_left": 359,
+   "approx": false
+  },
+  {
+   "date": "2027-12-16",
+   "name": "Посадас (16–24 грудня)",
+   "orig": "Las Posadas",
+   "markets": [
+    "es-mx"
+   ],
+   "denoms": [
+    "catholic"
+   ],
+   "prep_days": 14,
+   "prep_from": "2027-12-02",
+   "kind": "season",
+   "angle": "Дев'ять вечорів різдвяних процесій у Мексиці.",
+   "days_left": 363,
+   "approx": false,
+   "shots": [
+    "процесія зі свічками: Марія і Йосип просять нічлігу",
+    "пісня «En nombre del cielo» біля дверей",
+    "піньята-зірка із сімома променями",
+    "гарячий ponche з фруктами"
+   ],
+   "hook": "«Дев'ять вечорів перед Різдвом — дев'ять розділів Євангелія»",
+   "note": "Мексиканська й мексикансько-американська католицька традиція; англомовні протестанти США її майже не знають.",
+   "img": "cimg/posadas.jpg",
+   "hooks": [
+    "«Дев'ять вечорів перед Різдвом — дев'ять розділів Євангелія»",
+    "«Марія й Йосип стукали в двері. А в які двері ти не пускаєш Бога?»",
+    "«Цього грудня ми не лише б'ємо піньяту — ми читаємо, чому вона з сімома променями»"
+   ]
+  }
+ ]
+}
